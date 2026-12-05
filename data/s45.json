@@ -1,179 +1,2111 @@
 {
-  "id": "s45",
-  "num": "4-5",
-  "title": "Le régime politique des États-Unis",
-  "theme": "Thème 4 du cours",
-  "essentials": [
-    "La **Constitution du 17 septembre 1787** est **brève** (préambule et 7 articles) et **rigide** (art. V) : elle n'a été modifiée que **27 fois**. Elle est entrée en vigueur le **4 mars 1789** après la ratification de **9 États** (art. VII).",
-    "C'est une Constitution de **compromis** (Convention de Philadelphie) : bicaméralisme (Chambre selon la population, Sénat avec égalité des États) et élection indirecte du Président. Le projet modéré retenu est inspiré par **Madison**.",
-    "Le **fédéralisme** repose sur la **suprématie** du droit fédéral (art. VI) et les **compétences d'attribution** de l'Union (art. I, s. 8) ; les autres pouvoirs reviennent aux États (**10e amendement**), dont le **pouvoir de police**.",
-    "L'Union s'est progressivement renforcée (Sécession, *Texas v. White* 1869, **14e amendement** de 1868, New Deal et *Commerce clause*) : on est passé de « the US are » à « **the US is** ».",
-    "**Marbury v. Madison (1803, Marshall)** : sans texte exprès, la Cour suprême s'attribue le **contrôle de constitutionnalité** des lois en écartant le Judiciary Act de 1789.",
-    "Le contrôle américain est **diffus** (tout juge), **a posteriori** et **par voie d'exception** ; son effet relatif est renforcé par le **stare decisis**, qui n'empêche pas les **revirements** (*Brown* 1954, *Dobbs* 2022).",
-    "**Dobbs (24 juin 2022)** renverse *Roe* (1973) et *Casey* (1992) par une **lecture originaliste** du 14e amendement : il **n'interdit pas** l'avortement, il le **renvoie aux États**.",
-    "Le **régime présidentiel** se définit par une séparation **stricte** : le Président n'est pas **responsable politiquement** devant le Congrès et ne peut pas le **dissoudre** ; l'exécutif est **monocéphale**.",
-    "Séparation stricte ne veut pas dire étanchéité : des **checks and balances** existent (veto surmontable aux **2/3** de chaque chambre, budget, consentement du Sénat, commissions d'enquête, **impeachment**).",
-    "Le Président est élu pour **4 ans** (deux élections maximum depuis le **22e amendement**, 1951) au **suffrage universel indirect** : **538 grands électeurs**, majorité de **270**, règle du **winner takes all**.",
-    "Pour **Rials**, le régime est « en droit **congressionnel** » : l'histoire suit un **mouvement pendulaire**, et la **présidence impériale** (Schlesinger, 1973) remonte à **F. Roosevelt**.",
-    "Au XXIe siècle, la polarisation et le *filibuster* poussent au **gouvernement par executive orders** (Trump II, **exécutif unitaire**) : ces actes sont **précaires**, abrogeables librement par le successeur."
-  ],
-  "flashcards": [
-    {"front": "Régime présidentiel", "back": "Régime de séparation stricte des pouvoirs : l'exécutif monocéphale n'est pas responsable politiquement devant le législatif, qui ne peut pas être dissous ; des freins et contrepoids sont aménagés.", "tag": "régime"},
-    {"front": "Checks and balances", "back": "Freins et contrepoids : moyens d'action réciproques. Président : veto, messages. Congrès : override, budget, consentement du Sénat, commissions d'enquête, impeachment.", "tag": "notion"},
-    {"front": "Exécutif monocéphale", "back": "Le Président est à la fois chef de l'État et chef du gouvernement ; les secrétaires (ministres) ne dépendent que de lui.", "tag": "notion"},
-    {"front": "Fédéralisme vertical / horizontal", "back": "Vertical : relations entre l'Union et les États. Horizontal : relations des États entre eux (art. IV : pleine foi et crédit, privilèges et immunités).", "tag": "notion"},
-    {"front": "Dormant commerce clause", "back": "Principe qui interdit aux États d'entraver le commerce interétatique, même en l'absence de loi fédérale.", "tag": "notion"},
-    {"front": "Préemption", "back": "La volonté explicite du gouvernement fédéral d'agir, ou son occupation complète d'un domaine, l'emporte sur les politiques des États.", "tag": "notion"},
-    {"front": "Judicial review", "back": "Contrôle de constitutionnalité exercé par tout juge : diffus, a posteriori, par voie d'exception à l'occasion d'un litige. Effet relatif renforcé par le stare decisis.", "tag": "notion"},
-    {"front": "Stare decisis", "back": "Autorité du précédent. Ce n'est pas « un commandement inexorable » (Alito, Dobbs), d'où les revirements (Brown 1954, Dobbs 2022).", "tag": "notion"},
-    {"front": "Originalisme / Constitution vivante", "back": "Originalisme : interpréter le texte selon son sens au moment de son adoption (1868 pour le 14e amendement). Constitution vivante : l'interpréter à la lumière des évolutions sociales.", "tag": "notion"},
-    {"front": "Winner takes all", "back": "Dans chaque État, le candidat arrivé en tête remporte tous les grands électeurs : une victoire minoritaire en voix est possible (Bush 2000).", "tag": "notion"},
-    {"front": "Pocket veto", "back": "Veto « de poche » : la loi n'est pas promulguée si le Congrès s'ajourne pendant le délai de 10 jours laissé au Président (art. I, s. 7).", "tag": "notion"},
-    {"front": "Impeachment : procédure", "back": "La Chambre met en accusation à la majorité simple ; le Sénat juge et condamne aux 2/3 des membres présents. Peine : destitution et inéligibilité.", "tag": "notion"},
-    {"front": "Executive order", "back": "Directive du Président aux administrations, sans base constitutionnelle expresse ni domaine réservé. Il est précaire : le successeur peut l'abroger librement.", "tag": "notion"},
-    {"front": "Executive privilege", "back": "Droit du Président de refuser des informations confidentielles au Congrès ou au juge ; limité par U.S. v. Nixon (1974).", "tag": "notion"},
-    {"front": "Impoundment", "back": "Gel par le Président de crédits votés par le Congrès ; interdit par le Congressional Budget and Impoundment Control Act (1974).", "tag": "notion"},
-    {"front": "Exécutif unitaire", "back": "Théorie conservatrice née sous Reagan : le Président élu doit maîtriser entièrement la branche exécutive, sans contrôle des autres branches.", "tag": "notion"},
-    {"front": "Présidence impériale", "back": "Expression de Schlesinger (1973) désignant l'hypertrophie présidentielle. Rials la fait remonter à F. Roosevelt ; Benzina l'applique à Trump II.", "tag": "notion"},
-    {"front": "Filibuster", "back": "Obstruction parlementaire au Sénat qui impose de larges consensus ; une cause des blocages et du recours aux executive orders.", "tag": "notion"},
-    {"front": "Marbury v. Madison", "back": "1803, juge Marshall : la Cour suprême écarte le Judiciary Act de 1789 et s'attribue le contrôle de constitutionnalité des lois fédérales.", "tag": "date"},
-    {"front": "Dobbs v. Jackson Women's Health Org.", "back": "24 juin 2022 : revirement de Roe (1973) et Casey (1992) par une lecture originaliste ; l'avortement relève des États.", "tag": "date"},
-    {"front": "U.S. v. Nixon", "back": "24 juillet 1974 : le privilège de l'exécutif ne permet pas de refuser des preuves à la justice pénale. Nixon démissionne le 9 août 1974.", "tag": "date"},
-    {"front": "Dred Scott v. Sandford", "back": "1857 (et non 1837 comme l'indique le doc. 3) : deuxième annulation d'une loi fédérale ; un descendant d'esclave n'est pas citoyen.", "tag": "date"},
-    {"front": "17 septembre 1787", "back": "Adoption de la Constitution par la Convention de Philadelphie (entrée en vigueur le 4 mars 1789).", "tag": "date"},
-    {"front": "Art. I, s. 8", "back": "Compétences énumérées du Congrès (impôts, commerce interétatique, monnaie, déclaration de guerre, armées) et clause « nécessaire et convenable ».", "tag": "article"},
-    {"front": "Art. II, s. 2", "back": "Le Président est commandant en chef, a le droit de grâce, conclut les traités (2/3 du Sénat) et nomme « sur l'avis et avec le consentement du Sénat ».", "tag": "article"},
-    {"front": "Art. V", "back": "Révision : proposition par les 2/3 des deux chambres (ou convention demandée par 2/3 des États), ratification par les 3/4 des États.", "tag": "article"},
-    {"front": "Art. VI", "back": "Suprématie : la Constitution, les lois fédérales et les traités sont « la loi suprême du pays » et lient les juges des États.", "tag": "article"},
-    {"front": "14e amendement (1868)", "back": "Citoyenneté commune (droit du sol), due process et égale protection opposables aux États ; fondement de Roe et de Brown.", "tag": "article"},
-    {"front": "22e amendement (1951)", "back": "Le Président ne peut être élu plus de deux fois, en réaction aux quatre élections de F. Roosevelt.", "tag": "article"},
-    {"front": "10e amendement", "back": "Il réserve aux États (ou au peuple) les pouvoirs non délégués à l'Union.", "tag": "article"},
-    {"front": "Stéphane Rials (1984)", "back": "Régime « en droit congressionnel » ; mouvement pendulaire entre présidence forte et réaction du Congrès ; « le Président est nu, ou presque ».", "tag": "auteur"},
-    {"front": "Woodrow Wilson", "back": "Auteur de Congressional Government (1885), puis Président : « to be as big a man as he can ».", "tag": "auteur"},
-    {"front": "Schlesinger", "back": "Auteur de l'expression « présidence impériale » (1973).", "tag": "auteur"},
-    {"front": "Neustadt (selon Rials)", "back": "La séparation des pouvoirs n'empêche pas leur collaboration dans l'exercice des fonctions.", "tag": "auteur"},
-    {"front": "Présidentialisme", "back": "Déformation du régime présidentiel au profit d'un Président dominant (Amérique latine) ; à ne pas confondre avec le régime présidentiel américain, régime d'équilibre.", "tag": "régime"}
-  ],
-  "qcm": [
-    {"q": "À quelle date la Constitution des États-Unis a-t-elle été adoptée par la Convention de Philadelphie ?", "choices": ["4 mars 1789", "17 septembre 1787", "4 juillet 1776", "21 juin 1788"], "answer": 1, "explain": "Adoptée le 17 septembre 1787, elle entre en vigueur le 4 mars 1789 ; le 21 juin 1788 correspond à la 9e ratification.", "level": 1},
-    {"q": "Combien de ratifications l'art. VII exige-t-il pour l'entrée en vigueur de la Constitution ?", "choices": ["13", "7", "9", "Les 3/4 des États"], "answer": 2, "explain": "L'art. VII exige la ratification de 9 États (condition remplie par le New Hampshire le 21 juin 1788).", "level": 1},
-    {"q": "Qui préside le Sénat américain ?", "choices": ["Le Chief Justice", "Le Speaker", "Le Président des États-Unis", "Le vice-président"], "answer": 3, "explain": "Le vice-président préside le Sénat avec voix prépondérante ; le Chief Justice ne préside que le procès d'impeachment du Président.", "level": 1},
-    {"q": "Quelle est la durée du mandat des membres de la Chambre des représentants ?", "choices": ["2 ans", "4 ans", "6 ans", "1 an"], "answer": 0, "explain": "Art. I, s. 2 : les représentants sont élus pour 2 ans ; les sénateurs pour 6 ans.", "level": 1},
-    {"q": "Comment le Congrès peut-il surmonter un veto présidentiel ?", "choices": ["À la majorité simple de chaque chambre", "Aux 3/5 du Sénat", "Aux 2/3 des deux chambres réunies", "Aux 2/3 dans chacune des deux chambres"], "answer": 3, "explain": "Art. I, s. 7 : le veto est surmonté par un vote à la majorité des 2/3 dans chaque chambre, séparément.", "level": 2},
-    {"q": "À quelle majorité le Sénat condamne-t-il dans une procédure d'impeachment ?", "choices": ["2/3 des membres présents", "Majorité absolue des membres", "3/4 des membres présents", "2/3 des membres composant le Sénat"], "answer": 0, "explain": "La condamnation exige les 2/3 des membres présents ; la mise en accusation par la Chambre se fait à la majorité simple.", "level": 3},
-    {"q": "Quelle loi la Cour suprême a-t-elle écartée dans Marbury v. Madison ?", "choices": ["Le Tenure of Office Act de 1867", "Le Judiciary Act de 1789", "Le Bill of Rights", "Le Congressional Budget and Impoundment Control Act"], "answer": 1, "explain": "La Cour écarte le Judiciary Act de 1789, contraire à l'art. III, et s'attribue le contrôle de constitutionnalité.", "level": 2},
-    {"q": "Comment caractériser le contrôle de constitutionnalité américain ?", "choices": ["Concentré, a priori, par voie d'action", "Diffus, a priori, par voie d'action", "Diffus, a posteriori, par voie d'exception", "Concentré, a posteriori, par voie d'exception"], "answer": 2, "explain": "Tout juge peut écarter une loi inconstitutionnelle à l'occasion d'un litige : contrôle diffus, a posteriori, par voie d'exception.", "level": 2},
-    {"q": "De quelle année date l'arrêt Dred Scott v. Sandford ?", "choices": ["1837", "1803", "1868", "1857"], "answer": 3, "explain": "Le doc. 3 indique 1837 par erreur : l'arrêt date de 1857 (60 U.S. 393).", "level": 3},
-    {"q": "Qu'a décidé l'arrêt Dobbs (2022) ?", "choices": ["Il interdit l'avortement sur tout le territoire", "Il renvoie la question de l'avortement aux États", "Il confirme Roe v. Wade au nom du stare decisis", "Il consacre un droit fédéral à l'avortement fondé sur le 1er amendement"], "answer": 1, "explain": "Dobbs renverse Roe et Casey mais n'interdit pas l'avortement : chaque État légifère, d'où un « patchwork ».", "level": 1},
-    {"q": "À quelle date l'arrêt Dobbs a-t-il été rendu ?", "choices": ["24 juin 2022", "22 janvier 2022", "13 février 2021", "5 septembre 2022"], "answer": 0, "explain": "Dobbs v. Jackson Women's Health Org. date du 24 juin 2022 (le 5 septembre 2022 est la date de l'article de Peltier).", "level": 2},
-    {"q": "Sur quel fondement Dobbs renverse-t-il Roe v. Wade ?", "choices": ["Une lecture « Constitution vivante » du 1er amendement", "La Commerce clause", "Le principe du stare decisis", "Une lecture originaliste du 14e amendement"], "answer": 3, "explain": "Selon une lecture originaliste du 14e amendement, l'avortement n'est pas « profondément enraciné dans l'histoire et la tradition » de la nation.", "level": 2},
-    {"q": "Combien y a-t-il de grands électeurs, et quelle est la majorité absolue ?", "choices": ["535 et 268", "435 et 218", "538 et 270", "538 et 269"], "answer": 2, "explain": "Le collège électoral compte 538 grands électeurs ; la majorité absolue est de 270.", "level": 2},
-    {"q": "En quelle année le 22e amendement (limite de deux élections présidentielles) a-t-il été adopté ?", "choices": ["1951", "1933", "1967", "1913"], "answer": 0, "explain": "Le 22e amendement date de 1951, en réaction aux quatre élections de F. Roosevelt ; 1933 est le 20e, 1967 le 25e.", "level": 2},
-    {"q": "De quelle année date le 14e amendement ?", "choices": ["1791", "1865", "1913", "1868"], "answer": 3, "explain": "Le 14e amendement (1868) établit la citoyenneté commune et l'égale protection ; 1865 est le 13e (abolition de l'esclavage).", "level": 1},
-    {"q": "Quel est l'objet du 10e amendement ?", "choices": ["L'abolition de l'esclavage", "L'impôt fédéral sur le revenu", "Réserver aux États ou au peuple les pouvoirs non délégués à l'Union", "L'élection des sénateurs au suffrage direct"], "answer": 2, "explain": "Le 10e amendement (Bill of Rights, 1791) fonde le principe des compétences d'attribution de l'Union.", "level": 2},
-    {"q": "Quel amendement a instauré l'élection des sénateurs au suffrage direct ?", "choices": ["12e", "16e", "17e", "20e"], "answer": 2, "explain": "Le 17e amendement (1913) ; auparavant les sénateurs étaient élus par les législatures des États. Le 16e (1913 aussi) crée l'impôt fédéral sur le revenu.", "level": 2},
-    {"q": "Selon l'art. V, comment une révision de la Constitution est-elle ratifiée ?", "choices": ["Par les 3/4 des États", "Par les 2/3 des États", "À l'unanimité des États", "Par référendum national"], "answer": 0, "explain": "La proposition émane des 2/3 des deux chambres (ou d'une convention) et la ratification exige les 3/4 des États.", "level": 2},
-    {"q": "Quel article pose la suprématie de la Constitution, des lois fédérales et des traités ?", "choices": ["Art. V", "Art. VII", "Art. IV", "Art. VI"], "answer": 3, "explain": "L'art. VI en fait « la loi suprême du pays », qui lie les juges des États.", "level": 2},
-    {"q": "Que désigne le fédéralisme horizontal ?", "choices": ["Les relations entre l'Union et les États", "Les relations des États entre eux", "Les relations entre les trois branches du pouvoir fédéral", "Les relations entre l'Union et les États étrangers"], "answer": 1, "explain": "Le fédéralisme horizontal concerne les relations entre États (art. IV) ; le vertical, celles entre l'Union et les États.", "level": 1},
-    {"q": "Que prévoit la dormant commerce clause ?", "choices": ["Elle interdit aux États d'entraver le commerce interétatique même sans loi fédérale", "Elle autorise le Congrès à réglementer le commerce avec les nations étrangères", "Elle permet au Président de suspendre le commerce en cas d'urgence", "Elle réserve aux États la réglementation du commerce intérieur"], "answer": 0, "explain": "La dormant commerce clause est la face négative de la Commerce clause : elle limite les États même en l'absence de loi fédérale (doc. 4).", "level": 3},
-    {"q": "Quel arrêt a limité le privilège de l'exécutif ?", "choices": ["Myers v. U.S. (1926)", "INS v. Chadha (1983)", "U.S. v. Nixon (1974)", "Train v. City of New York (1975)"], "answer": 2, "explain": "U.S. v. Nixon (24 juillet 1974) : le privilège ne permet pas de refuser des preuves à la justice pénale.", "level": 2},
-    {"q": "Quel arrêt a condamné le legislative veto en juin 1983 ?", "choices": ["Clinton v. City of New York", "Myers v. U.S.", "Marbury v. Madison", "INS v. Chadha"], "answer": 3, "explain": "INS v. Chadha (juin 1983) a mis à mal le legislative veto, par lequel le Congrès s'opposait à des mesures d'exécution.", "level": 3},
-    {"q": "Quel arrêt a refusé au Président le line item veto (veto article par article) ?", "choices": ["Train v. City of New York (1975)", "Clinton v. City of New York (1998)", "Saenz v. Roe (1999)", "INS v. Chadha (1983)"], "answer": 1, "explain": "Clinton v. City of New York (1998) : le veto est global, pas article par article.", "level": 3},
-    {"q": "Qu'a jugé l'arrêt Myers v. U.S. (1926) ?", "choices": ["Le Président peut dissoudre la Chambre", "Le consentement du Sénat est requis pour révoquer un secrétaire", "Le Tenure of Office Act est inconstitutionnel : le Président révoque librement", "Le Président ne peut pas geler des crédits votés"], "answer": 2, "explain": "Myers juge inconstitutionnel le Tenure of Office Act de 1867 (au cœur de l'impeachment d'A. Johnson) : le pouvoir de révocation est libre.", "level": 3},
-    {"q": "Quel texte interdit l'impoundment ?", "choices": ["La War Powers Resolution (1973)", "Le Congressional Budget and Impoundment Control Act (1974)", "Le Tenure of Office Act (1867)", "Le Judiciary Act (1789)"], "answer": 1, "explain": "Le Budget and Impoundment Control Act de 1974, adopté dans la réaction congressionnelle au Watergate.", "level": 2},
-    {"q": "Que prévoit la War Powers Resolution de 1973 ?", "choices": ["Rapport sous 24 h, 30 jours maximum sans autorisation", "Rapport sous 72 h, 90 jours maximum sans autorisation", "Rapport sous 48 h, 90 jours maximum sans autorisation", "Rapport sous 48 h, 60 jours maximum sans autorisation"], "answer": 3, "explain": "Le Président doit faire rapport au Congrès sous 48 h, et l'engagement ne peut durer plus de 60 jours sans autorisation.", "level": 3},
-    {"q": "Qui a forgé l'expression « présidence impériale » (1973) ?", "choices": ["Rials", "Neustadt", "Schlesinger", "Wilson"], "answer": 2, "explain": "Schlesinger (1973). Rials la fait remonter à F. Roosevelt ; Benzina l'applique à Trump II.", "level": 2},
-    {"q": "Selon Rials, quel Président est le véritable créateur de la présidence impériale ?", "choices": ["Lincoln", "T. Roosevelt", "Jackson", "F. Roosevelt"], "answer": 3, "explain": "Rials désigne F. Roosevelt (New Deal, guerre, Executive Office of the President) ; Lincoln et T. Roosevelt sont des présidences fortes antérieures.", "level": 3},
-    {"q": "Comment Rials qualifie-t-il le régime américain « en droit » ?", "choices": ["Présidentialiste", "Congressionnel", "Parlementaire", "D'assemblée"], "answer": 1, "explain": "La lettre de la Constitution donne au Congrès des prérogatives « écrasantes » : le régime est « en droit congressionnel ».", "level": 2},
-    {"q": "Qui a publié Congressional Government en 1885 ?", "choices": ["Woodrow Wilson", "Alexander Hamilton", "James Madison", "Alexis de Tocqueville"], "answer": 0, "explain": "W. Wilson décrit la primauté du Congrès au XIXe siècle, avant de devenir lui-même un Président actif.", "level": 2},
-    {"q": "Quelle a été l'issue de l'impeachment d'Andrew Johnson en 1868 ?", "choices": ["Il a démissionné avant le vote", "La Chambre a refusé la mise en accusation", "Il a été acquitté : une voix a manqué au Sénat", "La Cour suprême a invalidé la procédure"], "answer": 2, "explain": "La condamnation a échoué à une voix près ; aucun Président n'a jamais été destitué.", "level": 2},
-    {"q": "Combien de Présidents américains ont été destitués à l'issue d'un impeachment ?", "choices": ["Un : Nixon", "Deux : A. Johnson et Clinton", "Un : A. Johnson", "Aucun"], "answer": 3, "explain": "A. Johnson, Clinton et Trump (deux fois) ont été acquittés ; Nixon a démissionné avant le vote.", "level": 1},
-    {"q": "Quel était le chef d'accusation du second impeachment de Trump (2021) ?", "choices": ["Abus de pouvoir", "Entrave au Congrès", "Incitation à l'insurrection", "Parjure"], "answer": 2, "explain": "En janvier 2021 : « incitation à l'insurrection ». Abus de pouvoir et entrave au Congrès visaient le premier impeachment (2019).", "level": 1},
-    {"q": "Quelle est la principale faiblesse des executive orders ?", "choices": ["Ils relèvent d'un domaine réservé que le juge ne contrôle pas", "Leur précarité : un successeur peut les abroger librement", "Ils doivent être approuvés par les 2/3 du Sénat", "Ils ne s'appliquent qu'aux États fédérés"], "answer": 1, "explain": "Sans base constitutionnelle expresse, ils sont précaires (Trump a abrogé près d'une centaine d'EO de Biden) et soumis au juge et au financement du Congrès.", "level": 1},
-    {"q": "Sous quel Président est née la théorie de l'exécutif unitaire ?", "choices": ["Nixon", "F. Roosevelt", "Trump", "Reagan"], "answer": 3, "explain": "Théorie conservatrice née sous Reagan, mobilisée par Trump II (doc. 9).", "level": 2},
-    {"q": "Qu'a jugé l'arrêt Texas v. White (1869) ?", "choices": ["L'Union est indissoluble : la sécession est impossible", "L'esclavage est aboli", "Le droit de voyager comporte trois composantes", "La ségrégation scolaire est inconstitutionnelle"], "answer": 0, "explain": "Texas v. White affirme l'indissolubilité de l'Union après la guerre de Sécession (doc. 2).", "level": 2},
-    {"q": "Quel arrêt a mis fin à la doctrine « séparés mais égaux » ?", "choices": ["Roe v. Wade (1973)", "Brown v. Board of Education (1954)", "Edwards v. California (1941)", "Dred Scott v. Sandford (1857)"], "answer": 1, "explain": "Brown (1954) est un revirement, exemple que le stare decisis n'est pas absolu.", "level": 1},
-    {"q": "En droit, qui détient l'initiative législative aux États-Unis ?", "choices": ["Le Président et le Congrès concurremment", "Le Président seul pour les lois de finances", "Les seuls membres du Congrès, le Président n'ayant qu'une initiative de fait", "Le Sénat seul pour les lois fiscales"], "answer": 2, "explain": "Le Président n'a qu'une initiative de fait (messages, parlementaires amis) ; les lois fiscales émanent d'ailleurs de la Chambre, pas du Sénat.", "level": 3},
-    {"q": "Comment Hauriou, cité par Rials, qualifie-t-il la responsabilité engagée par l'impeachment ?", "choices": ["Politique", "Politico-pénale", "Strictement civile", "Purement morale"], "answer": 1, "explain": "La responsabilité est « politico-pénale » : en principe pénale (crimes et délits majeurs), elle s'est politisée en pratique.", "level": 3}
-  ],
-  "truefalse": [
-    {"s": "Le Président des États-Unis ne peut pas dissoudre le Congrès.", "answer": true, "explain": "L'absence de dissolution est, avec l'absence de responsabilité politique, l'un des deux critères du régime présidentiel."},
-    {"s": "L'expression « séparation des pouvoirs » figure dans la Constitution de 1787.", "answer": false, "explain": "Le texte ne contient pas l'expression : la séparation résulte de l'organisation des art. I, II et III."},
-    {"s": "Le contrôle de constitutionnalité des lois est expressément prévu par l'art. III de la Constitution.", "answer": false, "explain": "Il ne figure pas dans le texte : la Cour suprême se l'est attribué dans Marbury v. Madison (1803)."},
-    {"s": "L'arrêt Dobbs (2022) interdit l'avortement sur tout le territoire américain.", "answer": false, "explain": "Dobbs renvoie la question aux États, d'où un « patchwork » de législations."},
-    {"s": "L'impeachment permet au Congrès d'engager la responsabilité politique du Président.", "answer": false, "explain": "C'est en principe une responsabilité pénale (« trahison, corruption ou autres crimes et délits majeurs »), même si elle s'est politisée."},
-    {"s": "Richard Nixon a été destitué par le Sénat en 1974.", "answer": false, "explain": "Nixon a démissionné le 9 août 1974, avant le vote ; aucun Président n'a jamais été destitué."},
-    {"s": "Bill Clinton a été mis en accusation puis acquitté (1998-1999).", "answer": true, "explain": "Impeachment lié à l'affaire Lewinsky, terminé par un acquittement au Sénat."},
-    {"s": "L'arrêt Dred Scott v. Sandford date de 1837.", "answer": false, "explain": "Erreur du doc. 3 : l'arrêt date de 1857 (60 U.S. 393)."},
-    {"s": "La majorité absolue au collège électoral est de 270 grands électeurs sur 538.", "answer": true, "explain": "538 grands électeurs, majorité absolue de 270."},
-    {"s": "En 1787, les « fédéralistes » étaient les défenseurs des droits des États.", "answer": false, "explain": "Les fédéralistes (Hamilton) voulaient un pouvoir central fort ; les défenseurs des États s'inspiraient de Jefferson."},
-    {"s": "Un executive order est l'équivalent d'un décret français pris dans un domaine réglementaire autonome.", "answer": false, "explain": "Il n'existe ni domaine réglementaire autonome ni base constitutionnelle expresse pour les executive orders."},
-    {"s": "Un executive order peut être librement abrogé par le successeur du Président qui l'a signé.", "answer": true, "explain": "C'est leur précarité : Trump a abrogé près d'une centaine d'EO de Biden."},
-    {"s": "Lorsque le Président est jugé par le Sénat, c'est le Chief Justice qui préside.", "answer": true, "explain": "Art. I, s. 3 : le Chief Justice préside lorsque le Président est jugé."},
-    {"s": "Le Congrès peut surmonter un veto présidentiel par un vote aux 2/3 dans chaque chambre.", "answer": true, "explain": "Art. I, s. 7 : le veto n'est pas absolu ; seul le pocket veto ne peut pas être surmonté."},
-    {"s": "Depuis le 17e amendement (1913), les sénateurs sont élus au suffrage direct.", "answer": true, "explain": "Ils étaient auparavant élus par les législatures des États."},
-    {"s": "Régime présidentiel et présidentialisme sont deux expressions synonymes.", "answer": false, "explain": "Le présidentialisme est une déformation au profit d'un Président dominant (Amérique latine) ; le régime américain est un régime d'équilibre."},
-    {"s": "Le vice-président préside le Sénat et y dispose d'une voix prépondérante.", "answer": true, "explain": "Art. I, s. 3."},
-    {"s": "Le Président américain dispose en droit de l'initiative législative.", "answer": false, "explain": "Il n'a qu'une initiative de fait, via ses messages et des parlementaires."},
-    {"s": "La Constitution américaine n'a été modifiée que 27 fois.", "answer": true, "explain": "Elle est rigide (art. V) et compte 27 amendements, dont les 10 du Bill of Rights."},
-    {"s": "Dans Marbury v. Madison, Marbury obtient gain de cause.", "answer": false, "explain": "Marbury perd son procès, mais la Cour gagne le pouvoir de contrôler la constitutionnalité des lois : un coup politique habile."},
-    {"s": "Aux États-Unis, tout juge peut écarter une loi qu'il estime inconstitutionnelle.", "answer": true, "explain": "Le contrôle est diffus, exercé par voie d'exception à l'occasion d'un litige."},
-    {"s": "La Chambre des représentants met le Président en accusation à la majorité des 2/3.", "answer": false, "explain": "La mise en accusation se vote à la majorité simple ; ce sont les 2/3 des présents au Sénat qui sont requis pour condamner."},
-    {"s": "Les traités conclus par le Président doivent être approuvés par les 2/3 du Sénat.", "answer": true, "explain": "Art. II, s. 2 (exemple : refus du traité de Versailles)."},
-    {"s": "Le 22e amendement, qui limite le Président à deux élections, date de 1933.", "answer": false, "explain": "Il date de 1951 ; le 20e amendement (1933) fixe les dates de début des mandats."},
-    {"s": "En 2000, G. W. Bush a été élu en ayant obtenu moins de voix que son adversaire.", "answer": true, "explain": "Environ 500 000 voix de moins : le winner takes all rend possible une victoire minoritaire en voix."}
-  ],
-  "timeline": [
-    {"year": 1787.7, "label": "17 sept. 1787", "event": "Adoption de la Constitution par la Convention de Philadelphie"},
-    {"year": 1788.5, "label": "21 juin 1788", "event": "9e ratification (New Hampshire) : la condition de l'art. VII est remplie"},
-    {"year": 1789.2, "label": "4 mars 1789", "event": "Entrée en vigueur de la Constitution (Washington élu à l'unanimité le 4 février)"},
-    {"year": 1791, "label": "1791", "event": "Bill of Rights : les 10 premiers amendements"},
-    {"year": 1803, "label": "1803", "event": "*Marbury v. Madison* : la Cour suprême crée le contrôle de constitutionnalité"},
-    {"year": 1857, "label": "1857", "event": "*Dred Scott v. Sandford* : deuxième annulation d'une loi fédérale"},
-    {"year": 1868, "label": "1868", "event": "14e amendement ; échec de l'impeachment d'A. Johnson à une voix près"},
-    {"year": 1951, "label": "1951", "event": "22e amendement : pas plus de deux élections présidentielles"},
-    {"year": 1954, "label": "1954", "event": "*Brown v. Board of Education* : fin de « séparés mais égaux »"},
-    {"year": 1973, "label": "1973", "event": "*Roe v. Wade* ; War Powers Resolution"},
-    {"year": 1974.56, "label": "24 juill. 1974", "event": "*U.S. v. Nixon* limite le privilège de l'exécutif ; démission de Nixon le 9 août"},
-    {"year": 2000.95, "label": "12 déc. 2000", "event": "*Bush v. Gore* : la Cour suprême tranche l'élection présidentielle"},
-    {"year": 2021.12, "label": "13 févr. 2021", "event": "Acquittement de Trump par le Sénat (2e impeachment, « incitation à l'insurrection »)"},
-    {"year": 2022.48, "label": "24 juin 2022", "event": "*Dobbs* renverse *Roe* et *Casey*"},
-    {"year": 2025.05, "label": "20 janv. 2025", "event": "Investiture de Trump (47e Président) : 55 executive orders jusqu'au 5 février"}
-  ],
-  "match": [
-    {"left": "Marbury v. Madison (1803)", "right": "Création du contrôle de constitutionnalité des lois"},
-    {"left": "Dobbs (2022)", "right": "Renvoie la question de l'avortement aux États"},
-    {"left": "U.S. v. Nixon (1974)", "right": "Limite le privilège de l'exécutif"},
-    {"left": "INS v. Chadha (1983)", "right": "Condamne le legislative veto"},
-    {"left": "Texas v. White (1869)", "right": "L'Union est indissoluble : pas de sécession"},
-    {"left": "Brown v. Board of Education", "right": "Fin de la doctrine « séparés mais égaux »"},
-    {"left": "Schlesinger (1973)", "right": "Forge l'expression « présidence impériale »"},
-    {"left": "S. Rials (1984)", "right": "Régime « en droit congressionnel », mouvement pendulaire"},
-    {"left": "W. Wilson (1885)", "right": "Congressional Government"},
-    {"left": "Art. V", "right": "Révision : ratification par les 3/4 des États"},
-    {"left": "Art. VI", "right": "Suprématie : « la loi suprême du pays »"},
-    {"left": "10e amendement", "right": "Pouvoirs non délégués réservés aux États ou au peuple"},
-    {"left": "22e amendement (1951)", "right": "Pas plus de deux élections présidentielles"},
-    {"left": "Exécutif unitaire", "right": "Théorie née sous Reagan : maîtrise totale de l'exécutif par le Président"}
-  ],
-  "quotes": [
-    {"before": "Les prérogatives du Congrès sont ", "answer": "écrasantes", "after": ".", "author": "S. Rials, Pouvoirs n° 29 (1984)", "distractors": ["limitées", "symboliques", "partagées"]},
-    {"before": "En face, le Président est ", "answer": "nu", "after": ", ou presque.", "author": "S. Rials, Pouvoirs n° 29 (1984)", "distractors": ["roi", "seul", "fort"]},
-    {"before": "Incapable d'agir sans doute, il peut tout ", "answer": "empêcher", "after": ".", "author": "S. Rials, à propos du Congrès (1984)", "distractors": ["décider", "contrôler", "imposer"]},
-    {"before": "les crises d'un régime parlementaire sont des crises de gouvernement alors que celles affectant un régime présidentiel sont souvent des crises de ", "answer": "régime", "after": ".", "author": "J. Hummel, JP Blog (2021)", "distractors": ["confiance", "majorité", "légitimité"]},
-    {"before": "Sans eux [les juges], la Constitution est une œuvre ", "answer": "morte", "after": ".", "author": "Tocqueville, cité par M. Peltier (2022)", "distractors": ["vivante", "inachevée", "politique"]},
-    {"before": "It is emphatically the province and duty of the Judicial Department to say what the ", "answer": "law", "after": " is.", "author": "J. Marshall, Marbury v. Madison (1803)", "distractors": ["Constitution", "truth", "people"]},
-    {"before": "The President is at liberty, both in law and conscience, to be as big a ", "answer": "man", "after": " as he can.", "author": "W. Wilson", "distractors": ["leader", "power", "nation"]},
-    {"before": "Si la première option est la bonne, alors une disposition législative contraire à la Constitution n'est pas ", "answer": "valide", "after": ".", "author": "J. Marshall, Marbury v. Madison (1803)", "distractors": ["légale", "applicable", "abrogée"]},
-    {"before": "Nous, le ", "answer": "peuple", "after": " des États-Unis, en vue de former une union plus parfaite […] nous ordonnons et établissons la présente Constitution.", "author": "Préambule de la Constitution (1787)", "distractors": ["Congrès", "nation", "États"]},
-    {"before": "la Constitution gouverne le premier jour du mandat d'un président, son dernier jour, et tous ceux ", "answer": "entre les deux", "after": ".", "author": "Acte d'accusation des démocrates contre Trump (2021)", "distractors": ["qui suivent", "de son successeur", "de crise"]}
-  ],
-  "cases": [
-    {"situation": "Le Président oppose son veto à une loi votée par le Congrès. Les parlementaires veulent malgré tout la faire entrer en vigueur. Que peuvent-ils faire, et existe-t-il une hypothèse où le Président bloque la loi sans veto exprès ?", "answer": "Le veto est un renvoi global de la loi (art. I, s. 7). Le Congrès peut le surmonter par un nouveau vote à la majorité des 2/3 dans chacune des deux chambres. Le Président dispose de 10 jours : si le Congrès s'ajourne pendant ce délai, la loi n'est pas promulguée (pocket veto) et ne peut pas être surmontée. Le Président ne peut pas non plus opposer un veto article par article (Clinton v. City of New York, 1998)."},
-    {"situation": "Un camarade soutient que l'impeachment est l'équivalent américain de la motion de censure, ce qui ferait du régime un régime parlementaire déguisé. Corrigez-le.", "answer": "L'impeachment n'est pas une responsabilité politique : il vise la « trahison, corruption ou autres crimes et délits majeurs » (art. II, s. 4), soit une responsabilité « politico-pénale » (Hauriou). La Chambre accuse à la majorité simple, le Sénat condamne aux 2/3 des présents, et la sanction est individuelle (destitution, inéligibilité). Aucun Président n'a jamais été destitué. Le régime reste présidentiel : ni responsabilité politique, ni dissolution."},
-    {"situation": "Lors d'un procès devant un tribunal d'État, un justiciable soutient que la loi qu'on lui applique est contraire à la Constitution fédérale. Le juge peut-il l'examiner et quelle est la portée de sa décision ?", "answer": "Oui. Depuis Marbury v. Madison (1803), le contrôle de constitutionnalité est diffus : tout juge, y compris d'un État (lié par l'art. VI), peut écarter une loi inconstitutionnelle, a posteriori et par voie d'exception. L'effet est relatif (limité au litige), mais il est renforcé par le stare decisis, surtout lorsque la Cour suprême se prononce."},
-    {"situation": "Un nouveau Président signe le jour de son investiture un executive order restreignant le droit du sol. Son successeur l'abroge quatre ans plus tard. Analysez la valeur et les limites de cet acte.", "answer": "L'executive order est une directive aux administrations sans base constitutionnelle expresse ni domaine réservé. Il est précaire : le successeur peut l'abroger librement. Il reste soumis au juge, notamment au regard du 14e amendement qui consacre le droit du sol, et dépend du Congrès pour son financement. Le recours massif aux EO (Trump II, exécutif unitaire) illustre la « présidence impériale », mais aussi sa fragilité."},
-    {"situation": "Pendant la crise du COVID-19, un État impose une quarantaine aux voyageurs venant d'autres États, en l'absence de politique fédérale. Ces mesures sont-elles compatibles avec le fédéralisme américain ?", "answer": "Les États gardent le pouvoir de police (santé, ordre public), car l'Union n'a que des compétences d'attribution (10e amendement). Mais ces mesures touchent le fédéralisme horizontal : elles peuvent heurter le right to travel (art. IV, s. 2 ; Saenz, 1999) et la dormant commerce clause. Selon le doc. 4, elles sont probablement constitutionnelles. Le retrait de l'Union réactive les pouvoirs des États et crée des tensions horizontales et verticales."},
-    {"situation": "Sujet de dissertation : « Le régime politique des États-Unis est-il un régime présidentiel ? » Proposez une problématique et un plan.", "answer": "Problématique : un régime conçu pour équilibrer les pouvoirs, voire favoriser le Congrès, a-t-il dérivé vers une prépondérance présidentielle, ou celle-ci reste-t-elle conditionnelle ? I. Un régime présidentiel par sa structure : A. indépendance organique (ni responsabilité ni dissolution, exécutif monocéphale élu) ; B. collaboration nécessaire (checks and balances). II. Un régime oscillant : A. une Constitution « congressionnelle » (Rials, XIXe siècle, réaction au Watergate) ; B. une présidentialisation conditionnelle (F. Roosevelt, executive orders précaires, budget, juge)."}
-  ]
+ "id": "s45",
+ "num": "4-5",
+ "title": "Le régime politique des États-Unis",
+ "theme": "Thème 4 du cours",
+ "essentials": [
+  "La **Constitution du 17 septembre 1787** est **brève** (préambule et 7 articles) et **rigide** (art. V) : elle n'a été modifiée que **27 fois**. Elle est entrée en vigueur le **4 mars 1789** après la ratification de **9 États** (art. VII).",
+  "C'est une Constitution de **compromis** (Convention de Philadelphie) : bicaméralisme (Chambre selon la population, Sénat avec égalité des États) et élection indirecte du Président. Le projet modéré retenu est inspiré par **Madison**.",
+  "Le **fédéralisme** repose sur la **suprématie** du droit fédéral (art. VI) et les **compétences d'attribution** de l'Union (art. I, s. 8) ; les autres pouvoirs reviennent aux États (**10e amendement**), dont le **pouvoir de police**.",
+  "L'Union s'est progressivement renforcée (Sécession, *Texas v. White* 1869, **14e amendement** de 1868, New Deal et *Commerce clause*) : on est passé de « the US are » à « **the US is** ».",
+  "**Marbury v. Madison (1803, Marshall)** : sans texte exprès, la Cour suprême s'attribue le **contrôle de constitutionnalité** des lois en écartant le Judiciary Act de 1789.",
+  "Le contrôle américain est **diffus** (tout juge), **a posteriori** et **par voie d'exception** ; son effet relatif est renforcé par le **stare decisis**, qui n'empêche pas les **revirements** (*Brown* 1954, *Dobbs* 2022).",
+  "**Dobbs (24 juin 2022)** renverse *Roe* (1973) et *Casey* (1992) par une **lecture originaliste** du 14e amendement : il **n'interdit pas** l'avortement, il le **renvoie aux États**.",
+  "Le **régime présidentiel** se définit par une séparation **stricte** : le Président n'est pas **responsable politiquement** devant le Congrès et ne peut pas le **dissoudre** ; l'exécutif est **monocéphale**.",
+  "Séparation stricte ne veut pas dire étanchéité : des **checks and balances** existent (veto surmontable aux **2/3** de chaque chambre, budget, consentement du Sénat, commissions d'enquête, **impeachment**).",
+  "Le Président est élu pour **4 ans** (deux élections maximum depuis le **22e amendement**, 1951) au **suffrage universel indirect** : **538 grands électeurs**, majorité de **270**, règle du **winner takes all**.",
+  "Pour **Rials**, le régime est « en droit **congressionnel** » : l'histoire suit un **mouvement pendulaire**, et la **présidence impériale** (Schlesinger, 1973) remonte à **F. Roosevelt**.",
+  "Au XXIe siècle, la polarisation et le *filibuster* poussent au **gouvernement par executive orders** (Trump II, **exécutif unitaire**) : ces actes sont **précaires**, abrogeables librement par le successeur.",
+  "La **Cour suprême** arbitre le fédéralisme et les conflits de pouvoirs (*U.S. v. Nixon*, *Bush v. Gore*) ; ses nominations politisées et ses revirements (*Dobbs*) font craindre un **gouvernement des juges** (originalisme contre « Constitution vivante »).",
+  "L'**impeachment** (Chambre à la majorité simple, Sénat aux **2/3 des présents**) est une responsabilité « **politico-pénale** », pas politique : **aucun Président n'a été destitué** (A. Johnson, Clinton, Trump x2 acquittés ; Nixon a démissionné)."
+ ],
+ "flashcards": [
+  {
+   "front": "Régime présidentiel",
+   "back": "Régime de séparation stricte des pouvoirs : l'exécutif monocéphale n'est pas responsable politiquement devant le législatif, qui ne peut pas être dissous ; des freins et contrepoids sont aménagés.",
+   "tag": "régime"
+  },
+  {
+   "front": "Checks and balances",
+   "back": "Freins et contrepoids : moyens d'action réciproques. Président : veto, messages. Congrès : override, budget, consentement du Sénat, commissions d'enquête, impeachment.",
+   "tag": "notion"
+  },
+  {
+   "front": "Exécutif monocéphale",
+   "back": "Le Président est à la fois chef de l'État et chef du gouvernement ; les secrétaires (ministres) ne dépendent que de lui.",
+   "tag": "notion"
+  },
+  {
+   "front": "Fédéralisme vertical / horizontal",
+   "back": "Vertical : relations entre l'Union et les États. Horizontal : relations des États entre eux (art. IV : pleine foi et crédit, privilèges et immunités).",
+   "tag": "notion"
+  },
+  {
+   "front": "Dormant commerce clause",
+   "back": "Principe qui interdit aux États d'entraver le commerce interétatique, même en l'absence de loi fédérale.",
+   "tag": "notion"
+  },
+  {
+   "front": "Préemption",
+   "back": "La volonté explicite du gouvernement fédéral d'agir, ou son occupation complète d'un domaine, l'emporte sur les politiques des États.",
+   "tag": "notion"
+  },
+  {
+   "front": "Judicial review",
+   "back": "Contrôle de constitutionnalité exercé par tout juge : diffus, a posteriori, par voie d'exception à l'occasion d'un litige. Effet relatif renforcé par le stare decisis.",
+   "tag": "notion"
+  },
+  {
+   "front": "Stare decisis",
+   "back": "Autorité du précédent. Ce n'est pas « un commandement inexorable » (Alito, Dobbs), d'où les revirements (Brown 1954, Dobbs 2022).",
+   "tag": "notion"
+  },
+  {
+   "front": "Originalisme / Constitution vivante",
+   "back": "Originalisme : interpréter le texte selon son sens au moment de son adoption (1868 pour le 14e amendement). Constitution vivante : l'interpréter à la lumière des évolutions sociales.",
+   "tag": "notion"
+  },
+  {
+   "front": "Winner takes all",
+   "back": "Dans chaque État, le candidat arrivé en tête remporte tous les grands électeurs : une victoire minoritaire en voix est possible (Bush 2000).",
+   "tag": "notion"
+  },
+  {
+   "front": "Pocket veto",
+   "back": "Veto « de poche » : la loi n'est pas promulguée si le Congrès s'ajourne pendant le délai de 10 jours laissé au Président (art. I, s. 7).",
+   "tag": "notion"
+  },
+  {
+   "front": "Impeachment : procédure",
+   "back": "La Chambre met en accusation à la majorité simple ; le Sénat juge et condamne aux 2/3 des membres présents. Peine : destitution et inéligibilité.",
+   "tag": "notion"
+  },
+  {
+   "front": "Executive order",
+   "back": "Directive du Président aux administrations, sans base constitutionnelle expresse ni domaine réservé. Il est précaire : le successeur peut l'abroger librement.",
+   "tag": "notion"
+  },
+  {
+   "front": "Executive privilege",
+   "back": "Droit du Président de refuser des informations confidentielles au Congrès ou au juge ; limité par U.S. v. Nixon (1974).",
+   "tag": "notion"
+  },
+  {
+   "front": "Impoundment",
+   "back": "Gel par le Président de crédits votés par le Congrès ; interdit par le Congressional Budget and Impoundment Control Act (1974).",
+   "tag": "notion"
+  },
+  {
+   "front": "Exécutif unitaire",
+   "back": "Théorie conservatrice née sous Reagan : le Président élu doit maîtriser entièrement la branche exécutive, sans contrôle des autres branches.",
+   "tag": "notion"
+  },
+  {
+   "front": "Présidence impériale",
+   "back": "Expression de Schlesinger (1973) désignant l'hypertrophie présidentielle. Rials la fait remonter à F. Roosevelt ; Benzina l'applique à Trump II.",
+   "tag": "notion"
+  },
+  {
+   "front": "Filibuster",
+   "back": "Obstruction parlementaire au Sénat qui impose de larges consensus ; une cause des blocages et du recours aux executive orders.",
+   "tag": "notion"
+  },
+  {
+   "front": "Marbury v. Madison",
+   "back": "1803, juge Marshall : la Cour suprême écarte le Judiciary Act de 1789 et s'attribue le contrôle de constitutionnalité des lois fédérales.",
+   "tag": "date"
+  },
+  {
+   "front": "Dobbs v. Jackson Women's Health Org.",
+   "back": "24 juin 2022 : revirement de Roe (1973) et Casey (1992) par une lecture originaliste ; l'avortement relève des États.",
+   "tag": "date"
+  },
+  {
+   "front": "U.S. v. Nixon",
+   "back": "24 juillet 1974 : le privilège de l'exécutif ne permet pas de refuser des preuves à la justice pénale. Nixon démissionne le 9 août 1974.",
+   "tag": "date"
+  },
+  {
+   "front": "Dred Scott v. Sandford",
+   "back": "1857 (et non 1837 comme l'indique le doc. 3) : deuxième annulation d'une loi fédérale ; un descendant d'esclave n'est pas citoyen.",
+   "tag": "date"
+  },
+  {
+   "front": "17 septembre 1787",
+   "back": "Adoption de la Constitution par la Convention de Philadelphie (entrée en vigueur le 4 mars 1789).",
+   "tag": "date"
+  },
+  {
+   "front": "Art. I, s. 8",
+   "back": "Compétences énumérées du Congrès (impôts, commerce interétatique, monnaie, déclaration de guerre, armées) et clause « nécessaire et convenable ».",
+   "tag": "article"
+  },
+  {
+   "front": "Art. II, s. 2",
+   "back": "Le Président est commandant en chef, a le droit de grâce, conclut les traités (2/3 du Sénat) et nomme « sur l'avis et avec le consentement du Sénat ».",
+   "tag": "article"
+  },
+  {
+   "front": "Art. V",
+   "back": "Révision : proposition par les 2/3 des deux chambres (ou convention demandée par 2/3 des États), ratification par les 3/4 des États.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. VI",
+   "back": "Suprématie : la Constitution, les lois fédérales et les traités sont « la loi suprême du pays » et lient les juges des États.",
+   "tag": "article"
+  },
+  {
+   "front": "14e amendement (1868)",
+   "back": "Citoyenneté commune (droit du sol), due process et égale protection opposables aux États ; fondement de Roe et de Brown.",
+   "tag": "article"
+  },
+  {
+   "front": "22e amendement (1951)",
+   "back": "Le Président ne peut être élu plus de deux fois, en réaction aux quatre élections de F. Roosevelt.",
+   "tag": "article"
+  },
+  {
+   "front": "10e amendement",
+   "back": "Il réserve aux États (ou au peuple) les pouvoirs non délégués à l'Union.",
+   "tag": "article"
+  },
+  {
+   "front": "Stéphane Rials (1984)",
+   "back": "Régime « en droit congressionnel » ; mouvement pendulaire entre présidence forte et réaction du Congrès ; « le Président est nu, ou presque ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "Woodrow Wilson",
+   "back": "Auteur de Congressional Government (1885), puis Président : « to be as big a man as he can ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "Schlesinger",
+   "back": "Auteur de l'expression « présidence impériale » (1973).",
+   "tag": "auteur"
+  },
+  {
+   "front": "Neustadt (selon Rials)",
+   "back": "La séparation des pouvoirs n'empêche pas leur collaboration dans l'exercice des fonctions.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Présidentialisme",
+   "back": "Déformation du régime présidentiel au profit d'un Président dominant (Amérique latine) ; à ne pas confondre avec le régime présidentiel américain, régime d'équilibre.",
+   "tag": "régime"
+  },
+  {
+   "front": "Commerce clause (art. I, s. 8)",
+   "back": "Compétence du Congrès sur le commerce interétatique ; avec la Spending clause, elle a servi de levier à l'extension des compétences fédérales depuis le New Deal.",
+   "tag": "notion"
+  },
+  {
+   "front": "Spending clause",
+   "back": "Pouvoir fédéral de dépenser : l'Union use d'incitations financières (aides fédérales conditionnées) pour orienter les politiques des États.",
+   "tag": "notion"
+  },
+  {
+   "front": "Legislative veto",
+   "back": "Opposition du Congrès à une mesure d'exécution ; « mis à mal » par la Cour suprême en juin 1983 (INS v. Chadha).",
+   "tag": "notion"
+  },
+  {
+   "front": "Collège électoral",
+   "back": "Grands électeurs en nombre égal aux sénateurs plus représentants de chaque État (538 au total) ; mandat « quasi impératif ».",
+   "tag": "notion"
+  },
+  {
+   "front": "Motifs de l'impeachment (art. II, s. 4)",
+   "back": "« Trahison, corruption ou autres crimes et délits majeurs » (high crimes and misdemeanors) : responsabilité « politico-pénale » (Hauriou, cité par Rials).",
+   "tag": "notion"
+  },
+  {
+   "front": "Pouvoir de police des États",
+   "back": "Compétence de principe des États (ordre public, santé) : ex. les quarantaines imposées pendant le COVID-19 (doc. 4).",
+   "tag": "notion"
+  },
+  {
+   "front": "Supralégalité constitutionnelle",
+   "back": "Selon Rials, le seul trait vraiment spécifique de la Constitution de 1787 par rapport à l'Angleterre, né de la méfiance envers le législatif britannique.",
+   "tag": "notion"
+  },
+  {
+   "front": "Constitutional avoidance",
+   "back": "Pratique des juridictions (surtout fédérées) qui évitent les questions constitutionnelles non nécessaires au litige : le contrôle est peu exercé en pratique.",
+   "tag": "notion"
+  },
+  {
+   "front": "Gouvernement des juges (États-Unis)",
+   "back": "Danger d'une Cour suprême politisée : nominations présidentielles (3 juges nommés par Trump), revirements idéologiques (Dobbs) ; Biden a créé une commission de réforme de la Cour.",
+   "tag": "notion"
+  },
+  {
+   "front": "Séparation organique et fonctionnelle",
+   "back": "Pouvoirs indépendants (ni responsabilité politique ni dissolution) ; les secrétaires ne paraissent pas devant les chambres en séance plénière, ce qui a évité le glissement vers le parlementarisme.",
+   "tag": "régime"
+  },
+  {
+   "front": "Vice-président",
+   "back": "Préside le Sénat (voix prépondérante) et succède au Président en cas de vacance.",
+   "tag": "notion"
+  },
+  {
+   "front": "Executive Office of the President",
+   "back": "Organe d'appui de la Maison-Blanche créé sous F. Roosevelt, instrument de la présidentialisation.",
+   "tag": "notion"
+  },
+  {
+   "front": "War Powers Resolution (1973)",
+   "back": "Loi de réaction au Watergate et au Vietnam : le Président doit faire rapport au Congrès sous 48 h, engagement de 60 jours maximum sans autorisation.",
+   "tag": "notion"
+  },
+  {
+   "front": "Mouvement pendulaire (Rials)",
+   "back": "XIXe : primauté du Congrès (sauf Jackson, Lincoln) ; XXe : présidentialisation (T. et F. Roosevelt, Wilson) ; années 1970 : réaction congressionnelle (Watergate) ; XXIe : gouvernement par executive orders.",
+   "tag": "régime"
+  },
+  {
+   "front": "Facteurs de la présidentialisation (XXe s.)",
+   "back": "Démocratisation de l'élection, médias de masse, crises et guerres, rôle mondial des États-Unis.",
+   "tag": "régime"
+  },
+  {
+   "front": "« Cartérisation »",
+   "back": "Expression désignant la dégradation de l'image présidentielle (Carter) dans la réaction congressionnelle des années 1970.",
+   "tag": "notion"
+  },
+  {
+   "front": "Pouvoir de la bourse",
+   "back": "Le Congrès vote la loi et le budget : il peut bloquer le Président (shutdown de 2018-2019, le plus long de l'histoire, sur le financement du mur).",
+   "tag": "notion"
+  },
+  {
+   "front": "Initiative législative de fait",
+   "back": "Le Président n'a pas l'initiative en droit ; il l'exerce en fait par ses messages et des parlementaires amis (Washington, Wilson, F. Roosevelt).",
+   "tag": "notion"
+  },
+  {
+   "front": "Convention de Philadelphie (1787)",
+   "back": "Fédéralistes centralisateurs (Hamilton, le plus radical) contre défenseurs des droits des États (inspirés par Jefferson) ; projet modéré retenu, inspiré par Madison.",
+   "tag": "date"
+  },
+  {
+   "front": "Articles de la Confédération",
+   "back": "Régime de 1776-1783 (« période critique ») dont l'échec conduit à la Convention de Philadelphie.",
+   "tag": "date"
+  },
+  {
+   "front": "Préambule (1787)",
+   "back": "« Nous, le peuple des États-Unis… » : fondement démocratique de la Constitution.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. I, s. 1",
+   "back": "Le pouvoir législatif appartient au Congrès, bicaméral (Sénat et Chambre des représentants).",
+   "tag": "article"
+  },
+  {
+   "front": "Art. I, s. 2",
+   "back": "Représentants : mandat de 2 ans, éligibilité à 25 ans, sièges selon la population ; la Chambre a seule le pouvoir de mise en accusation.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. I, s. 3",
+   "back": "Sénat : 2 sénateurs par État, 6 ans, renouvellement par tiers tous les 2 ans, 30 ans ; le vice-président le préside ; il juge les impeachments (2/3 des présents).",
+   "tag": "article"
+  },
+  {
+   "front": "Art. I, s. 7",
+   "back": "Les lois fiscales émanent de la Chambre ; veto du Président surmontable aux 2/3 de chaque chambre ; délai de 10 jours ; pocket veto.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. I, s. 9-10",
+   "back": "Garanties (habeas corpus, pas de bill of attainder ni de loi rétroactive) et interdictions faites aux États (traités, monnaie…).",
+   "tag": "article"
+  },
+  {
+   "front": "Art. II, s. 1",
+   "back": "Pouvoir exécutif confié à un Président, 4 ans, élu par des électeurs désignés par chaque État ; citoyen de naissance, 35 ans, 14 ans de résidence.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. II, s. 3",
+   "back": "Message sur l'état de l'Union, convocation extraordinaire des chambres ; le Président « veillera à ce que les lois soient fidèlement exécutées ».",
+   "tag": "article"
+  },
+  {
+   "front": "Art. III",
+   "back": "Pouvoir judiciaire (Cour suprême et cours inférieures) ; juges en fonction « aussi longtemps qu'ils en seront dignes » : inamovibilité.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. IV",
+   "back": "Pleine foi et crédit entre États, privilèges et immunités des citoyens, admission de nouveaux États, garantie d'une forme républicaine de gouvernement.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. VII",
+   "back": "Entrée en vigueur après la ratification de 9 États (New Hampshire, 21 juin 1788).",
+   "tag": "article"
+  },
+  {
+   "front": "12e amendement (1804)",
+   "back": "Vote distinct pour le Président et le vice-président.",
+   "tag": "article"
+  },
+  {
+   "front": "13e amendement (1865)",
+   "back": "Abolition de l'esclavage.",
+   "tag": "article"
+  },
+  {
+   "front": "16e amendement (1913)",
+   "back": "Impôt fédéral sur le revenu.",
+   "tag": "article"
+  },
+  {
+   "front": "17e amendement (1913)",
+   "back": "Élection des sénateurs au suffrage direct (auparavant par les législatures des États).",
+   "tag": "article"
+  },
+  {
+   "front": "20e amendement (1933)",
+   "back": "Dates de début des mandats : investiture fixée au 20 janvier.",
+   "tag": "article"
+  },
+  {
+   "front": "25e amendement (1967)",
+   "back": "Vacance et incapacité du Président.",
+   "tag": "article"
+  },
+  {
+   "front": "Roe v. Wade",
+   "back": "1973 : droit à l'avortement fondé sur le 14e amendement (critère de la viabilité) ; renversé par Dobbs (2022).",
+   "tag": "date"
+  },
+  {
+   "front": "Planned Parenthood v. Casey",
+   "back": "1992 : maintien de Roe au nom du stare decisis, critère de la « charge excessive » (undue burden).",
+   "tag": "date"
+  },
+  {
+   "front": "Myers v. U.S.",
+   "back": "1926 : le Tenure of Office Act de 1867 est inconstitutionnel ; le Président révoque librement.",
+   "tag": "date"
+  },
+  {
+   "front": "Edwards v. California",
+   "back": "1941 : inconstitutionnalité des lois restreignant la circulation des plus pauvres.",
+   "tag": "date"
+  },
+  {
+   "front": "Train v. City of New York",
+   "back": "1975 : limite au pouvoir présidentiel de geler des fonds votés.",
+   "tag": "date"
+  },
+  {
+   "front": "Clinton v. City of New York",
+   "back": "1998 : pas de line item veto (veto article par article).",
+   "tag": "date"
+  },
+  {
+   "front": "Saenz v. Roe",
+   "back": "1999 : trois composantes du right to travel (fondé notamment sur l'art. IV, s. 2).",
+   "tag": "date"
+  },
+  {
+   "front": "Bush v. Gore",
+   "back": "12 décembre 2000 : la Cour suprême tranche l'élection présidentielle de 2000 (Floride).",
+   "tag": "date"
+  },
+  {
+   "front": "Trump v. Hawaii",
+   "back": "2018 : validation du « Muslim ban ».",
+   "tag": "date"
+  },
+  {
+   "front": "Missouri v. Holland",
+   "back": "Arrêt illustrant la « Constitution vivante » : texte à interpréter à la lumière des évolutions sociales.",
+   "tag": "date"
+  },
+  {
+   "front": "Texas v. White",
+   "back": "1869 : l'Union est indissoluble, la sécession est impossible.",
+   "tag": "date"
+  },
+  {
+   "front": "Brown v. Board of Education",
+   "back": "1954 : fin de la doctrine « séparés mais égaux » (revirement).",
+   "tag": "date"
+  },
+  {
+   "front": "INS v. Chadha",
+   "back": "Juin 1983 : condamnation du legislative veto.",
+   "tag": "date"
+  },
+  {
+   "front": "Doc. 2 : R. Blaise (2008)",
+   "back": "Les États-Unis, « décentralisés à l'extrême » (codes de la route, fiscalité, peine de mort) ; unité renforcée : « the US is » ; élection au « suffrage universel indirect pondéré ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "Doc. 4 : Laporte et Michaut (2020)",
+   "back": "Quarantaines COVID entre États : right to travel et dormant commerce clause en cause, mais mesures probablement constitutionnelles ; fédéralismes horizontal et vertical liés.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Doc. 5 : M. Peltier (2022)",
+   "back": "« La fin de Roe v. Wade » : Dobbs, lecture originaliste, « patchwork » de législations, Cour perçue comme politique.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Doc. 6 : Vie-publique.fr (2020)",
+   "back": "Procédure présidentielle : primaires ou caucus, conventions (le « ticket »), 538 grands électeurs (winner takes all), vote en décembre, investiture le 20 janvier.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Doc. 8 : J. Hummel (2021)",
+   "back": "L'impeachment oscille entre faute pénale et politique ; l'acquittement de Trump montre la fragilité des checks and balances : crises présidentielles = « crises de régime ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "Doc. 9 : S. Benzina (2025)",
+   "back": "« La présidence impériale » : 55 executive orders en 15 jours (exécutif unitaire), actes précaires abrogeables par le successeur.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Tocqueville (cité par Peltier)",
+   "back": "La Cour suprême, gardienne de la Constitution : « Sans eux, la Constitution est une œuvre morte ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "Truman",
+   "back": "Le Président doit « persuader » : illustration du marchandage avec le Congrès.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Bagehot (cité par Hummel)",
+   "back": "« les Américains seuls peuvent marcher avec un pareil système, grâce au respect qu'ils ont pour leur pacte fondamental ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "Hauriou (cité par Rials)",
+   "back": "La responsabilité engagée par l'impeachment est « politico-pénale ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "Jackson (1829-1837)",
+   "back": "Exception au déclin présidentiel du XIXe : empire du Président sur le Cabinet, veto politique.",
+   "tag": "date"
+  },
+  {
+   "front": "Lincoln (1861-1865)",
+   "back": "Guerre de Sécession : doctrine de l'emergency, présidence forte suivie de la réaction contre A. Johnson.",
+   "tag": "date"
+  },
+  {
+   "front": "F. Roosevelt (1933-1945)",
+   "back": "New Deal, Executive Office of the President, 631 vetos, 4 élections ; véritable créateur de la présidence impériale selon Rials.",
+   "tag": "date"
+  },
+  {
+   "front": "Trump II : instruments",
+   "back": "Exécutif unitaire, DOGE, gel de crédits, EO sur le droit du sol ; précédents créés « par sédimentation ».",
+   "tag": "date"
+  }
+ ],
+ "qcm": [
+  {
+   "q": "À quelle date la Constitution des États-Unis a-t-elle été adoptée par la Convention de Philadelphie ?",
+   "choices": [
+    "4 mars 1789",
+    "17 septembre 1787",
+    "4 juillet 1776",
+    "21 juin 1788"
+   ],
+   "answer": 1,
+   "explain": "Adoptée le 17 septembre 1787, elle entre en vigueur le 4 mars 1789 ; le 21 juin 1788 correspond à la 9e ratification.",
+   "level": 1
+  },
+  {
+   "q": "Combien de ratifications l'art. VII exige-t-il pour l'entrée en vigueur de la Constitution ?",
+   "choices": [
+    "13",
+    "7",
+    "9",
+    "Les 3/4 des États"
+   ],
+   "answer": 2,
+   "explain": "L'art. VII exige la ratification de 9 États (condition remplie par le New Hampshire le 21 juin 1788).",
+   "level": 1
+  },
+  {
+   "q": "Qui préside le Sénat américain ?",
+   "choices": [
+    "Le Chief Justice",
+    "Le Speaker",
+    "Le Président des États-Unis",
+    "Le vice-président"
+   ],
+   "answer": 3,
+   "explain": "Le vice-président préside le Sénat avec voix prépondérante ; le Chief Justice ne préside que le procès d'impeachment du Président.",
+   "level": 1
+  },
+  {
+   "q": "Quelle est la durée du mandat des membres de la Chambre des représentants ?",
+   "choices": [
+    "2 ans",
+    "4 ans",
+    "6 ans",
+    "1 an"
+   ],
+   "answer": 0,
+   "explain": "Art. I, s. 2 : les représentants sont élus pour 2 ans ; les sénateurs pour 6 ans.",
+   "level": 1
+  },
+  {
+   "q": "Comment le Congrès peut-il surmonter un veto présidentiel ?",
+   "choices": [
+    "À la majorité simple de chaque chambre",
+    "Aux 3/5 du Sénat",
+    "Aux 2/3 des deux chambres réunies",
+    "Aux 2/3 dans chacune des deux chambres"
+   ],
+   "answer": 3,
+   "explain": "Art. I, s. 7 : le veto est surmonté par un vote à la majorité des 2/3 dans chaque chambre, séparément.",
+   "level": 2
+  },
+  {
+   "q": "À quelle majorité le Sénat condamne-t-il dans une procédure d'impeachment ?",
+   "choices": [
+    "2/3 des membres présents",
+    "Majorité absolue des membres",
+    "3/4 des membres présents",
+    "2/3 des membres composant le Sénat"
+   ],
+   "answer": 0,
+   "explain": "La condamnation exige les 2/3 des membres présents ; la mise en accusation par la Chambre se fait à la majorité simple.",
+   "level": 3
+  },
+  {
+   "q": "Quelle loi la Cour suprême a-t-elle écartée dans Marbury v. Madison ?",
+   "choices": [
+    "Le Tenure of Office Act de 1867",
+    "Le Judiciary Act de 1789",
+    "Le Bill of Rights",
+    "Le Congressional Budget and Impoundment Control Act"
+   ],
+   "answer": 1,
+   "explain": "La Cour écarte le Judiciary Act de 1789, contraire à l'art. III, et s'attribue le contrôle de constitutionnalité.",
+   "level": 2
+  },
+  {
+   "q": "Comment caractériser le contrôle de constitutionnalité américain ?",
+   "choices": [
+    "Concentré, a priori, par voie d'action",
+    "Diffus, a priori, par voie d'action",
+    "Diffus, a posteriori, par voie d'exception",
+    "Concentré, a posteriori, par voie d'exception"
+   ],
+   "answer": 2,
+   "explain": "Tout juge peut écarter une loi inconstitutionnelle à l'occasion d'un litige : contrôle diffus, a posteriori, par voie d'exception.",
+   "level": 2
+  },
+  {
+   "q": "De quelle année date l'arrêt Dred Scott v. Sandford ?",
+   "choices": [
+    "1837",
+    "1803",
+    "1868",
+    "1857"
+   ],
+   "answer": 3,
+   "explain": "Le doc. 3 indique 1837 par erreur : l'arrêt date de 1857 (60 U.S. 393).",
+   "level": 3
+  },
+  {
+   "q": "Qu'a décidé l'arrêt Dobbs (2022) ?",
+   "choices": [
+    "Il interdit l'avortement sur tout le territoire",
+    "Il renvoie la question de l'avortement aux États",
+    "Il confirme Roe v. Wade au nom du stare decisis",
+    "Il consacre un droit fédéral à l'avortement fondé sur le 1er amendement"
+   ],
+   "answer": 1,
+   "explain": "Dobbs renverse Roe et Casey mais n'interdit pas l'avortement : chaque État légifère, d'où un « patchwork ».",
+   "level": 1
+  },
+  {
+   "q": "À quelle date l'arrêt Dobbs a-t-il été rendu ?",
+   "choices": [
+    "24 juin 2022",
+    "22 janvier 2022",
+    "13 février 2021",
+    "5 septembre 2022"
+   ],
+   "answer": 0,
+   "explain": "Dobbs v. Jackson Women's Health Org. date du 24 juin 2022 (le 5 septembre 2022 est la date de l'article de Peltier).",
+   "level": 2
+  },
+  {
+   "q": "Sur quel fondement Dobbs renverse-t-il Roe v. Wade ?",
+   "choices": [
+    "Une lecture « Constitution vivante » du 1er amendement",
+    "La Commerce clause",
+    "Le principe du stare decisis",
+    "Une lecture originaliste du 14e amendement"
+   ],
+   "answer": 3,
+   "explain": "Selon une lecture originaliste du 14e amendement, l'avortement n'est pas « profondément enraciné dans l'histoire et la tradition » de la nation.",
+   "level": 2
+  },
+  {
+   "q": "Combien y a-t-il de grands électeurs, et quelle est la majorité absolue ?",
+   "choices": [
+    "535 et 268",
+    "435 et 218",
+    "538 et 270",
+    "538 et 269"
+   ],
+   "answer": 2,
+   "explain": "Le collège électoral compte 538 grands électeurs ; la majorité absolue est de 270.",
+   "level": 2
+  },
+  {
+   "q": "En quelle année le 22e amendement (limite de deux élections présidentielles) a-t-il été adopté ?",
+   "choices": [
+    "1951",
+    "1933",
+    "1967",
+    "1913"
+   ],
+   "answer": 0,
+   "explain": "Le 22e amendement date de 1951, en réaction aux quatre élections de F. Roosevelt ; 1933 est le 20e, 1967 le 25e.",
+   "level": 2
+  },
+  {
+   "q": "De quelle année date le 14e amendement ?",
+   "choices": [
+    "1791",
+    "1865",
+    "1913",
+    "1868"
+   ],
+   "answer": 3,
+   "explain": "Le 14e amendement (1868) établit la citoyenneté commune et l'égale protection ; 1865 est le 13e (abolition de l'esclavage).",
+   "level": 1
+  },
+  {
+   "q": "Quel est l'objet du 10e amendement ?",
+   "choices": [
+    "L'abolition de l'esclavage",
+    "L'impôt fédéral sur le revenu",
+    "Réserver aux États ou au peuple les pouvoirs non délégués à l'Union",
+    "L'élection des sénateurs au suffrage direct"
+   ],
+   "answer": 2,
+   "explain": "Le 10e amendement (Bill of Rights, 1791) fonde le principe des compétences d'attribution de l'Union.",
+   "level": 2
+  },
+  {
+   "q": "Quel amendement a instauré l'élection des sénateurs au suffrage direct ?",
+   "choices": [
+    "12e",
+    "16e",
+    "17e",
+    "20e"
+   ],
+   "answer": 2,
+   "explain": "Le 17e amendement (1913) ; auparavant les sénateurs étaient élus par les législatures des États. Le 16e (1913 aussi) crée l'impôt fédéral sur le revenu.",
+   "level": 2
+  },
+  {
+   "q": "Selon l'art. V, comment une révision de la Constitution est-elle ratifiée ?",
+   "choices": [
+    "Par les 3/4 des États",
+    "Par les 2/3 des États",
+    "À l'unanimité des États",
+    "Par référendum national"
+   ],
+   "answer": 0,
+   "explain": "La proposition émane des 2/3 des deux chambres (ou d'une convention) et la ratification exige les 3/4 des États.",
+   "level": 2
+  },
+  {
+   "q": "Quel article pose la suprématie de la Constitution, des lois fédérales et des traités ?",
+   "choices": [
+    "Art. V",
+    "Art. VII",
+    "Art. IV",
+    "Art. VI"
+   ],
+   "answer": 3,
+   "explain": "L'art. VI en fait « la loi suprême du pays », qui lie les juges des États.",
+   "level": 2
+  },
+  {
+   "q": "Que désigne le fédéralisme horizontal ?",
+   "choices": [
+    "Les relations entre l'Union et les États",
+    "Les relations des États entre eux",
+    "Les relations entre les trois branches du pouvoir fédéral",
+    "Les relations entre l'Union et les États étrangers"
+   ],
+   "answer": 1,
+   "explain": "Le fédéralisme horizontal concerne les relations entre États (art. IV) ; le vertical, celles entre l'Union et les États.",
+   "level": 1
+  },
+  {
+   "q": "Que prévoit la dormant commerce clause ?",
+   "choices": [
+    "Elle interdit aux États d'entraver le commerce interétatique même sans loi fédérale",
+    "Elle autorise le Congrès à réglementer le commerce avec les nations étrangères",
+    "Elle permet au Président de suspendre le commerce en cas d'urgence",
+    "Elle réserve aux États la réglementation du commerce intérieur"
+   ],
+   "answer": 0,
+   "explain": "La dormant commerce clause est la face négative de la Commerce clause : elle limite les États même en l'absence de loi fédérale (doc. 4).",
+   "level": 3
+  },
+  {
+   "q": "Quel arrêt a limité le privilège de l'exécutif ?",
+   "choices": [
+    "Myers v. U.S. (1926)",
+    "INS v. Chadha (1983)",
+    "U.S. v. Nixon (1974)",
+    "Train v. City of New York (1975)"
+   ],
+   "answer": 2,
+   "explain": "U.S. v. Nixon (24 juillet 1974) : le privilège ne permet pas de refuser des preuves à la justice pénale.",
+   "level": 2
+  },
+  {
+   "q": "Quel arrêt a condamné le legislative veto en juin 1983 ?",
+   "choices": [
+    "Clinton v. City of New York",
+    "Myers v. U.S.",
+    "Marbury v. Madison",
+    "INS v. Chadha"
+   ],
+   "answer": 3,
+   "explain": "INS v. Chadha (juin 1983) a mis à mal le legislative veto, par lequel le Congrès s'opposait à des mesures d'exécution.",
+   "level": 3
+  },
+  {
+   "q": "Quel arrêt a refusé au Président le line item veto (veto article par article) ?",
+   "choices": [
+    "Train v. City of New York (1975)",
+    "Clinton v. City of New York (1998)",
+    "Saenz v. Roe (1999)",
+    "INS v. Chadha (1983)"
+   ],
+   "answer": 1,
+   "explain": "Clinton v. City of New York (1998) : le veto est global, pas article par article.",
+   "level": 3
+  },
+  {
+   "q": "Qu'a jugé l'arrêt Myers v. U.S. (1926) ?",
+   "choices": [
+    "Le Président peut dissoudre la Chambre",
+    "Le consentement du Sénat est requis pour révoquer un secrétaire",
+    "Le Tenure of Office Act est inconstitutionnel : le Président révoque librement",
+    "Le Président ne peut pas geler des crédits votés"
+   ],
+   "answer": 2,
+   "explain": "Myers juge inconstitutionnel le Tenure of Office Act de 1867 (au cœur de l'impeachment d'A. Johnson) : le pouvoir de révocation est libre.",
+   "level": 3
+  },
+  {
+   "q": "Quel texte interdit l'impoundment ?",
+   "choices": [
+    "La War Powers Resolution (1973)",
+    "Le Congressional Budget and Impoundment Control Act (1974)",
+    "Le Tenure of Office Act (1867)",
+    "Le Judiciary Act (1789)"
+   ],
+   "answer": 1,
+   "explain": "Le Budget and Impoundment Control Act de 1974, adopté dans la réaction congressionnelle au Watergate.",
+   "level": 2
+  },
+  {
+   "q": "Que prévoit la War Powers Resolution de 1973 ?",
+   "choices": [
+    "Rapport sous 24 h, 30 jours maximum sans autorisation",
+    "Rapport sous 72 h, 90 jours maximum sans autorisation",
+    "Rapport sous 48 h, 90 jours maximum sans autorisation",
+    "Rapport sous 48 h, 60 jours maximum sans autorisation"
+   ],
+   "answer": 3,
+   "explain": "Le Président doit faire rapport au Congrès sous 48 h, et l'engagement ne peut durer plus de 60 jours sans autorisation.",
+   "level": 3
+  },
+  {
+   "q": "Qui a forgé l'expression « présidence impériale » (1973) ?",
+   "choices": [
+    "Rials",
+    "Neustadt",
+    "Schlesinger",
+    "Wilson"
+   ],
+   "answer": 2,
+   "explain": "Schlesinger (1973). Rials la fait remonter à F. Roosevelt ; Benzina l'applique à Trump II.",
+   "level": 2
+  },
+  {
+   "q": "Selon Rials, quel Président est le véritable créateur de la présidence impériale ?",
+   "choices": [
+    "Lincoln",
+    "T. Roosevelt",
+    "Jackson",
+    "F. Roosevelt"
+   ],
+   "answer": 3,
+   "explain": "Rials désigne F. Roosevelt (New Deal, guerre, Executive Office of the President) ; Lincoln et T. Roosevelt sont des présidences fortes antérieures.",
+   "level": 3
+  },
+  {
+   "q": "Comment Rials qualifie-t-il le régime américain « en droit » ?",
+   "choices": [
+    "Présidentialiste",
+    "Congressionnel",
+    "Parlementaire",
+    "D'assemblée"
+   ],
+   "answer": 1,
+   "explain": "La lettre de la Constitution donne au Congrès des prérogatives « écrasantes » : le régime est « en droit congressionnel ».",
+   "level": 2
+  },
+  {
+   "q": "Qui a publié Congressional Government en 1885 ?",
+   "choices": [
+    "Woodrow Wilson",
+    "Alexander Hamilton",
+    "James Madison",
+    "Alexis de Tocqueville"
+   ],
+   "answer": 0,
+   "explain": "W. Wilson décrit la primauté du Congrès au XIXe siècle, avant de devenir lui-même un Président actif.",
+   "level": 2
+  },
+  {
+   "q": "Quelle a été l'issue de l'impeachment d'Andrew Johnson en 1868 ?",
+   "choices": [
+    "Il a démissionné avant le vote",
+    "La Chambre a refusé la mise en accusation",
+    "Il a été acquitté : une voix a manqué au Sénat",
+    "La Cour suprême a invalidé la procédure"
+   ],
+   "answer": 2,
+   "explain": "La condamnation a échoué à une voix près ; aucun Président n'a jamais été destitué.",
+   "level": 2
+  },
+  {
+   "q": "Combien de Présidents américains ont été destitués à l'issue d'un impeachment ?",
+   "choices": [
+    "Un : Nixon",
+    "Deux : A. Johnson et Clinton",
+    "Un : A. Johnson",
+    "Aucun"
+   ],
+   "answer": 3,
+   "explain": "A. Johnson, Clinton et Trump (deux fois) ont été acquittés ; Nixon a démissionné avant le vote.",
+   "level": 1
+  },
+  {
+   "q": "Quel était le chef d'accusation du second impeachment de Trump (2021) ?",
+   "choices": [
+    "Abus de pouvoir",
+    "Entrave au Congrès",
+    "Incitation à l'insurrection",
+    "Parjure"
+   ],
+   "answer": 2,
+   "explain": "En janvier 2021 : « incitation à l'insurrection ». Abus de pouvoir et entrave au Congrès visaient le premier impeachment (2019).",
+   "level": 1
+  },
+  {
+   "q": "Quelle est la principale faiblesse des executive orders ?",
+   "choices": [
+    "Ils relèvent d'un domaine réservé que le juge ne contrôle pas",
+    "Leur précarité : un successeur peut les abroger librement",
+    "Ils doivent être approuvés par les 2/3 du Sénat",
+    "Ils ne s'appliquent qu'aux États fédérés"
+   ],
+   "answer": 1,
+   "explain": "Sans base constitutionnelle expresse, ils sont précaires (Trump a abrogé près d'une centaine d'EO de Biden) et soumis au juge et au financement du Congrès.",
+   "level": 1
+  },
+  {
+   "q": "Sous quel Président est née la théorie de l'exécutif unitaire ?",
+   "choices": [
+    "Nixon",
+    "F. Roosevelt",
+    "Trump",
+    "Reagan"
+   ],
+   "answer": 3,
+   "explain": "Théorie conservatrice née sous Reagan, mobilisée par Trump II (doc. 9).",
+   "level": 2
+  },
+  {
+   "q": "Qu'a jugé l'arrêt Texas v. White (1869) ?",
+   "choices": [
+    "L'Union est indissoluble : la sécession est impossible",
+    "L'esclavage est aboli",
+    "Le droit de voyager comporte trois composantes",
+    "La ségrégation scolaire est inconstitutionnelle"
+   ],
+   "answer": 0,
+   "explain": "Texas v. White affirme l'indissolubilité de l'Union après la guerre de Sécession (doc. 2).",
+   "level": 2
+  },
+  {
+   "q": "Quel arrêt a mis fin à la doctrine « séparés mais égaux » ?",
+   "choices": [
+    "Roe v. Wade (1973)",
+    "Brown v. Board of Education (1954)",
+    "Edwards v. California (1941)",
+    "Dred Scott v. Sandford (1857)"
+   ],
+   "answer": 1,
+   "explain": "Brown (1954) est un revirement, exemple que le stare decisis n'est pas absolu.",
+   "level": 1
+  },
+  {
+   "q": "En droit, qui détient l'initiative législative aux États-Unis ?",
+   "choices": [
+    "Le Président et le Congrès concurremment",
+    "Le Président seul pour les lois de finances",
+    "Les seuls membres du Congrès, le Président n'ayant qu'une initiative de fait",
+    "Le Sénat seul pour les lois fiscales"
+   ],
+   "answer": 2,
+   "explain": "Le Président n'a qu'une initiative de fait (messages, parlementaires amis) ; les lois fiscales émanent d'ailleurs de la Chambre, pas du Sénat.",
+   "level": 3
+  },
+  {
+   "q": "Comment Hauriou, cité par Rials, qualifie-t-il la responsabilité engagée par l'impeachment ?",
+   "choices": [
+    "Politique",
+    "Politico-pénale",
+    "Strictement civile",
+    "Purement morale"
+   ],
+   "answer": 1,
+   "explain": "La responsabilité est « politico-pénale » : en principe pénale (crimes et délits majeurs), elle s'est politisée en pratique.",
+   "level": 3
+  },
+  {
+   "q": "Quel est l'âge d'éligibilité à la Chambre des représentants ?",
+   "choices": [
+    "25 ans",
+    "30 ans",
+    "35 ans",
+    "21 ans"
+   ],
+   "answer": 0,
+   "explain": "Art. I, s. 2 : 25 ans pour la Chambre ; 30 ans pour le Sénat, 35 ans pour la présidence.",
+   "level": 2
+  },
+  {
+   "q": "Combien de temps dure le mandat d'un sénateur et comment le Sénat est-il renouvelé ?",
+   "choices": [
+    "4 ans, renouvellement intégral",
+    "6 ans, renouvellement par tiers tous les 2 ans",
+    "6 ans, renouvellement par moitié tous les 3 ans",
+    "2 ans, renouvellement intégral"
+   ],
+   "answer": 1,
+   "explain": "Art. I, s. 3 : 2 sénateurs par État, élus pour 6 ans, Sénat renouvelé par tiers tous les 2 ans.",
+   "level": 2
+  },
+  {
+   "q": "De quelle chambre doivent émaner les lois fiscales ?",
+   "choices": [
+    "Du Sénat",
+    "Indifféremment de l'une ou l'autre",
+    "De la Chambre des représentants",
+    "Du Président, par message"
+   ],
+   "answer": 2,
+   "explain": "Art. I, s. 7 : les lois fiscales émanent de la Chambre des représentants.",
+   "level": 2
+  },
+  {
+   "q": "Parmi ces conditions, laquelle n'est PAS exigée par l'art. II, s. 1 pour être Président ?",
+   "choices": [
+    "Être citoyen de naissance",
+    "Avoir 35 ans",
+    "Avoir résidé 14 ans aux États-Unis",
+    "Avoir siégé au Congrès"
+   ],
+   "answer": 3,
+   "explain": "Art. II, s. 1 : citoyen de naissance, 35 ans, 14 ans de résidence ; aucune expérience parlementaire n'est requise.",
+   "level": 2
+  },
+  {
+   "q": "Quelle disposition fait du Président le commandant en chef et lui confie la conclusion des traités ?",
+   "choices": [
+    "Art. II, s. 2",
+    "Art. I, s. 8",
+    "Art. II, s. 3",
+    "Art. IV"
+   ],
+   "answer": 0,
+   "explain": "Art. II, s. 2 : commandant en chef, droit de grâce, traités (2/3 du Sénat), nominations avec le consentement du Sénat.",
+   "level": 2
+  },
+  {
+   "q": "Qui détient le pouvoir de déclarer la guerre selon la Constitution ?",
+   "choices": [
+    "Le Président, commandant en chef",
+    "Le Congrès (art. I, s. 8)",
+    "Le Sénat seul",
+    "Le Président avec l'accord de la Cour suprême"
+   ],
+   "answer": 1,
+   "explain": "La déclaration de guerre figure parmi les compétences énumérées du Congrès (art. I, s. 8) ; le Président n'est que commandant en chef.",
+   "level": 2
+  },
+  {
+   "q": "Que garantit l'art. III aux juges fédéraux ?",
+   "choices": [
+    "Un mandat de 10 ans",
+    "L'élection par le peuple",
+    "L'inamovibilité : ils restent en fonction « aussi longtemps qu'ils en seront dignes »",
+    "Un mandat aligné sur celui du Président"
+   ],
+   "answer": 2,
+   "explain": "L'art. III assure l'inamovibilité (nomination à vie) des juges de la Cour suprême et des cours inférieures.",
+   "level": 1
+  },
+  {
+   "q": "Quel article organise la « pleine foi et crédit » entre les États ?",
+   "choices": [
+    "Art. VI",
+    "Art. I",
+    "Art. V",
+    "Art. IV"
+   ],
+   "answer": 3,
+   "explain": "L'art. IV régit le fédéralisme horizontal : pleine foi et crédit, privilèges et immunités, garantie républicaine.",
+   "level": 2
+  },
+  {
+   "q": "Quelle règle de l'art. V est intangible sans le consentement de l'État concerné ?",
+   "choices": [
+    "L'égalité de suffrage des États au Sénat",
+    "Le mandat présidentiel de 4 ans",
+    "Le nombre de grands électeurs",
+    "Le Bill of Rights"
+   ],
+   "answer": 0,
+   "explain": "Aucun État ne peut être privé de son égalité de suffrage au Sénat sans son consentement.",
+   "level": 3
+  },
+  {
+   "q": "Quel amendement a aboli l'esclavage (1865) ?",
+   "choices": [
+    "12e",
+    "13e",
+    "14e",
+    "16e"
+   ],
+   "answer": 1,
+   "explain": "Le 13e amendement (1865) ; le 14e (1868) établit la citoyenneté commune.",
+   "level": 1
+  },
+  {
+   "q": "Quel est l'objet du 20e amendement (1933) ?",
+   "choices": [
+    "La limitation à deux mandats",
+    "L'impôt fédéral sur le revenu",
+    "Les dates de début des mandats (investiture le 20 janvier)",
+    "L'incapacité du Président"
+   ],
+   "answer": 2,
+   "explain": "Le 20e amendement fixe le début des mandats ; la limitation à deux élections est le 22e (1951), l'incapacité le 25e (1967).",
+   "level": 2
+  },
+  {
+   "q": "Quel amendement traite de la vacance et de l'incapacité du Président ?",
+   "choices": [
+    "20e (1933)",
+    "22e (1951)",
+    "12e (1804)",
+    "25e (1967)"
+   ],
+   "answer": 3,
+   "explain": "Le 25e amendement (1967) ; pour Rials, ces amendements n'ont affecté la présidence que « de façon accessoire ».",
+   "level": 2
+  },
+  {
+   "q": "Selon Rials, les 12e, 20e, 22e et 25e amendements ont affecté la présidence…",
+   "choices": [
+    "de façon accessoire",
+    "de façon décisive, au profit du Congrès",
+    "en instaurant la responsabilité politique",
+    "en supprimant le collège électoral"
+   ],
+   "answer": 0,
+   "explain": "Pour Rials, le compromis originaire de 1787 n'a pas été modifié : ces amendements ne l'ont touché que « de façon accessoire ».",
+   "level": 3
+  },
+  {
+   "q": "Quel critère l'arrêt Planned Parenthood v. Casey (1992) a-t-il retenu ?",
+   "choices": [
+    "La viabilité du fœtus",
+    "La « charge excessive » (undue burden)",
+    "L'enracinement dans l'histoire et la tradition",
+    "Le droit de l'État de tout interdire"
+   ],
+   "answer": 1,
+   "explain": "Casey maintient Roe au nom du stare decisis mais retient le critère de l'undue burden ; la viabilité est le critère de Roe.",
+   "level": 3
+  },
+  {
+   "q": "Quel arrêt a dégagé trois composantes du right to travel ?",
+   "choices": [
+    "Edwards v. California (1941)",
+    "Texas v. White (1869)",
+    "Saenz v. Roe (1999)",
+    "Trump v. Hawaii (2018)"
+   ],
+   "answer": 2,
+   "explain": "Saenz v. Roe (1999), invoqué par le doc. 4 à propos des quarantaines COVID.",
+   "level": 3
+  },
+  {
+   "q": "Qu'a jugé l'arrêt Edwards v. California (1941) ?",
+   "choices": [
+    "L'Union est indissoluble",
+    "Le Muslim ban est valide",
+    "Le Président ne peut pas geler des fonds votés",
+    "Les lois restreignant la circulation des plus pauvres sont inconstitutionnelles"
+   ],
+   "answer": 3,
+   "explain": "Edwards v. California protège la libre circulation entre États.",
+   "level": 3
+  },
+  {
+   "q": "Quel arrêt de 2018 a validé le « Muslim ban » ?",
+   "choices": [
+    "Trump v. Hawaii",
+    "Bush v. Gore",
+    "Dobbs v. Jackson",
+    "Clinton v. City of New York"
+   ],
+   "answer": 0,
+   "explain": "Trump v. Hawaii (2018), cité par Benzina (doc. 9).",
+   "level": 2
+  },
+  {
+   "q": "Quel arrêt est associé à la conception d'une « Constitution vivante » ?",
+   "choices": [
+    "Dobbs v. Jackson",
+    "Missouri v. Holland",
+    "Dred Scott v. Sandford",
+    "Marbury v. Madison"
+   ],
+   "answer": 1,
+   "explain": "Missouri v. Holland présente la Constitution comme un texte vivant ; Dobbs et Dred Scott relèvent de l'originalisme.",
+   "level": 3
+  },
+  {
+   "q": "Quel arrêt limite le pouvoir présidentiel de geler des fonds votés par le Congrès ?",
+   "choices": [
+    "Myers v. U.S. (1926)",
+    "U.S. v. Nixon (1974)",
+    "Train v. City of New York (1975)",
+    "INS v. Chadha (1983)"
+   ],
+   "answer": 2,
+   "explain": "Train v. City of New York (1975), dans la lignée de l'interdiction de l'impoundment (1974).",
+   "level": 3
+  },
+  {
+   "q": "Qui était le plus radical des « fédéralistes » à la Convention de Philadelphie ?",
+   "choices": [
+    "Jefferson",
+    "Madison",
+    "Washington",
+    "Hamilton"
+   ],
+   "answer": 3,
+   "explain": "Hamilton voulait un pouvoir central et un exécutif puissants ; Madison inspira le projet modéré retenu, Jefferson les défenseurs des États.",
+   "level": 2
+  },
+  {
+   "q": "Quel est, selon Rials, le seul trait vraiment spécifique de la Constitution de 1787 par rapport à l'Angleterre ?",
+   "choices": [
+    "La supralégalité constitutionnelle",
+    "Le bicaméralisme",
+    "L'exécutif monocéphale",
+    "Le droit de veto"
+   ],
+   "answer": 0,
+   "explain": "La supralégalité est née de la méfiance envers le législatif britannique.",
+   "level": 3
+  },
+  {
+   "q": "Selon le doc. 2 (Blaise), comment qualifier les États-Unis ?",
+   "choices": [
+    "Un État unitaire décentralisé",
+    "Un pays « décentralisé à l'extrême »",
+    "Une confédération d'États souverains",
+    "Un État centralisé à la française"
+   ],
+   "answer": 1,
+   "explain": "Codes de la route, fiscalités et peine de mort varient d'un État à l'autre ; l'unité s'est pourtant renforcée (« the US is »).",
+   "level": 1
+  },
+  {
+   "q": "Comment Blaise (doc. 2) qualifie-t-il le mode d'élection présidentielle ?",
+   "choices": [
+    "Suffrage universel direct majoritaire",
+    "Suffrage restreint censitaire",
+    "« Suffrage universel indirect pondéré »",
+    "Élection par le Congrès"
+   ],
+   "answer": 2,
+   "explain": "Le Président est désigné par les grands électeurs, répartis État par État.",
+   "level": 2
+  },
+  {
+   "q": "Dans quel ordre se déroule l'élection présidentielle (doc. 6) ?",
+   "choices": [
+    "Conventions, primaires, élection des grands électeurs, investiture",
+    "Élection des grands électeurs, primaires, conventions, investiture",
+    "Primaires, élection des grands électeurs, conventions, investiture",
+    "Primaires ou caucus, conventions, élection des grands électeurs, vote en décembre, investiture"
+   ],
+   "answer": 3,
+   "explain": "Primaires ou caucus, conventions nationales (le « ticket »), élection des 538 grands électeurs, vote officiel en décembre, investiture le 20 janvier.",
+   "level": 2
+  },
+  {
+   "q": "Combien d'executive orders Trump a-t-il signés en 15 jours selon Benzina (doc. 9) ?",
+   "choices": [
+    "55",
+    "25",
+    "100",
+    "15"
+   ],
+   "answer": 0,
+   "explain": "55 EO entre le 20 janvier et le 5 février 2025.",
+   "level": 2
+  },
+  {
+   "q": "Quel mécanisme explique en partie le recours aux executive orders au XXIe siècle ?",
+   "choices": [
+    "Le droit de dissolution",
+    "Le filibuster et la polarisation partisane au Sénat",
+    "La responsabilité politique des secrétaires",
+    "Le legislative veto"
+   ],
+   "answer": 1,
+   "explain": "Le filibuster impose de larges consensus, d'où des blocages que le Président contourne par EO.",
+   "level": 2
+  },
+  {
+   "q": "Pourquoi le régime américain n'a-t-il pas glissé vers le parlementarisme ?",
+   "choices": [
+    "Parce que le Président peut dissoudre la Chambre",
+    "Parce que le Sénat peut censurer les secrétaires",
+    "Parce que les secrétaires ne paraissent pas devant les chambres en séance plénière",
+    "Parce que le vice-président est issu du Congrès"
+   ],
+   "answer": 2,
+   "explain": "L'absence des secrétaires en séance plénière a préservé la séparation organique.",
+   "level": 3
+  },
+  {
+   "q": "Qui a créé l'Executive Office of the President ?",
+   "choices": [
+    "Washington",
+    "Wilson",
+    "Nixon",
+    "F. Roosevelt"
+   ],
+   "answer": 3,
+   "explain": "Sous F. Roosevelt (New Deal), président de 631 vetos et de 4 élections.",
+   "level": 2
+  },
+  {
+   "q": "Quel exemple illustre le pouvoir de la bourse du Congrès ?",
+   "choices": [
+    "Le shutdown de 2018-2019",
+    "Le Muslim ban de 2017",
+    "Le New Deal",
+    "Les fireside chats"
+   ],
+   "answer": 0,
+   "explain": "Le shutdown de 2018-2019, le plus long de l'histoire, sur le financement du mur à la frontière mexicaine.",
+   "level": 2
+  },
+  {
+   "q": "Quel exemple illustre le pouvoir du Sénat en matière de traités ?",
+   "choices": [
+    "La ratification du traité de Paris de 1783",
+    "Le refus de ratifier le traité de Versailles",
+    "L'adoption de la War Powers Resolution",
+    "Le rejet de l'impeachment de Clinton"
+   ],
+   "answer": 1,
+   "explain": "Le Sénat a refusé de ratifier le traité de Versailles (Wilson), exemple de l'exigence des 2/3.",
+   "level": 2
+  },
+  {
+   "q": "À partir de quel Président la présidence entre-t-elle en déclin au XIXe siècle, selon Rials ?",
+   "choices": [
+    "Jackson",
+    "Lincoln",
+    "Monroe (1817)",
+    "Jefferson"
+   ],
+   "answer": 2,
+   "explain": "À partir de Monroe en 1817, déclin accepté, à la notable exception de Jackson.",
+   "level": 3
+  },
+  {
+   "q": "Quel Président est associé aux « fireside chats », instrument de leadership de l'opinion ?",
+   "choices": [
+    "T. Roosevelt",
+    "Truman",
+    "Wilson",
+    "F. Roosevelt"
+   ],
+   "answer": 3,
+   "explain": "Les causeries au coin du feu de F. Roosevelt illustrent le leadership présidentiel sur l'opinion.",
+   "level": 2
+  },
+  {
+   "q": "Quelle expression Hummel emploie-t-il pour décrire l'attitude des sénateurs républicains envers Trump en 2021 ?",
+   "choices": [
+    "Un « pacte faustien »",
+    "Une « union sacrée »",
+    "Une « cohabitation »",
+    "Un « gouvernement des juges »"
+   ],
+   "answer": 0,
+   "explain": "Ayant passé un « pacte faustien » avec Trump, les sénateurs républicains ont neutralisé l'impeachment.",
+   "level": 3
+  },
+  {
+   "q": "Comment les executive orders peuvent-ils, malgré leur précarité, renforcer la présidence ?",
+   "choices": [
+    "En devenant automatiquement des lois",
+    "En créant des précédents « par sédimentation »",
+    "En liant le successeur",
+    "En échappant au contrôle du juge"
+   ],
+   "answer": 1,
+   "explain": "Benzina : les actions du Président et le laissez-faire du Congrès créent des précédents qui, par sédimentation, repoussent les limites du pouvoir.",
+   "level": 3
+  },
+  {
+   "q": "Combien de juges de la Cour suprême Trump a-t-il nommés lors de son premier mandat ?",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 2,
+   "explain": "Trois juges nommés par Trump, ce qui a permis le revirement de Dobbs.",
+   "level": 2
+  },
+  {
+   "q": "Comment le contrôle de constitutionnalité est-il en pratique, selon le doc. 3 ?",
+   "choices": [
+    "Très fréquent au niveau fédéré",
+    "Réservé à la Cour suprême",
+    "Systématique avant la promulgation",
+    "Peu exercé (constitutional avoidance)"
+   ],
+   "answer": 3,
+   "explain": "Les juridictions évitent les questions constitutionnelles non nécessaires au litige.",
+   "level": 3
+  }
+ ],
+ "truefalse": [
+  {
+   "s": "Le Président des États-Unis ne peut pas dissoudre le Congrès.",
+   "answer": true,
+   "explain": "L'absence de dissolution est, avec l'absence de responsabilité politique, l'un des deux critères du régime présidentiel."
+  },
+  {
+   "s": "L'expression « séparation des pouvoirs » figure dans la Constitution de 1787.",
+   "answer": false,
+   "explain": "Le texte ne contient pas l'expression : la séparation résulte de l'organisation des art. I, II et III."
+  },
+  {
+   "s": "Le contrôle de constitutionnalité des lois est expressément prévu par l'art. III de la Constitution.",
+   "answer": false,
+   "explain": "Il ne figure pas dans le texte : la Cour suprême se l'est attribué dans Marbury v. Madison (1803)."
+  },
+  {
+   "s": "L'arrêt Dobbs (2022) interdit l'avortement sur tout le territoire américain.",
+   "answer": false,
+   "explain": "Dobbs renvoie la question aux États, d'où un « patchwork » de législations."
+  },
+  {
+   "s": "L'impeachment permet au Congrès d'engager la responsabilité politique du Président.",
+   "answer": false,
+   "explain": "C'est en principe une responsabilité pénale (« trahison, corruption ou autres crimes et délits majeurs »), même si elle s'est politisée."
+  },
+  {
+   "s": "Richard Nixon a été destitué par le Sénat en 1974.",
+   "answer": false,
+   "explain": "Nixon a démissionné le 9 août 1974, avant le vote ; aucun Président n'a jamais été destitué."
+  },
+  {
+   "s": "Bill Clinton a été mis en accusation puis acquitté (1998-1999).",
+   "answer": true,
+   "explain": "Impeachment lié à l'affaire Lewinsky, terminé par un acquittement au Sénat."
+  },
+  {
+   "s": "L'arrêt Dred Scott v. Sandford date de 1837.",
+   "answer": false,
+   "explain": "Erreur du doc. 3 : l'arrêt date de 1857 (60 U.S. 393)."
+  },
+  {
+   "s": "La majorité absolue au collège électoral est de 270 grands électeurs sur 538.",
+   "answer": true,
+   "explain": "538 grands électeurs, majorité absolue de 270."
+  },
+  {
+   "s": "En 1787, les « fédéralistes » étaient les défenseurs des droits des États.",
+   "answer": false,
+   "explain": "Les fédéralistes (Hamilton) voulaient un pouvoir central fort ; les défenseurs des États s'inspiraient de Jefferson."
+  },
+  {
+   "s": "Un executive order est l'équivalent d'un décret français pris dans un domaine réglementaire autonome.",
+   "answer": false,
+   "explain": "Il n'existe ni domaine réglementaire autonome ni base constitutionnelle expresse pour les executive orders."
+  },
+  {
+   "s": "Un executive order peut être librement abrogé par le successeur du Président qui l'a signé.",
+   "answer": true,
+   "explain": "C'est leur précarité : Trump a abrogé près d'une centaine d'EO de Biden."
+  },
+  {
+   "s": "Lorsque le Président est jugé par le Sénat, c'est le Chief Justice qui préside.",
+   "answer": true,
+   "explain": "Art. I, s. 3 : le Chief Justice préside lorsque le Président est jugé."
+  },
+  {
+   "s": "Le Congrès peut surmonter un veto présidentiel par un vote aux 2/3 dans chaque chambre.",
+   "answer": true,
+   "explain": "Art. I, s. 7 : le veto n'est pas absolu ; seul le pocket veto ne peut pas être surmonté."
+  },
+  {
+   "s": "Depuis le 17e amendement (1913), les sénateurs sont élus au suffrage direct.",
+   "answer": true,
+   "explain": "Ils étaient auparavant élus par les législatures des États."
+  },
+  {
+   "s": "Régime présidentiel et présidentialisme sont deux expressions synonymes.",
+   "answer": false,
+   "explain": "Le présidentialisme est une déformation au profit d'un Président dominant (Amérique latine) ; le régime américain est un régime d'équilibre."
+  },
+  {
+   "s": "Le vice-président préside le Sénat et y dispose d'une voix prépondérante.",
+   "answer": true,
+   "explain": "Art. I, s. 3."
+  },
+  {
+   "s": "Le Président américain dispose en droit de l'initiative législative.",
+   "answer": false,
+   "explain": "Il n'a qu'une initiative de fait, via ses messages et des parlementaires."
+  },
+  {
+   "s": "La Constitution américaine n'a été modifiée que 27 fois.",
+   "answer": true,
+   "explain": "Elle est rigide (art. V) et compte 27 amendements, dont les 10 du Bill of Rights."
+  },
+  {
+   "s": "Dans Marbury v. Madison, Marbury obtient gain de cause.",
+   "answer": false,
+   "explain": "Marbury perd son procès, mais la Cour gagne le pouvoir de contrôler la constitutionnalité des lois : un coup politique habile."
+  },
+  {
+   "s": "Aux États-Unis, tout juge peut écarter une loi qu'il estime inconstitutionnelle.",
+   "answer": true,
+   "explain": "Le contrôle est diffus, exercé par voie d'exception à l'occasion d'un litige."
+  },
+  {
+   "s": "La Chambre des représentants met le Président en accusation à la majorité des 2/3.",
+   "answer": false,
+   "explain": "La mise en accusation se vote à la majorité simple ; ce sont les 2/3 des présents au Sénat qui sont requis pour condamner."
+  },
+  {
+   "s": "Les traités conclus par le Président doivent être approuvés par les 2/3 du Sénat.",
+   "answer": true,
+   "explain": "Art. II, s. 2 (exemple : refus du traité de Versailles)."
+  },
+  {
+   "s": "Le 22e amendement, qui limite le Président à deux élections, date de 1933.",
+   "answer": false,
+   "explain": "Il date de 1951 ; le 20e amendement (1933) fixe les dates de début des mandats."
+  },
+  {
+   "s": "En 2000, G. W. Bush a été élu en ayant obtenu moins de voix que son adversaire.",
+   "answer": true,
+   "explain": "Environ 500 000 voix de moins : le winner takes all rend possible une victoire minoritaire en voix."
+  },
+  {
+   "s": "Les chiffres de grands électeurs par État donnés par le doc. 6 (Californie 55, Texas 38) sont toujours valables.",
+   "answer": false,
+   "explain": "Ils valent pour 2020 et ont changé après le recensement de 2020 ; seuls le total (538) et la majorité (270) restent fixes."
+  },
+  {
+   "s": "Selon Rials, la lettre de la Constitution de 1787 avantage plutôt le Congrès.",
+   "answer": true,
+   "explain": "Le régime est « en droit congressionnel » : « Les prérogatives du Congrès sont écrasantes »."
+  },
+  {
+   "s": "Pour Rials, la qualification « présidentiel » du régime américain est ancienne et parfaitement exacte.",
+   "answer": false,
+   "explain": "Elle est tardive et trompeuse : la lettre de la Constitution est plutôt « congressionnelle »."
+  },
+  {
+   "s": "Les États fédérés américains conservent le pouvoir de police (ordre public, santé).",
+   "answer": true,
+   "explain": "L'Union n'a que des compétences d'attribution ; les États gardent le reste (10e amendement), d'où les quarantaines COVID."
+  },
+  {
+   "s": "Le Congrès dispose d'une compétence générale, les États n'ayant que des compétences d'attribution.",
+   "answer": false,
+   "explain": "C'est l'inverse : l'Union a des compétences d'attribution (art. I, s. 8), les États la compétence de droit commun (10e amendement)."
+  },
+  {
+   "s": "Selon le doc. 4, les quarantaines imposées par des États aux voyageurs d'autres États sont probablement constitutionnelles.",
+   "answer": true,
+   "explain": "Elles mettent en cause le right to travel et la dormant commerce clause, mais restent probablement constitutionnelles."
+  },
+  {
+   "s": "Selon le doc. 2, à la fin du XIXe siècle on ne dit plus « the US is » mais « the US are ».",
+   "answer": false,
+   "explain": "C'est l'inverse : on ne dit plus « the US are » mais bien « the US is », signe du renforcement de l'unité."
+  },
+  {
+   "s": "Le stare decisis est, selon le juge Alito, « un commandement inexorable ».",
+   "answer": false,
+   "explain": "Alito affirme justement que le précédent n'est pas un commandement inexorable, ce qui justifie le revirement de Dobbs."
+  },
+  {
+   "s": "Le juge Alito affirme que Dobbs « concerne le droit constitutionnel à l'avortement et aucun autre droit ».",
+   "answer": true,
+   "explain": "Mais l'opinion dissidente estime que tous les droits sans histoire remontant au milieu du XIXe siècle sont en danger."
+  },
+  {
+   "s": "Le Président peut opposer un veto article par article (line item veto).",
+   "answer": false,
+   "explain": "Clinton v. City of New York (1998) : le veto est global."
+  },
+  {
+   "s": "Le premier impeachment de Trump (décembre 2019) portait sur l'abus de pouvoir et l'entrave au Congrès.",
+   "answer": true,
+   "explain": "Le second (janvier 2021) portait sur l'« incitation à l'insurrection »."
+  },
+  {
+   "s": "Le Tenure of Office Act de 1867 a été jugé inconstitutionnel par l'arrêt Myers v. U.S. (1926).",
+   "answer": true,
+   "explain": "Le Président révoque librement ses collaborateurs."
+  },
+  {
+   "s": "Le Président peut librement geler des crédits votés par le Congrès (impoundment).",
+   "answer": false,
+   "explain": "L'impoundment est interdit par le Budget and Impoundment Control Act (1974) ; voir aussi Train v. City of New York (1975)."
+  },
+  {
+   "s": "L'égalité de suffrage des États au Sénat peut être supprimée par une révision ordinaire de l'art. V.",
+   "answer": false,
+   "explain": "Elle est intangible sans le consentement de l'État concerné."
+  },
+  {
+   "s": "Les juges de la Cour suprême sont nommés à vie, sur l'avis et avec le consentement du Sénat.",
+   "answer": true,
+   "explain": "Art. II, s. 2 (nomination) et art. III (« aussi longtemps qu'ils en seront dignes »)."
+  },
+  {
+   "s": "Le contrôle de constitutionnalité est très fréquemment exercé par les juridictions américaines.",
+   "answer": false,
+   "explain": "Il est peu exercé en pratique : les juges évitent les questions constitutionnelles inutiles (constitutional avoidance)."
+  },
+  {
+   "s": "Sous Nixon, le Sénat a refusé de confirmer deux nominations à la Cour suprême.",
+   "answer": true,
+   "explain": "Exemple du pouvoir de consentement du Sénat (art. II, s. 2)."
+  },
+  {
+   "s": "Le Président est élu au suffrage universel direct.",
+   "answer": false,
+   "explain": "Il est élu au suffrage universel indirect par 538 grands électeurs (« suffrage universel indirect pondéré », Blaise)."
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1776,
+   "label": "1776-1783",
+   "event": "Indépendance ; Articles de la Confédération (« période critique »)"
+  },
+  {
+   "year": 1787.7,
+   "label": "17 sept. 1787",
+   "event": "Adoption de la Constitution par la Convention de Philadelphie"
+  },
+  {
+   "year": 1788.5,
+   "label": "21 juin 1788",
+   "event": "9e ratification (New Hampshire) : la condition de l'art. VII est remplie"
+  },
+  {
+   "year": 1789.2,
+   "label": "4 mars 1789",
+   "event": "Entrée en vigueur de la Constitution (Washington élu à l'unanimité le 4 février)"
+  },
+  {
+   "year": 1791,
+   "label": "1791",
+   "event": "Bill of Rights : les 10 premiers amendements"
+  },
+  {
+   "year": 1803,
+   "label": "1803",
+   "event": "*Marbury v. Madison* : la Cour suprême crée le contrôle de constitutionnalité"
+  },
+  {
+   "year": 1829,
+   "label": "1829-1837",
+   "event": "Présidence de Jackson : empire sur le Cabinet, veto politique"
+  },
+  {
+   "year": 1857,
+   "label": "1857",
+   "event": "*Dred Scott v. Sandford* : deuxième annulation d'une loi fédérale"
+  },
+  {
+   "year": 1861,
+   "label": "1861-1865",
+   "event": "Guerre de Sécession : doctrine de l'*emergency* (Lincoln)"
+  },
+  {
+   "year": 1868,
+   "label": "1868",
+   "event": "14e amendement ; échec de l'impeachment d'A. Johnson à une voix près"
+  },
+  {
+   "year": 1885,
+   "label": "1885",
+   "event": "W. Wilson publie *Congressional Government*"
+  },
+  {
+   "year": 1933,
+   "label": "1933-1945",
+   "event": "F. Roosevelt : New Deal, *Executive Office of the President*, 631 vetos"
+  },
+  {
+   "year": 1951,
+   "label": "1951",
+   "event": "22e amendement : pas plus de deux élections présidentielles"
+  },
+  {
+   "year": 1954,
+   "label": "1954",
+   "event": "*Brown v. Board of Education* : fin de « séparés mais égaux »"
+  },
+  {
+   "year": 1973,
+   "label": "1973",
+   "event": "*Roe v. Wade* ; War Powers Resolution"
+  },
+  {
+   "year": 1974.56,
+   "label": "24 juill. 1974",
+   "event": "*U.S. v. Nixon* limite le privilège de l'exécutif ; démission de Nixon le 9 août ; *Budget and Impoundment Control Act*"
+  },
+  {
+   "year": 1999,
+   "label": "1998-1999",
+   "event": "Impeachment de Clinton (affaire Lewinsky), acquitté"
+  },
+  {
+   "year": 2000.95,
+   "label": "12 déc. 2000",
+   "event": "*Bush v. Gore* : la Cour suprême tranche l'élection présidentielle"
+  },
+  {
+   "year": 2019.95,
+   "label": "Déc. 2019",
+   "event": "1er impeachment de Trump (abus de pouvoir, entrave au Congrès)"
+  },
+  {
+   "year": 2021.12,
+   "label": "13 févr. 2021",
+   "event": "Acquittement de Trump par le Sénat (2e impeachment, « incitation à l'insurrection »)"
+  },
+  {
+   "year": 2022.48,
+   "label": "24 juin 2022",
+   "event": "*Dobbs* renverse *Roe* et *Casey*"
+  },
+  {
+   "year": 2025.05,
+   "label": "20 janv. 2025",
+   "event": "Investiture de Trump (47e Président) : 55 executive orders jusqu'au 5 février"
+  }
+ ],
+ "match": [
+  {
+   "left": "Marbury v. Madison (1803)",
+   "right": "Création du contrôle de constitutionnalité des lois"
+  },
+  {
+   "left": "Dobbs (2022)",
+   "right": "Renvoie la question de l'avortement aux États"
+  },
+  {
+   "left": "U.S. v. Nixon (1974)",
+   "right": "Limite le privilège de l'exécutif"
+  },
+  {
+   "left": "INS v. Chadha (1983)",
+   "right": "Condamne le legislative veto"
+  },
+  {
+   "left": "Texas v. White (1869)",
+   "right": "L'Union est indissoluble : pas de sécession"
+  },
+  {
+   "left": "Brown v. Board of Education",
+   "right": "Fin de la doctrine « séparés mais égaux »"
+  },
+  {
+   "left": "Schlesinger (1973)",
+   "right": "Forge l'expression « présidence impériale »"
+  },
+  {
+   "left": "S. Rials (1984)",
+   "right": "Régime « en droit congressionnel », mouvement pendulaire"
+  },
+  {
+   "left": "W. Wilson (1885)",
+   "right": "Congressional Government"
+  },
+  {
+   "left": "Art. V",
+   "right": "Révision : ratification par les 3/4 des États"
+  },
+  {
+   "left": "Art. VI",
+   "right": "Suprématie : « la loi suprême du pays »"
+  },
+  {
+   "left": "10e amendement",
+   "right": "Pouvoirs non délégués réservés aux États ou au peuple"
+  },
+  {
+   "left": "22e amendement (1951)",
+   "right": "Pas plus de deux élections présidentielles"
+  },
+  {
+   "left": "Exécutif unitaire",
+   "right": "Théorie née sous Reagan : maîtrise totale de l'exécutif par le Président"
+  },
+  {
+   "left": "R. Blaise (doc. 2)",
+   "right": "États-Unis « décentralisés à l'extrême » ; « the US is »"
+  },
+  {
+   "left": "Laporte et Michaut (doc. 4)",
+   "right": "Quarantaines COVID, right to travel et dormant commerce clause"
+  },
+  {
+   "left": "M. Peltier (doc. 5)",
+   "right": "« La fin de Roe v. Wade » : un patchwork de législations"
+  },
+  {
+   "left": "Vie-publique.fr (doc. 6)",
+   "right": "Procédure électorale : primaires, conventions, grands électeurs"
+  },
+  {
+   "left": "J. Hummel (doc. 8)",
+   "right": "L'impeachment de Trump, révélateur d'une « crise de régime »"
+  },
+  {
+   "left": "S. Benzina (doc. 9)",
+   "right": "55 executive orders en 15 jours : la présidence impériale"
+  },
+  {
+   "left": "Planned Parenthood v. Casey (1992)",
+   "right": "Maintien de Roe, critère de l'undue burden"
+  },
+  {
+   "left": "Saenz v. Roe (1999)",
+   "right": "Trois composantes du right to travel"
+  },
+  {
+   "left": "Clinton v. City of New York (1998)",
+   "right": "Pas de line item veto"
+  },
+  {
+   "left": "Myers v. U.S. (1926)",
+   "right": "Le Président révoque librement (Tenure of Office Act censuré)"
+  },
+  {
+   "left": "Missouri v. Holland",
+   "right": "Conception d'une « Constitution vivante »"
+  },
+  {
+   "left": "Trump v. Hawaii (2018)",
+   "right": "Validation du « Muslim ban »"
+  },
+  {
+   "left": "13e amendement (1865)",
+   "right": "Abolition de l'esclavage"
+  },
+  {
+   "left": "17e amendement (1913)",
+   "right": "Élection des sénateurs au suffrage direct"
+  },
+  {
+   "left": "Hauriou (cité par Rials)",
+   "right": "Responsabilité « politico-pénale » de l'impeachment"
+  }
+ ],
+ "quotes": [
+  {
+   "before": "Les prérogatives du Congrès sont ",
+   "answer": "écrasantes",
+   "after": ".",
+   "author": "S. Rials, Pouvoirs n° 29 (1984)",
+   "distractors": [
+    "limitées",
+    "symboliques",
+    "partagées"
+   ]
+  },
+  {
+   "before": "En face, le Président est ",
+   "answer": "nu",
+   "after": ", ou presque.",
+   "author": "S. Rials, Pouvoirs n° 29 (1984)",
+   "distractors": [
+    "roi",
+    "seul",
+    "fort"
+   ]
+  },
+  {
+   "before": "Incapable d'agir sans doute, il peut tout ",
+   "answer": "empêcher",
+   "after": ".",
+   "author": "S. Rials, à propos du Congrès (1984)",
+   "distractors": [
+    "décider",
+    "contrôler",
+    "imposer"
+   ]
+  },
+  {
+   "before": "les crises d'un régime parlementaire sont des crises de gouvernement alors que celles affectant un régime présidentiel sont souvent des crises de ",
+   "answer": "régime",
+   "after": ".",
+   "author": "J. Hummel, JP Blog (2021)",
+   "distractors": [
+    "confiance",
+    "majorité",
+    "légitimité"
+   ]
+  },
+  {
+   "before": "Sans eux [les juges], la Constitution est une œuvre ",
+   "answer": "morte",
+   "after": ".",
+   "author": "Tocqueville, cité par M. Peltier (2022)",
+   "distractors": [
+    "vivante",
+    "inachevée",
+    "politique"
+   ]
+  },
+  {
+   "before": "It is emphatically the province and duty of the Judicial Department to say what the ",
+   "answer": "law",
+   "after": " is.",
+   "author": "J. Marshall, Marbury v. Madison (1803)",
+   "distractors": [
+    "Constitution",
+    "truth",
+    "people"
+   ]
+  },
+  {
+   "before": "The President is at liberty, both in law and conscience, to be as big a ",
+   "answer": "man",
+   "after": " as he can.",
+   "author": "W. Wilson",
+   "distractors": [
+    "leader",
+    "power",
+    "nation"
+   ]
+  },
+  {
+   "before": "Si la première option est la bonne, alors une disposition législative contraire à la Constitution n'est pas ",
+   "answer": "valide",
+   "after": ".",
+   "author": "J. Marshall, Marbury v. Madison (1803)",
+   "distractors": [
+    "légale",
+    "applicable",
+    "abrogée"
+   ]
+  },
+  {
+   "before": "Nous, le ",
+   "answer": "peuple",
+   "after": " des États-Unis, en vue de former une union plus parfaite […] nous ordonnons et établissons la présente Constitution.",
+   "author": "Préambule de la Constitution (1787)",
+   "distractors": [
+    "Congrès",
+    "nation",
+    "États"
+   ]
+  },
+  {
+   "before": "la Constitution gouverne le premier jour du mandat d'un président, son dernier jour, et tous ceux ",
+   "answer": "entre les deux",
+   "after": ".",
+   "author": "Acte d'accusation des démocrates contre Trump (2021)",
+   "distractors": [
+    "qui suivent",
+    "de son successeur",
+    "de crise"
+   ]
+  },
+  {
+   "before": "[le régime présidentiel] se caractérise par une séparation des pouvoirs assez stricte en excluant la responsabilité politique de l'exécutif-monocéphale-devant le législatif, en ne lui conférant pas, symétriquement, le droit de ",
+   "answer": "dissoudre",
+   "after": " ce dernier, et en agençant divers freins et contrepoids.",
+   "author": "S. Rials, Pouvoirs n° 29 (1984)",
+   "distractors": [
+    "censurer",
+    "convoquer",
+    "contrôler"
+   ]
+  },
+  {
+   "before": "la séparation des pouvoirs n'empêche pas leur ",
+   "answer": "collaboration",
+   "after": " dans l'exercice des fonctions.",
+   "author": "S. Rials, paraphrasant Neustadt (1984)",
+   "distractors": [
+    "confusion",
+    "hiérarchie",
+    "rivalité"
+   ]
+  },
+  {
+   "before": "Je reste assis toute la journée à essayer de ",
+   "answer": "persuader",
+   "after": " des gens de faire ce qu'ils devraient avoir le bon sens de faire sans que j'aie besoin de les persuader.",
+   "author": "Truman",
+   "distractors": [
+    "contraindre",
+    "convaincre",
+    "commander"
+   ]
+  },
+  {
+   "before": "les Américains seuls peuvent marcher avec un pareil système, grâce au respect qu'ils ont pour leur ",
+   "answer": "pacte fondamental",
+   "after": ".",
+   "author": "Bagehot, cité par J. Hummel (2021)",
+   "distractors": [
+    "président",
+    "Congrès",
+    "drapeau"
+   ]
+  },
+  {
+   "before": "notre décision concerne le droit constitutionnel à l'avortement et aucun autre ",
+   "answer": "droit",
+   "after": ".",
+   "author": "Juge Alito, Dobbs (2022)",
+   "distractors": [
+    "État",
+    "précédent",
+    "amendement"
+   ]
+  },
+  {
+   "before": "Soit la majorité ne croit pas vraiment à son propre raisonnement. Soit, si elle y croit, tous les droits qui n'ont pas d'histoire remontant au milieu du ",
+   "answer": "XIXe siècle",
+   "after": " sont en danger.",
+   "author": "Opinion dissidente, Dobbs (2022)",
+   "distractors": [
+    "XVIIIe siècle",
+    "XXe siècle",
+    "Moyen Âge"
+   ]
+  },
+  {
+   "before": "on ne dit plus \"the US are\" mais bien \"the US ",
+   "answer": "is",
+   "after": "\".",
+   "author": "R. Blaise, Le Taurillon (2008)",
+   "distractors": [
+    "were",
+    "was",
+    "be"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "situation": "Le Président oppose son veto à une loi votée par le Congrès. Les parlementaires veulent malgré tout la faire entrer en vigueur. Que peuvent-ils faire, et existe-t-il une hypothèse où le Président bloque la loi sans veto exprès ?",
+   "answer": "Le veto est un renvoi global de la loi (art. I, s. 7). Le Congrès peut le surmonter par un nouveau vote à la majorité des 2/3 dans chacune des deux chambres. Le Président dispose de 10 jours : si le Congrès s'ajourne pendant ce délai, la loi n'est pas promulguée (pocket veto) et ne peut pas être surmontée. Le Président ne peut pas non plus opposer un veto article par article (Clinton v. City of New York, 1998)."
+  },
+  {
+   "situation": "Un camarade soutient que l'impeachment est l'équivalent américain de la motion de censure, ce qui ferait du régime un régime parlementaire déguisé. Corrigez-le.",
+   "answer": "L'impeachment n'est pas une responsabilité politique : il vise la « trahison, corruption ou autres crimes et délits majeurs » (art. II, s. 4), soit une responsabilité « politico-pénale » (Hauriou). La Chambre accuse à la majorité simple, le Sénat condamne aux 2/3 des présents, et la sanction est individuelle (destitution, inéligibilité). Aucun Président n'a jamais été destitué. Le régime reste présidentiel : ni responsabilité politique, ni dissolution."
+  },
+  {
+   "situation": "Lors d'un procès devant un tribunal d'État, un justiciable soutient que la loi qu'on lui applique est contraire à la Constitution fédérale. Le juge peut-il l'examiner et quelle est la portée de sa décision ?",
+   "answer": "Oui. Depuis Marbury v. Madison (1803), le contrôle de constitutionnalité est diffus : tout juge, y compris d'un État (lié par l'art. VI), peut écarter une loi inconstitutionnelle, a posteriori et par voie d'exception. L'effet est relatif (limité au litige), mais il est renforcé par le stare decisis, surtout lorsque la Cour suprême se prononce."
+  },
+  {
+   "situation": "Un nouveau Président signe le jour de son investiture un executive order restreignant le droit du sol. Son successeur l'abroge quatre ans plus tard. Analysez la valeur et les limites de cet acte.",
+   "answer": "L'executive order est une directive aux administrations sans base constitutionnelle expresse ni domaine réservé. Il est précaire : le successeur peut l'abroger librement. Il reste soumis au juge, notamment au regard du 14e amendement qui consacre le droit du sol, et dépend du Congrès pour son financement. Le recours massif aux EO (Trump II, exécutif unitaire) illustre la « présidence impériale », mais aussi sa fragilité."
+  },
+  {
+   "situation": "Pendant la crise du COVID-19, un État impose une quarantaine aux voyageurs venant d'autres États, en l'absence de politique fédérale. Ces mesures sont-elles compatibles avec le fédéralisme américain ?",
+   "answer": "Les États gardent le pouvoir de police (santé, ordre public), car l'Union n'a que des compétences d'attribution (10e amendement). Mais ces mesures touchent le fédéralisme horizontal : elles peuvent heurter le right to travel (art. IV, s. 2 ; Saenz, 1999) et la dormant commerce clause. Selon le doc. 4, elles sont probablement constitutionnelles. Le retrait de l'Union réactive les pouvoirs des États et crée des tensions horizontales et verticales."
+  },
+  {
+   "situation": "Sujet de dissertation : « Le régime politique des États-Unis est-il un régime présidentiel ? » Proposez une problématique et un plan.",
+   "answer": "Problématique : un régime conçu pour équilibrer les pouvoirs, voire favoriser le Congrès, a-t-il dérivé vers une prépondérance présidentielle, ou celle-ci reste-t-elle conditionnelle ? I. Un régime présidentiel par sa structure : A. indépendance organique (ni responsabilité ni dissolution, exécutif monocéphale élu) ; B. collaboration nécessaire (checks and balances). II. Un régime oscillant : A. une Constitution « congressionnelle » (Rials, XIXe siècle, réaction au Watergate) ; B. une présidentialisation conditionnelle (F. Roosevelt, executive orders précaires, budget, juge)."
+  },
+  {
+   "situation": "Commentaire : extrait de Marbury v. Madison (Marshall, 1803). Proposez une problématique et un plan.",
+   "answer": "Problématique : comment la Cour suprême, sans habilitation textuelle, fonde-t-elle son pouvoir de contrôler la loi ? I. La consécration de la suprématie de la Constitution : A. le peuple, auteur d'une volonté « originelle et suprême » ; B. l'alternative logique : une loi contraire à la Constitution « n'est pas valide ». II. L'attribution au juge du contrôle : A. « dire ce qu'est le droit », essence de la fonction judiciaire ; B. un contrôle diffus et concret à la portée considérable (Dred Scott, Dobbs)."
+  },
+  {
+   "situation": "Sujet : « Le fédéralisme américain ». Proposez un plan et des exemples.",
+   "answer": "I. Un partage des compétences protecteur de l'autonomie des États : compétences d'attribution de l'Union (art. I, s. 8 ; 10e am.), pouvoir de police, droit pénal, fiscalité, peine de mort (doc. 2). II. Une Union progressivement renforcée mais un équilibre réversible : suprématie (art. VI), Texas v. White, 14e am., New Deal (Commerce et Spending clauses) — « the US is » ; mais retour des États avec le COVID (doc. 4) et Dobbs (doc. 5)."
+  },
+  {
+   "situation": "Sujet : « La Cour suprême, pouvoir politique ? ». Proposez un plan.",
+   "answer": "I. Gardienne de la Constitution : Marbury (1803) crée le contrôle ; arbitre des pouvoirs (U.S. v. Nixon, Myers, Chadha) ; « Sans eux, la Constitution est une œuvre morte » (Tocqueville). II. Actrice politique : nominations présidentielles (3 juges de Trump), Bush v. Gore (2000), revirements idéologiques (Dobbs), originalisme contre Constitution vivante ; d'où le risque d'un gouvernement des juges et la commission de réforme de Biden."
+  },
+  {
+   "situation": "Sujet : « Les moyens d'action réciproques entre Président et Congrès ». Dressez l'inventaire.",
+   "answer": "Du Président sur le Congrès : veto (surmontable aux 2/3), messages et initiative de fait, convocation extraordinaire, leadership de parti et d'opinion (fireside chats), marchandage (Truman : « persuader »). Du Congrès sur le Président : loi et budget (shutdown 2018-2019), consentement du Sénat (traité de Versailles, nominations refusées sous Nixon), commissions d'enquête, War Powers Resolution, interdiction de l'impoundment, impeachment. Le juge arbitre (Myers, U.S. v. Nixon, Chadha, Clinton v. City of New York)."
+  }
+ ]
 }

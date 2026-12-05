@@ -1,167 +1,1658 @@
 {
-  "id": "s7",
-  "num": "7",
-  "title": "L'histoire constitutionnelle de la France entre 1814 et 1870",
-  "theme": "Thème 6 du cours : les chartes de 1814 et 1830, le retour du populisme",
-  "essentials": [
-    "La **Charte du 4 juin 1814** est **octroyée** par Louis XVIII (« concession et octroi ») : le pouvoir constituant appartient au roi seul.",
-    "En 1814, le roi cumule l'**exécutif**, l'**initiative exclusive** des lois (art. 16), la **sanction** (art. 22), la nomination des pairs (art. 27) et la **dissolution** (art. 50) : c'est une **monarchie limitée**.",
-    "Les « ministres responsables » de 1814 n'ont qu'une **responsabilité pénale** (« trahison ou concussion », art. 55-56) ; la **responsabilité politique** naît de la **pratique**.",
-    "Sous la Restauration, la **parlementarisation** est « erratique et contrariée » (Laquièze) : cabinet, président du conseil et démissions de ministères apparaissent hors du texte.",
-    "L'**Adresse des 221** (mars 1830) déclare que le « concours » entre le gouvernement et le vœu du pays « n'existe pas » ; Charles X répond par la dissolution puis les **ordonnances du 25 juillet 1830** (art. 14), d'où les **Trois Glorieuses**.",
-    "La **Charte du 14 août 1830** est la Charte de 1814 **révisée** par les Chambres et acceptée par Louis-Philippe, « roi des Français » : c'est un **pacte**, non un octroi.",
-    "En 1830 : **initiative partagée** (art. 15), ordonnances sans pouvoir de **suspendre les lois** (art. 13), censure abolie (art. 7), drapeau **tricolore** (art. 67).",
-    "La Monarchie de Juillet pratique un **parlementarisme dualiste (orléaniste)** : le ministère doit avoir la double confiance du roi et de la Chambre ; le suffrage reste **censitaire**.",
-    "La **Constitution du 4 novembre 1848** instaure le **suffrage universel direct** et une **séparation stricte** des pouvoirs : Assemblée unique permanente, Président élu pour 4 ans, **ni dissolution ni responsabilité politique**.",
-    "Le blocage de 1848 (Président non rééligible, révision impossible) aboutit au **coup d'État du 2 décembre 1851**, suivi d'un **plébiscite**.",
-    "La **Constitution du 14 janvier 1852** copie l'**an VIII** : chef responsable devant le peuple pour 10 ans, Conseil d'État, Corps législatif, Sénat ; l'Empire est rétabli fin 1852.",
-    "Le Second Empire passe de l'**Empire autoritaire** (1852-1860) à l'**Empire libéral** (1860-1870) ; il tombe après **Sedan**, la République étant proclamée le **4 septembre 1870**."
-  ],
-  "flashcards": [
-    {"front": "Charte octroyée", "back": "Charte concédée unilatéralement par le monarque, seul titulaire du pouvoir constituant (Charte de 1814).", "tag": "notion"},
-    {"front": "Charte-pacte", "back": "Charte résultant d'un accord entre le roi et la représentation nationale : la Charte de 1830, révisée par les Chambres puis acceptée par Louis-Philippe.", "tag": "notion"},
-    {"front": "Monarchie limitée", "back": "Le roi gouverne ; les Chambres concourent à la loi et à l'impôt mais ne contrôlent pas la politique. Lecture « littérale » de la Charte de 1814.", "tag": "régime"},
-    {"front": "Responsabilité pénale des ministres (1814)", "back": "Mise en accusation par les députés et jugement par les pairs, pour « trahison ou concussion » (art. 55-56 de la Charte de 1814).", "tag": "notion"},
-    {"front": "Responsabilité politique", "back": "Obligation pour le ministère de démissionner lorsqu'il perd la confiance de la Chambre. Non prévue par la Charte de 1814, elle naît de la pratique.", "tag": "notion"},
-    {"front": "Parlementarisation", "back": "Processus progressif et pratique de soumission du cabinet à la confiance de la Chambre, qui se produit hors du texte, par coutume.", "tag": "notion"},
-    {"front": "Gouvernement parlementaire selon Duvergier de Hauranne", "back": "Celui où, « en cas de conflit entre les pouvoirs établis par la constitution, le dernier mot appartient au parlement ».", "tag": "auteur"},
-    {"front": "Pouvoir neutre (Benjamin Constant)", "back": "Le roi, inviolable, arbitre entre les pouvoirs ; il est distinct du pouvoir exécutif, « pouvoir actif » exercé par les ministres responsables.", "tag": "auteur"},
-    {"front": "Doctrinaires", "back": "Libéraux de gouvernement (Royer-Collard, Guizot) qui défendent la prépondérance royale : le roi est « le moteur souverain ».", "tag": "auteur"},
-    {"front": "Parlementarisme dualiste (orléaniste)", "back": "Le gouvernement est responsable à la fois devant le chef de l'État et devant la Chambre ; le chef de l'État garde un rôle actif et la dissolution. Pratique de la Monarchie de Juillet.", "tag": "régime"},
-    {"front": "Parlementarisme moniste", "back": "Le gouvernement n'est responsable que devant le Parlement (s'oppose au parlementarisme dualiste).", "tag": "régime"},
-    {"front": "Suffrage censitaire", "back": "Droit de vote subordonné au paiement d'un impôt direct, le cens. En 1814 : électeurs 300 F et 30 ans, éligibles 1 000 F et 40 ans.", "tag": "notion"},
-    {"front": "Séparation stricte (rigide) des pouvoirs", "back": "Absence de moyens d'action réciproques : ni dissolution ni responsabilité politique. C'est le système de la Constitution de 1848.", "tag": "notion"},
-    {"front": "Plébiscite", "back": "Vote portant sur un homme ou sur des institutions encore inconnues, ce qui le distingue du référendum (ex. : décembre 1851).", "tag": "notion"},
-    {"front": "Sénatus-consulte", "back": "Acte du Sénat qui modifie la Constitution (Consulat, Premier et Second Empires).", "tag": "notion"},
-    {"front": "4 juin 1814", "back": "Charte constitutionnelle octroyée par Louis XVIII : début de la Restauration.", "tag": "date"},
-    {"front": "Mars 1830", "back": "Adresse des 221 (221 voix contre 181) contre le ministère Polignac ; Charles X répond que ses résolutions sont « immuables ».", "tag": "date"},
-    {"front": "27-29 juillet 1830", "back": "Les Trois Glorieuses : révolution déclenchée par les ordonnances du 25 juillet 1830.", "tag": "date"},
-    {"front": "14 août 1830", "back": "Charte révisée acceptée par Louis-Philippe, « roi des Français » : début de la Monarchie de Juillet.", "tag": "date"},
-    {"front": "4 novembre 1848", "back": "Constitution de la IIe République : suffrage universel direct, séparation stricte des pouvoirs.", "tag": "date"},
-    {"front": "2 décembre 1851", "back": "Coup d'État de Louis-Napoléon Bonaparte, suivi d'un appel au peuple et d'un plébiscite.", "tag": "date"},
-    {"front": "14 janvier 1852", "back": "Constitution du prince-président, calquée sur les institutions de l'an VIII ; l'Empire est rétabli le 7 novembre 1852.", "tag": "date"},
-    {"front": "Art. 14 de la Charte de 1814", "back": "Le roi fait « les règlements et ordonnances nécessaires pour l'exécution des lois et la sûreté de l'Etat ». Base des ordonnances de juillet 1830.", "tag": "article"},
-    {"front": "Art. 13 de la Charte de 1830", "back": "Ordonnances « sans pouvoir jamais ni suspendre les lois elles-mêmes ni dispenser de leur exécution ».", "tag": "article"},
-    {"front": "Art. 16 et 19 de la Charte de 1814", "back": "« Le roi propose la loi » (art. 16) ; les Chambres peuvent seulement « supplier le roi de proposer une loi » (art. 19).", "tag": "article"},
-    {"front": "Art. 15 de la Charte de 1830", "back": "L'initiative des lois appartient au roi et aux deux Chambres.", "tag": "article"},
-    {"front": "Art. 51 de la Constitution de 1848", "back": "Le Président ne peut « ni dissoudre ni proroger » l'Assemblée.", "tag": "article"},
-    {"front": "Art. 68 de la Constitution de 1848", "back": "Une dissolution de l'Assemblée par le Président vaut « crime de haute trahison » et entraîne sa déchéance.", "tag": "article"},
-    {"front": "Art. 45 de la Constitution de 1848", "back": "Le Président est élu pour 4 ans et n'est pas immédiatement rééligible.", "tag": "article"},
-    {"front": "Art. 19 de la Constitution de 1848", "back": "« La séparation des pouvoirs est la première condition d'un gouvernement libre. »", "tag": "article"},
-    {"front": "Constitution du 14 janvier 1852 : modèle", "back": "La Constitution de l'an VIII : chef responsable (10 ans), ministres dépendant de lui seul, Conseil d'État, Corps législatif, Sénat.", "tag": "régime"},
-    {"front": "Empire autoritaire / Empire libéral", "back": "1852-1860 : Corps législatif sans initiative, candidatures officielles. 1860-1870 : droit d'adresse (1860), interpellation (1867), initiative des lois (1869), ministère Ollivier (1870).", "tag": "régime"}
-  ],
-  "qcm": [
-    {"q": "Comment qualifie-t-on la Charte de 1814 ?", "choices": ["Une charte octroyée", "Une charte-pacte", "Une constitution votée par une assemblée constituante", "Une constitution ratifiée par plébiscite"], "answer": 0, "explain": "Louis XVIII l'accorde par « concession et octroi » : le roi est seul titulaire du pouvoir constituant.", "level": 1},
-    {"q": "Qui accepte la Charte du 14 août 1830 ?", "choices": ["Charles X", "Louis XVIII", "Louis-Philippe, « roi des Français »", "Louis-Napoléon Bonaparte"], "answer": 2, "explain": "La Charte révisée par les Chambres est acceptée par Louis-Philippe, qui prend le titre de « roi des Français ».", "level": 1},
-    {"q": "Qui détient l'initiative des lois sous la Charte de 1814 ?", "choices": ["Les deux Chambres", "La Chambre des députés seule", "Le roi et les deux Chambres", "Le roi seul"], "answer": 3, "explain": "Art. 16 : « Le roi propose la loi » ; les Chambres peuvent seulement le « supplier » (art. 19).", "level": 1},
-    {"q": "Quel régime est instauré par la Constitution du 4 novembre 1848 ?", "choices": ["Un régime parlementaire moniste", "Une république à séparation stricte des pouvoirs", "Une monarchie limitée", "Un empire plébiscitaire"], "answer": 1, "explain": "Ni dissolution ni responsabilité politique : c'est une séparation stricte, régime « présidentiel » avant la lettre.", "level": 1},
-    {"q": "Quel événement met fin à la IIe République ?", "choices": ["La révolution de février 1848", "La défaite de Sedan", "Le coup d'État du 2 décembre 1851", "Les Trois Glorieuses"], "answer": 2, "explain": "Louis-Napoléon Bonaparte, ne pouvant être réélu, réalise le coup d'État du 2 décembre 1851.", "level": 1},
-    {"q": "Quel mode de suffrage instaure la IIe République ?", "choices": ["Le suffrage universel masculin direct", "Le suffrage censitaire", "Le suffrage capacitaire", "Le suffrage universel indirect à deux degrés"], "answer": 0, "explain": "Art. 24 : suffrage « direct et universel », appliqué dès mars 1848.", "level": 1},
-    {"q": "De quelle constitution s'inspire celle du 14 janvier 1852 ?", "choices": ["La Constitution de 1791", "La Charte de 1830", "La Constitution de 1848", "La Constitution de l'an VIII"], "answer": 3, "explain": "Louis-Napoléon assume le retour au « système créé par le Premier Consul ».", "level": 1},
-    {"q": "Quand la République est-elle proclamée après la défaite de Sedan ?", "choices": ["Le 2 décembre 1851", "Le 4 septembre 1870", "Le 8 mai 1870", "Le 2 janvier 1870"], "answer": 1, "explain": "La défaite de Sedan entraîne la chute de l'Empire et la proclamation de la République le 4 septembre 1870.", "level": 1},
-    {"q": "Quel article de la Charte de 1814 Charles X invoque-t-il pour prendre les ordonnances de juillet 1830 ?", "choices": ["L'article 13", "L'article 16", "L'article 14", "L'article 50"], "answer": 2, "explain": "L'art. 14 permet au roi de faire les ordonnances nécessaires « pour l'exécution des lois et la sûreté de l'Etat ».", "level": 2},
-    {"q": "Quelle est la nature de la responsabilité des ministres prévue par la Charte de 1814 ?", "choices": ["Politique, devant la Chambre des députés", "Pénale, pour trahison ou concussion", "Politique, devant le roi et la Chambre", "Aucune responsabilité n'est prévue"], "answer": 1, "explain": "Art. 55-56 : mise en accusation par les députés, jugement par les pairs, pour « trahison ou concussion ».", "level": 2},
-    {"q": "Quel parlementarisme est pratiqué sous la Monarchie de Juillet ?", "choices": ["Un parlementarisme moniste", "Un parlementarisme rationalisé", "Un parlementarisme d'assemblée", "Un parlementarisme dualiste ou orléaniste"], "answer": 3, "explain": "Le ministère doit avoir la double confiance du roi et de la Chambre.", "level": 2},
-    {"q": "Que déclare l'Adresse des 221 au roi Charles X ?", "choices": ["Que le concours entre son gouvernement et le vœu du pays n'existe pas", "Que la Charte doit être abrogée", "Que le roi doit abdiquer", "Que la Chambre refuse de voter l'impôt"], "answer": 0, "explain": "La Chambre affirme que « ce concours n'existe pas » : une motion de défiance qui ne dit pas son nom.", "level": 2},
-    {"q": "Comment Charles X réagit-il immédiatement à l'Adresse des 221 ?", "choices": ["Il renvoie le ministère Polignac", "Il abdique", "Il proroge puis dissout la Chambre", "Il nomme Louis-Philippe lieutenant général"], "answer": 2, "explain": "Il déclare ses résolutions « immuables », proroge puis dissout la Chambre ; les élections donnent 274 libéraux contre 145 ministériels.", "level": 2},
-    {"q": "Quel article de la Charte de 1830 interdit au roi de suspendre les lois par ordonnance ?", "choices": ["L'article 14", "L'article 13", "L'article 7", "L'article 15"], "answer": 1, "explain": "En 1830, l'article sur les ordonnances devient l'art. 13 et interdit de suspendre les lois ou d'en dispenser.", "level": 2},
-    {"q": "Quelle est la durée du mandat du Président de la République en 1848 ?", "choices": ["3 ans, rééligible", "7 ans, rééligible", "10 ans", "4 ans, non immédiatement rééligible"], "answer": 3, "explain": "Art. 45 : mandat de 4 ans, non immédiatement rééligible.", "level": 2},
-    {"q": "Quelle formule est attribuée à Thiers ?", "choices": ["« Le roi règne et ne gouverne pas »", "« Le roi règne et gouverne »", "« Le pouvoir arrête le pouvoir »", "« Le roi est le moteur souverain »"], "answer": 0, "explain": "Thiers défend un roi qui « règne et ne gouverne pas », contre la pratique de Louis-Philippe qui gouverne activement.", "level": 2},
-    {"q": "Quelle loi restreint le suffrage universel sous la IIe République ?", "choices": ["La loi du 4 novembre 1848", "La loi du 14 janvier 1852", "La loi du 31 mai 1850", "La loi de 1831"], "answer": 2, "explain": "La loi du 31 mai 1850, votée par l'Assemblée conservatrice, restreint le suffrage universel.", "level": 2},
-    {"q": "Qui est l'auteur de la théorie du « pouvoir neutre » ?", "choices": ["Royer-Collard", "Benjamin Constant", "Guizot", "Duvergier de Hauranne"], "answer": 1, "explain": "Pour Benjamin Constant, le roi inviolable arbitre entre les pouvoirs, distinct de l'exécutif exercé par les ministres.", "level": 2},
-    {"q": "Quels organes apparaissent dès 1815 sans être prévus par la Charte ?", "choices": ["Le Conseil d'État et le Sénat", "La Chambre des pairs et la Chambre des députés", "La garde nationale et le Corps législatif", "Le cabinet, le président du conseil et le conseil de cabinet"], "answer": 3, "explain": "Ces organes, non prévus par la Charte, naissent de la pratique et préparent la parlementarisation.", "level": 2},
-    {"q": "Quel est le cens d'électorat fixé par la loi de 1831 ?", "choices": ["200 F", "300 F", "500 F", "1 000 F"], "answer": 0, "explain": "La loi de 1831 fixe le cens à 200 F pour les électeurs et 500 F pour les éligibles.", "level": 2},
-    {"q": "Quelle composition parlementaire prévoit la Constitution de 1848 ?", "choices": ["Deux chambres élues", "Une Chambre des pairs et une Chambre des députés", "Une Assemblée unique et permanente de 750 membres", "Un Corps législatif et un Sénat"], "answer": 2, "explain": "Art. 20 et 32 : Assemblée unique, permanente, de 750 membres élus pour 3 ans.", "level": 2},
-    {"q": "Quelle période correspond à l'« Empire libéral » ?", "choices": ["1852-1860", "1860-1870", "1848-1852", "1867-1871"], "answer": 1, "explain": "La libéralisation commence en 1860 (droit d'adresse) et va jusqu'à la chute de l'Empire en 1870.", "level": 2},
-    {"q": "Selon Laquièze, comment qualifier la parlementarisation sous la Restauration ?", "choices": ["Complète et consensuelle", "Prévue expressément par la Charte", "Inexistante", "Erratique et contrariée"], "answer": 3, "explain": "La Charte est un « texte ouvert » ; la parlementarisation y est « erratique et contrariée », faute de consensus doctrinal.", "level": 2},
-    {"q": "Pourquoi la mention « ses ministres sont responsables » (art. 13, 1814) ne suffit-elle pas à faire de la Restauration un régime parlementaire ?", "choices": ["Parce que la Charte n'organise que la responsabilité pénale des ministres", "Parce que l'article a été abrogé en 1815", "Parce que les ministres ne pouvaient pas être parlementaires", "Parce que la responsabilité était exercée devant le peuple"], "answer": 0, "explain": "Les art. 55-56 ne visent que la « trahison ou concussion » ; la responsabilité politique naît de la pratique. Les ministres pouvaient d'ailleurs être parlementaires (art. 54).", "level": 3},
-    {"q": "Quelle affirmation sur la Charte de 1830 est exacte ?", "choices": ["Elle est une constitution entièrement nouvelle rédigée par une assemblée constituante", "Elle est la Charte de 1814 révisée, dont le fondement devient un pacte", "Elle instaure le suffrage universel", "Elle consacre expressément la responsabilité politique du ministère"], "answer": 1, "explain": "Piège classique : 1830 révise la Charte de 1814 ; ce qui change, c'est le fondement (pacte et non octroi). L'art. 69 annonce seulement une loi sur la responsabilité des ministres.", "level": 3},
-    {"q": "Quel principe illustre le mieux l'opposition entre 1814-1848 et 1848-1869 ?", "choices": ["Centralisation contre décentralisation", "Monarchie absolue contre république", "Libéralisation sans démocratisation, puis démocratisation sans libéralisme", "Démocratisation sans libéralisation, puis libéralisation sans démocratie"], "answer": 2, "explain": "1814-1848 : libertés sans suffrage universel ; 1848-1869 : suffrage universel sans libertés.", "level": 3},
-    {"q": "Qu'est-ce qui distingue le plébiscite du référendum ?", "choices": ["Le plébiscite est toujours organisé par une assemblée", "Le plébiscite ne concerne que les révisions constitutionnelles", "Le référendum porte sur un homme", "Le plébiscite porte sur un homme ou sur des institutions encore inconnues"], "answer": 3, "explain": "En décembre 1851, on vote pour Louis-Napoléon et pour une constitution qui n'est pas encore rédigée.", "level": 3},
-    {"q": "Que prévoit l'article 68 de la Constitution de 1848 en cas de dissolution de l'Assemblée par le Président ?", "choices": ["Un crime de haute trahison entraînant sa déchéance", "Un référendum de ratification", "De nouvelles élections dans les 40 jours", "Une simple demande de nouvelle délibération"], "answer": 0, "explain": "Toute dissolution vaut « crime de haute trahison » et le Président est déchu : la séparation est rigide.", "level": 3},
-    {"q": "Pour Royer-Collard, que se passerait-il si la Chambre pouvait repousser les ministres du roi ?", "choices": ["La Charte serait enfin appliquée", "« Nous sommes en république »", "Le roi deviendrait un pouvoir neutre", "Le gouvernement deviendrait représentatif"], "answer": 1, "explain": "Doctrinaire, Royer-Collard défend la prépondérance royale : « ce jour-là, nous sommes en république ».", "level": 3},
-    {"q": "Quel organe la Constitution de 1852 désigne-t-elle sous le nom que le doc 6 rend à tort par « Conseil législatif » ?", "choices": ["Le Conseil d'État", "Le Sénat", "Le Corps législatif", "La Chambre des députés"], "answer": 2, "explain": "Le doc 6 parle de « Conseil législatif », mais l'organe de 1852 s'appelle le Corps législatif.", "level": 3},
-    {"q": "Quels facteurs expliquent le blocage de la IIe République ?", "choices": ["Un Président responsable devant l'Assemblée et une dissolution trop facile", "Un suffrage censitaire trop étroit", "Un Sénat conservateur opposé à la Chambre", "Deux organes élus au suffrage universel, sans dissolution, avec un Président non rééligible et une révision très difficile"], "answer": 3, "explain": "La séparation stricte crée un face-à-face sans issue, résolu par le coup d'État du 2 décembre 1851.", "level": 3},
-    {"q": "Quelle réforme du Second Empire rétablit l'interpellation ?", "choices": ["Celle de 1867", "Celle de 1860", "Celle de 1869", "Le sénatus-consulte de 1870"], "answer": 0, "explain": "Droit d'adresse en 1860, interpellation en 1867, initiative des lois au Corps législatif en 1869.", "level": 3},
-    {"q": "Quelle date les manuels retiennent-ils souvent pour le plébiscite qui suit le coup d'État, là où le doc 6 indique « 21 et 22 décembre » 1851 ?", "choices": ["Les 2 et 3 décembre 1851", "Les 20 et 21 décembre 1851", "Le 14 janvier 1852", "Le 7 novembre 1852"], "answer": 1, "explain": "La fiche signale la divergence : les manuels retiennent souvent les 20-21 décembre 1851.", "level": 3},
-    {"q": "Quelle mesure de 1831 transforme la Chambre des pairs ?", "choices": ["Son élection au suffrage censitaire", "Sa fusion avec la Chambre des députés", "La suppression de l'hérédité de la pairie", "Le rétablissement des pairs nommés par Charles X"], "answer": 2, "explain": "L'hérédité de la pairie est supprimée en 1831 ; l'art. 68 de 1830 avait déjà annulé les nominations de Charles X.", "level": 3}
-  ],
-  "truefalse": [
-    {"s": "La Charte de 1814 a été octroyée par Louis XVIII.", "answer": true, "explain": "Elle est accordée par « concession et octroi » du roi."},
-    {"s": "La Charte de 1814 organise la responsabilité politique des ministres devant la Chambre des députés.", "answer": false, "explain": "Elle ne prévoit qu'une responsabilité pénale (« trahison ou concussion », art. 55-56)."},
-    {"s": "Sous la Charte de 1814, les Chambres peuvent seulement « supplier » le roi de proposer une loi.", "answer": true, "explain": "Art. 19 ; l'initiative appartient au roi seul (art. 16)."},
-    {"s": "La Charte de 1830 est une constitution entièrement nouvelle, rédigée de toutes pièces.", "answer": false, "explain": "C'est la Charte de 1814 révisée ; seul son fondement change (pacte au lieu d'octroi)."},
-    {"s": "La Charte de 1830 partage l'initiative des lois entre le roi et les deux Chambres.", "answer": true, "explain": "Art. 15 de la Charte de 1830."},
-    {"s": "L'article sur les ordonnances est l'article 14 en 1814 comme en 1830.", "answer": false, "explain": "C'est l'art. 14 en 1814 mais l'art. 13 en 1830."},
-    {"s": "La Charte de 1830 dispose que « la censure ne pourra jamais être rétablie ».", "answer": true, "explain": "Art. 7 de la Charte de 1830."},
-    {"s": "La Constitution de 1848 est un régime parlementaire.", "answer": false, "explain": "Ni responsabilité politique des ministres devant l'Assemblée, ni dissolution : c'est une séparation stricte."},
-    {"s": "En 1848, le Président de la République ne peut ni dissoudre ni proroger l'Assemblée.", "answer": true, "explain": "Art. 51 ; une dissolution serait un crime de haute trahison (art. 68)."},
-    {"s": "Le plébiscite et le référendum sont deux termes synonymes.", "answer": false, "explain": "Le plébiscite porte sur un homme ou des institutions encore inconnues, le référendum sur un texte."},
-    {"s": "Sous la Monarchie de Juillet, le suffrage reste censitaire.", "answer": true, "explain": "Loi de 1831 : 200 F pour les électeurs, 500 F pour les éligibles."},
-    {"s": "La période 1814-1848 se caractérise par une démocratisation sans libéralisation.", "answer": false, "explain": "C'est l'inverse : libertés sans suffrage universel (libéralisation sans démocratisation)."},
-    {"s": "Le parlementarisme orléaniste implique une double responsabilité du gouvernement, devant le roi et devant la Chambre.", "answer": true, "explain": "C'est la définition du parlementarisme dualiste."},
-    {"s": "L'Adresse des 221 a été adoptée à l'unanimité de la Chambre.", "answer": false, "explain": "Elle a été votée par 221 voix contre 181."},
-    {"s": "Le cabinet et le président du conseil sont des organes prévus par la Charte de 1814.", "answer": false, "explain": "Ils apparaissent dès 1815 par la pratique, hors du texte."},
-    {"s": "La Constitution du 14 janvier 1852 s'inspire des institutions de l'an VIII.", "answer": true, "explain": "Chef responsable pour 10 ans, Conseil d'État, Corps législatif, Sénat : copie assumée du Consulat."},
-    {"s": "Le Président de 1848 est élu au suffrage universel direct pour 4 ans.", "answer": true, "explain": "Art. 45 et 46 de la Constitution de 1848."},
-    {"s": "Le Corps législatif obtient l'initiative des lois dès 1852.", "answer": false, "explain": "Il est sans initiative sous l'Empire autoritaire ; il l'obtient en 1869."},
-    {"s": "En 1814, les pairs sont nommés par le roi en nombre illimité.", "answer": true, "explain": "Art. 27, ce qui permet les « fournées » de pairs."},
-    {"s": "Le doc 6 parle d'un « Conseil législatif », mais l'organe de 1852 s'appelle le Corps législatif.", "answer": true, "explain": "Erreur du doc 6 signalée par la fiche."},
-    {"s": "Louis-Napoléon Bonaparte pouvait être immédiatement réélu en 1852.", "answer": false, "explain": "L'art. 45 interdit la réélection immédiate, d'où la tentative de révision puis le coup d'État."},
-    {"s": "La République est proclamée le 4 septembre 1870, après la défaite de Sedan.", "answer": true, "explain": "La chute de l'Empire suit la défaite militaire."},
-    {"s": "Pour Thiers, « le roi règne et gouverne ».", "answer": false, "explain": "La formule de Thiers est « le roi règne et ne gouverne pas » ; Louis-Philippe, lui, gouverne."}
-  ],
-  "timeline": [
-    {"year": 1814, "label": "4 juin 1814", "event": "Charte constitutionnelle octroyée par Louis XVIII"},
-    {"year": 1815, "label": "1815", "event": "Cent-Jours puis Seconde Restauration ; apparition du cabinet et du président du conseil"},
-    {"year": 1824, "label": "1824", "event": "Avènement de Charles X"},
-    {"year": 1830.2, "label": "Mars 1830", "event": "Adresse des 221 contre le ministère Polignac"},
-    {"year": 1830.5, "label": "25 juillet 1830", "event": "Ordonnances de Charles X fondées sur l'art. 14"},
-    {"year": 1830.55, "label": "27-29 juillet 1830", "event": "Les Trois Glorieuses"},
-    {"year": 1830.6, "label": "14 août 1830", "event": "Charte révisée acceptée par Louis-Philippe, « roi des Français »"},
-    {"year": 1848.1, "label": "Février 1848", "event": "Révolution après le refus de la réforme électorale par Guizot"},
-    {"year": 1848.8, "label": "4 novembre 1848", "event": "Constitution de la IIe République"},
-    {"year": 1848.9, "label": "10 décembre 1848", "event": "Élection de Louis-Napoléon Bonaparte à la présidence"},
-    {"year": 1850, "label": "31 mai 1850", "event": "Loi restreignant le suffrage universel"},
-    {"year": 1851, "label": "2 décembre 1851", "event": "Coup d'État de Louis-Napoléon Bonaparte"},
-    {"year": 1852, "label": "14 janvier 1852", "event": "Constitution calquée sur l'an VIII"},
-    {"year": 1852.8, "label": "7 novembre 1852", "event": "Rétablissement de l'Empire"},
-    {"year": 1870.6, "label": "4 septembre 1870", "event": "Après Sedan, proclamation de la République"}
-  ],
-  "match": [
-    {"left": "Charte de 1814", "right": "Texte octroyé par « concession et octroi »"},
-    {"left": "Charte de 1830", "right": "Pacte entre le roi et les Chambres"},
-    {"left": "Constitution de 1848", "right": "Séparation stricte des pouvoirs"},
-    {"left": "Constitution de 1852", "right": "Retour aux institutions de l'an VIII"},
-    {"left": "Benjamin Constant", "right": "Le roi comme pouvoir neutre"},
-    {"left": "Duvergier de Hauranne", "right": "Le dernier mot appartient au parlement"},
-    {"left": "Royer-Collard", "right": "Si la Chambre repousse les ministres, « nous sommes en république »"},
-    {"left": "Thiers", "right": "« Le roi règne et ne gouverne pas »"},
-    {"left": "Charles X", "right": "« Ces résolutions sont immuables »"},
-    {"left": "Adresse des 221", "right": "Le concours entre gouvernement et pays « n'existe pas »"},
-    {"left": "Art. 14 (1814)", "right": "Ordonnances pour la sûreté de l'État"},
-    {"left": "Art. 51 (1848)", "right": "Ni dissolution ni prorogation de l'Assemblée"},
-    {"left": "Parlementarisme orléaniste", "right": "Double responsabilité devant le roi et la Chambre"},
-    {"left": "Plébiscite", "right": "Vote sur un homme ou des institutions inconnues"}
-  ],
-  "quotes": [
-    {"before": "La personne du roi est inviolable et sacrée. Ses ministres sont ", "answer": "responsables", "after": ". Au roi seul appartient la puissance exécutive.", "author": "Charte de 1814, art. 13", "distractors": ["inviolables", "révocables", "souverains"]},
-    {"before": "Sire, notre loyauté, notre dévouement, nous condamnent à vous dire que ce ", "answer": "concours", "after": " n'existe pas.", "author": "Adresse des 221 (mars 1830)", "distractors": ["consentement", "pacte", "accord"]},
-    {"before": "Ces résolutions sont ", "answer": "immuables", "after": " ; l'intérêt de mon peuple me défend de m'en écarter.", "author": "Charles X, réponse à l'Adresse des 221 (1830)", "distractors": ["irrévocables", "souveraines", "définitives"]},
-    {"before": "Le gouvernement parlementaire est […] celui où, en cas de conflit entre les pouvoirs établis par la constitution, le dernier mot appartient au ", "answer": "parlement", "after": ".", "author": "Duvergier de Hauranne, cité par Laquièze", "distractors": ["roi", "peuple", "cabinet"]},
-    {"before": "Le roi a les honneurs sans le pouvoir, les ministres ont le ", "answer": "pouvoir", "after": " sans les honneurs.", "author": "Laquièze, résumant Saint-Simon sur l'Angleterre", "distractors": ["trône", "prestige", "droit"]},
-    {"before": "le jour où il sera établi en fait que la Chambre peut repousser les ministres du Roi […] ce jour-là, nous sommes en ", "answer": "république", "after": ".", "author": "Royer-Collard, cité par Laquièze (doc 4)", "distractors": ["monarchie", "anarchie", "révolution"]},
-    {"before": "La séparation des pouvoirs est la première condition d'un gouvernement ", "answer": "libre", "after": ".", "author": "Constitution du 4 novembre 1848, art. 19", "distractors": ["juste", "stable", "démocratique"]},
-    {"before": "je l'ai dissoute et je rends le Peuple entier ", "answer": "juge", "after": " entre elle et moi.", "author": "Louis-Napoléon Bonaparte, proclamation du 2 décembre 1851", "distractors": ["arbitre", "maître", "témoin"]},
-    {"before": "Cette mission consiste à fermer l'ère des ", "answer": "révolutions", "after": ".", "author": "Louis-Napoléon Bonaparte, proclamation du 2 décembre 1851", "distractors": ["guerres", "complots", "partis"]}
-  ],
-  "cases": [
-    {"situation": "Un étudiant affirme : « L'article 13 de la Charte de 1814 dit que les ministres sont responsables, donc la Restauration est un régime parlementaire. » Que lui répondez-vous ?", "answer": "La Charte n'organise qu'une responsabilité pénale (art. 55-56 : mise en accusation par les députés, jugement par les pairs, pour trahison ou concussion). La responsabilité politique, c'est-à-dire l'obligation de démissionner face à une Chambre hostile, n'est pas prévue : elle naît de la pratique (démissions de Talleyrand en 1815, Richelieu en 1821, Villèle en 1827). La parlementarisation est donc pratique, « erratique et contrariée » (Laquièze), et non textuelle."},
-    {"situation": "En mars 1830, la Chambre vote l'Adresse des 221. En quoi cet acte pose-t-il une question constitutionnelle et comment la crise se dénoue-t-elle ?", "answer": "La Chambre affirme que le « concours » entre le gouvernement et les vœux du pays « n'existe pas » : elle revendique en fait la responsabilité politique du ministère Polignac, non prévue par la Charte. Charles X, fidèle à la lecture monarchiste, déclare ses résolutions « immuables », proroge puis dissout la Chambre. Les électeurs renvoient une majorité libérale (274 contre 145). Le roi prend alors les ordonnances du 25 juillet (art. 14), ce qui provoque les Trois Glorieuses et la chute du régime."},
-    {"situation": "Comparez la place du roi et des Chambres dans la Charte de 1814 et dans la Charte de 1830.", "answer": "En 1814, le roi concentre l'exécutif, l'initiative exclusive (art. 16), la sanction (art. 22), la nomination illimitée des pairs (art. 27) et la dissolution (art. 50) ; les Chambres consentent à la loi et à l'impôt. En 1830, la Charte devient un pacte : initiative partagée (art. 15), président de la Chambre élu (art. 37), ordonnances qui ne peuvent suspendre les lois (art. 13), censure abolie (art. 7), hérédité de la pairie supprimée en 1831. Le Parlement se renforce, dans un parlementarisme dualiste."},
-    {"situation": "Pourquoi peut-on dire que la Constitution de 1848 « programmait sa propre crise » ?", "answer": "Elle organise une séparation stricte entre deux organes élus au suffrage universel direct, tous deux légitimes : une Assemblée unique et permanente et un Président élu pour 4 ans. Aucun moyen de résoudre un conflit : ni dissolution (art. 51, et art. 68 qui en fait un crime de haute trahison), ni responsabilité politique. Le Président n'étant pas immédiatement rééligible (art. 45) et la révision étant très difficile, le conflit entre Louis-Napoléon Bonaparte et l'Assemblée conservatrice se résout par le coup d'État du 2 décembre 1851."},
-    {"situation": "En décembre 1851, les Français approuvent la délégation à Louis-Napoléon du pouvoir d'établir une constitution sur des bases données. S'agit-il d'un référendum ?", "answer": "Non, c'est un plébiscite : le vote porte sur un homme et sur des institutions encore inconnues, puisque la Constitution du 14 janvier 1852 n'est pas encore rédigée. Il traduit le césarisme : un pouvoir personnel légitimé par l'appel direct au peuple. Le chef sera ensuite « responsable » devant le peuple seul, selon le modèle de l'an VIII."},
-    {"situation": "Montrez que l'histoire constitutionnelle de 1814 à 1870 dissocie longtemps libéralisation et démocratisation.", "answer": "De 1814 à 1848, les monarchies constitutionnelles garantissent des libertés et voient naître le parlementarisme, mais le suffrage reste censitaire : libéralisation sans démocratisation. De 1848 à 1869, le suffrage universel est acquis, mais l'Empire autoritaire réduit les libertés (Corps législatif sans initiative, candidatures officielles) : démocratisation sans libéralisme. À partir de 1869-1870 (initiative des lois, ministère Ollivier, plébiscite du 8 mai 1870), la libéralisation accompagne enfin la démocratisation, jusqu'à Sedan."}
-  ]
+ "id": "s7",
+ "num": "7",
+ "title": "L'histoire constitutionnelle de la France entre 1814 et 1870",
+ "theme": "Thème 6 du cours : les chartes de 1814 et 1830, le retour du populisme",
+ "essentials": [
+  "La **Charte du 4 juin 1814** est **octroyée** par Louis XVIII (« concession et octroi ») : le pouvoir constituant appartient au roi seul.",
+  "En 1814, le roi cumule l'**exécutif**, l'**initiative exclusive** des lois (art. 16), la **sanction** (art. 22), la nomination des pairs (art. 27) et la **dissolution** (art. 50) : c'est une **monarchie limitée**.",
+  "Les « ministres responsables » de 1814 n'ont qu'une **responsabilité pénale** (« trahison ou concussion », art. 55-56) ; la **responsabilité politique** naît de la **pratique**.",
+  "Sous la Restauration, la **parlementarisation** est « erratique et contrariée » (Laquièze) : cabinet, président du conseil et démissions de ministères apparaissent hors du texte.",
+  "L'**Adresse des 221** (mars 1830) déclare que le « concours » entre le gouvernement et le vœu du pays « n'existe pas » ; Charles X répond par la dissolution puis les **ordonnances du 25 juillet 1830** (art. 14), d'où les **Trois Glorieuses**.",
+  "La **Charte du 14 août 1830** est la Charte de 1814 **révisée** par les Chambres et acceptée par Louis-Philippe, « roi des Français » : c'est un **pacte**, non un octroi.",
+  "En 1830 : **initiative partagée** (art. 15), ordonnances sans pouvoir de **suspendre les lois** (art. 13), censure abolie (art. 7), drapeau **tricolore** (art. 67).",
+  "La Monarchie de Juillet pratique un **parlementarisme dualiste (orléaniste)** : le ministère doit avoir la double confiance du roi et de la Chambre ; le suffrage reste **censitaire**.",
+  "La **Constitution du 4 novembre 1848** instaure le **suffrage universel direct** et une **séparation stricte** des pouvoirs : Assemblée unique permanente, Président élu pour 4 ans, **ni dissolution ni responsabilité politique**.",
+  "Le blocage de 1848 (Président non rééligible, révision impossible) aboutit au **coup d'État du 2 décembre 1851**, suivi d'un **plébiscite**.",
+  "La **Constitution du 14 janvier 1852** copie l'**an VIII** : chef responsable devant le peuple pour 10 ans, Conseil d'État, Corps législatif, Sénat ; l'Empire est rétabli fin 1852.",
+  "Le Second Empire passe de l'**Empire autoritaire** (1852-1860) à l'**Empire libéral** (1860-1870) ; il tombe après **Sedan**, la République étant proclamée le **4 septembre 1870**.",
+  "En 1814, la puissance législative est exercée « collectivement » (art. 15), mais le roi seul propose (art. 16), consent aux amendements (art. 46) et sanctionne (art. 22) ; les ministres peuvent être parlementaires (art. 54), **germe textuel** du parlementarisme.",
+  "La Constitution de 1848 proclame que tous les pouvoirs « émanent du peuple » (art. 18) ; le Président nomme ses ministres (art. 64) et n'a **pas de veto** (simple nouvelle délibération, art. 58). Le **plébiscite** de 1851 (7 436 216 oui) fonde le **césarisme**."
+ ],
+ "flashcards": [
+  {
+   "front": "Charte octroyée",
+   "back": "Charte concédée unilatéralement par le monarque, seul titulaire du pouvoir constituant (Charte de 1814).",
+   "tag": "notion"
+  },
+  {
+   "front": "Charte-pacte",
+   "back": "Charte résultant d'un accord entre le roi et la représentation nationale : la Charte de 1830, révisée par les Chambres puis acceptée par Louis-Philippe.",
+   "tag": "notion"
+  },
+  {
+   "front": "Monarchie limitée",
+   "back": "Le roi gouverne ; les Chambres concourent à la loi et à l'impôt mais ne contrôlent pas la politique. Lecture « littérale » de la Charte de 1814.",
+   "tag": "régime"
+  },
+  {
+   "front": "Responsabilité pénale des ministres (1814)",
+   "back": "Mise en accusation par les députés et jugement par les pairs, pour « trahison ou concussion » (art. 55-56 de la Charte de 1814).",
+   "tag": "notion"
+  },
+  {
+   "front": "Responsabilité politique",
+   "back": "Obligation pour le ministère de démissionner lorsqu'il perd la confiance de la Chambre. Non prévue par la Charte de 1814, elle naît de la pratique.",
+   "tag": "notion"
+  },
+  {
+   "front": "Parlementarisation",
+   "back": "Processus progressif et pratique de soumission du cabinet à la confiance de la Chambre, qui se produit hors du texte, par coutume.",
+   "tag": "notion"
+  },
+  {
+   "front": "Gouvernement parlementaire selon Duvergier de Hauranne",
+   "back": "Celui où, « en cas de conflit entre les pouvoirs établis par la constitution, le dernier mot appartient au parlement ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "Pouvoir neutre (Benjamin Constant)",
+   "back": "Le roi, inviolable, arbitre entre les pouvoirs ; il est distinct du pouvoir exécutif, « pouvoir actif » exercé par les ministres responsables.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Doctrinaires",
+   "back": "Libéraux de gouvernement (Royer-Collard, Guizot) qui défendent la prépondérance royale : le roi est « le moteur souverain ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "Parlementarisme dualiste (orléaniste)",
+   "back": "Le gouvernement est responsable à la fois devant le chef de l'État et devant la Chambre ; le chef de l'État garde un rôle actif et la dissolution. Pratique de la Monarchie de Juillet.",
+   "tag": "régime"
+  },
+  {
+   "front": "Parlementarisme moniste",
+   "back": "Le gouvernement n'est responsable que devant le Parlement (s'oppose au parlementarisme dualiste).",
+   "tag": "régime"
+  },
+  {
+   "front": "Suffrage censitaire",
+   "back": "Droit de vote subordonné au paiement d'un impôt direct, le cens. En 1814 : électeurs 300 F et 30 ans, éligibles 1 000 F et 40 ans.",
+   "tag": "notion"
+  },
+  {
+   "front": "Séparation stricte (rigide) des pouvoirs",
+   "back": "Absence de moyens d'action réciproques : ni dissolution ni responsabilité politique. C'est le système de la Constitution de 1848.",
+   "tag": "notion"
+  },
+  {
+   "front": "Plébiscite",
+   "back": "Vote portant sur un homme ou sur des institutions encore inconnues, ce qui le distingue du référendum (ex. : décembre 1851).",
+   "tag": "notion"
+  },
+  {
+   "front": "Sénatus-consulte",
+   "back": "Acte du Sénat qui modifie la Constitution (Consulat, Premier et Second Empires).",
+   "tag": "notion"
+  },
+  {
+   "front": "4 juin 1814",
+   "back": "Charte constitutionnelle octroyée par Louis XVIII : début de la Restauration.",
+   "tag": "date"
+  },
+  {
+   "front": "Mars 1830",
+   "back": "Adresse des 221 (221 voix contre 181) contre le ministère Polignac ; Charles X répond que ses résolutions sont « immuables ».",
+   "tag": "date"
+  },
+  {
+   "front": "27-29 juillet 1830",
+   "back": "Les Trois Glorieuses : révolution déclenchée par les ordonnances du 25 juillet 1830.",
+   "tag": "date"
+  },
+  {
+   "front": "14 août 1830",
+   "back": "Charte révisée acceptée par Louis-Philippe, « roi des Français » : début de la Monarchie de Juillet.",
+   "tag": "date"
+  },
+  {
+   "front": "4 novembre 1848",
+   "back": "Constitution de la IIe République : suffrage universel direct, séparation stricte des pouvoirs.",
+   "tag": "date"
+  },
+  {
+   "front": "2 décembre 1851",
+   "back": "Coup d'État de Louis-Napoléon Bonaparte, suivi d'un appel au peuple et d'un plébiscite.",
+   "tag": "date"
+  },
+  {
+   "front": "14 janvier 1852",
+   "back": "Constitution du prince-président, calquée sur les institutions de l'an VIII ; l'Empire est rétabli le 7 novembre 1852.",
+   "tag": "date"
+  },
+  {
+   "front": "Art. 14 de la Charte de 1814",
+   "back": "Le roi fait « les règlements et ordonnances nécessaires pour l'exécution des lois et la sûreté de l'Etat ». Base des ordonnances de juillet 1830.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 13 de la Charte de 1830",
+   "back": "Ordonnances « sans pouvoir jamais ni suspendre les lois elles-mêmes ni dispenser de leur exécution ».",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 16 et 19 de la Charte de 1814",
+   "back": "« Le roi propose la loi » (art. 16) ; les Chambres peuvent seulement « supplier le roi de proposer une loi » (art. 19).",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 15 de la Charte de 1830",
+   "back": "L'initiative des lois appartient au roi et aux deux Chambres.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 51 de la Constitution de 1848",
+   "back": "Le Président ne peut « ni dissoudre ni proroger » l'Assemblée.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 68 de la Constitution de 1848",
+   "back": "Une dissolution de l'Assemblée par le Président vaut « crime de haute trahison » et entraîne sa déchéance.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 45 de la Constitution de 1848",
+   "back": "Le Président est élu pour 4 ans et n'est pas immédiatement rééligible.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 19 de la Constitution de 1848",
+   "back": "« La séparation des pouvoirs est la première condition d'un gouvernement libre. »",
+   "tag": "article"
+  },
+  {
+   "front": "Constitution du 14 janvier 1852 : modèle",
+   "back": "La Constitution de l'an VIII : chef responsable (10 ans), ministres dépendant de lui seul, Conseil d'État, Corps législatif, Sénat.",
+   "tag": "régime"
+  },
+  {
+   "front": "Empire autoritaire / Empire libéral",
+   "back": "1852-1860 : Corps législatif sans initiative, candidatures officielles. 1860-1870 : droit d'adresse (1860), interpellation (1867), initiative des lois (1869), ministère Ollivier (1870).",
+   "tag": "régime"
+  },
+  {
+   "front": "Préambule de la Charte de 1814",
+   "back": "« bien que l'autorité tout entière résidât en France dans la personne du roi », Louis XVIII accorde la Charte par « concession et octroi » ; il veut « renouer la chaîne des temps ».",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 13 de la Charte de 1814",
+   "back": "« La personne du roi est inviolable et sacrée. Ses ministres sont responsables. Au roi seul appartient la puissance exécutive. »",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 15 de la Charte de 1814",
+   "back": "La puissance législative s'exerce « collectivement » par le roi, la Chambre des pairs et la Chambre des députés des départements.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 22 de la Charte de 1814",
+   "back": "« Le roi seul sanctionne et promulgue les lois. »",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 46 de la Charte de 1814",
+   "back": "Aucun amendement ne peut être fait à une loi s'il n'a été proposé ou consenti par le roi.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 27 de la Charte de 1814",
+   "back": "Les pairs sont nommés par le roi, en nombre illimité, à vie ou héréditaires selon sa volonté : cela permet les « fournées » de pairs.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 50 de la Charte de 1814",
+   "back": "Le roi convoque chaque année les Chambres, les proroge et peut dissoudre celle des députés, à charge d'en convoquer une nouvelle dans les trois mois.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 54 de la Charte de 1814",
+   "back": "Les ministres peuvent être membres de la Chambre des pairs ou des députés ; ils ont entrée dans les deux Chambres et doivent être entendus : un germe textuel du parlementarisme.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 55-56 de la Charte de 1814",
+   "back": "La Chambre des députés accuse les ministres, la Chambre des pairs les juge ; ils ne peuvent être accusés que pour « trahison ou concussion ».",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 6 de la Charte de 1814",
+   "back": "La religion catholique, apostolique et romaine est la religion de l'État.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 57 de la Charte de 1814",
+   "back": "« Toute justice émane du roi » : elle s'administre en son nom par des juges qu'il nomme et institue.",
+   "tag": "article"
+  },
+  {
+   "front": "Acquis de 1789 maintenus en 1814 (art. 1, 11, 68)",
+   "back": "Égalité devant la loi (art. 1), oubli des opinions et votes antérieurs à la Restauration (art. 11), maintien du Code civil (art. 68).",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 6 de la Charte de 1830",
+   "back": "La religion catholique n'est plus religion d'État : elle est « professée par la majorité des Français ».",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 7 de la Charte de 1830",
+   "back": "Liberté de publier ses opinions ; « La censure ne pourra jamais être rétablie ».",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 27 de la Charte de 1830",
+   "back": "Les séances de la Chambre des pairs deviennent publiques, comme celles de la Chambre des députés.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 37 de la Charte de 1830",
+   "back": "Le président de la Chambre des députés est élu par elle (en 1814, il était nommé par le roi sur une liste de cinq).",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 66 de la Charte de 1830",
+   "back": "La Charte et ses droits sont confiés « au patriotisme et au courage des gardes nationales » et de tous les citoyens.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 67 de la Charte de 1830",
+   "back": "« La France reprend ses couleurs » : seule la cocarde tricolore est désormais portée.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 68 de la Charte de 1830",
+   "back": "Les nominations de pairs faites sous Charles X sont déclarées nulles ; l'article sur la pairie sera réexaminé en 1831 (hérédité supprimée).",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 69, 2° de la Charte de 1830",
+   "back": "Annonce d'une loi sur « la responsabilité des ministres et des autres agents du pouvoir » : la responsabilité politique n'est pas écrite.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 18 de la Constitution de 1848",
+   "back": "« Tous les pouvoirs publics, quels qu'ils soient, émanent du peuple » ; ils ne peuvent être délégués héréditairement.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 20 de la Constitution de 1848",
+   "back": "Le peuple français délègue le pouvoir législatif à une Assemblée unique (750 représentants, art. 21).",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 24-25 de la Constitution de 1848",
+   "back": "Suffrage « direct et universel », scrutin secret ; électeurs sans condition de cens, tous les Français de 21 ans.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 32 de la Constitution de 1848",
+   "back": "L'Assemblée est permanente (elle peut seulement s'ajourner).",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 34-35 de la Constitution de 1848",
+   "back": "Les représentants représentent la France entière, non leur département, et ne peuvent recevoir de mandat impératif : mandat représentatif.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 43 de la Constitution de 1848",
+   "back": "Le peuple français délègue le pouvoir exécutif à un citoyen qui reçoit le titre de président de la République.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 46 de la Constitution de 1848",
+   "back": "Le Président est élu au scrutin secret et à la majorité absolue par le suffrage direct de tous les électeurs.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 58 de la Constitution de 1848",
+   "back": "Le Président peut seulement demander une nouvelle délibération par message motivé ; la décision de l'Assemblée est définitive : pas de veto.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 64 de la Constitution de 1848",
+   "back": "Le président de la République nomme et révoque les ministres.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 67 de la Constitution de 1848",
+   "back": "Contreseing : les actes du Président, sauf la nomination et la révocation des ministres, doivent être contresignés par un ministre.",
+   "tag": "article"
+  },
+  {
+   "front": "Démissions de ministères sous la Restauration",
+   "back": "Talleyrand (1815), Richelieu (1821), Villèle (1827) démissionnent face à une Chambre hostile : une responsabilité politique de fait.",
+   "tag": "date"
+  },
+  {
+   "front": "Élections de 1830 après la dissolution",
+   "back": "274 libéraux contre 145 ministériels : la Chambre dissoute est renvoyée renforcée ; Charles X répond par les ordonnances du 25 juillet.",
+   "tag": "date"
+  },
+  {
+   "front": "Plébiscite de décembre 1851 : résultat",
+   "back": "7 436 216 « oui » contre 646 737 « non » (doc 6) : délégation à Louis-Napoléon du pouvoir d'établir une constitution.",
+   "tag": "date"
+  },
+  {
+   "front": "Les cinq bases de la proclamation du 2 décembre 1851",
+   "back": "Chef responsable pour 10 ans ; ministres dépendant de l'exécutif seul ; Conseil d'État préparant les lois ; Corps législatif élu au SU ; seconde assemblée « pouvoir pondérateur » (Sénat).",
+   "tag": "régime"
+  },
+  {
+   "front": "Césarisme (bonapartisme)",
+   "back": "Pouvoir personnel légitimé par l'appel direct au peuple (plébiscite) ; le chef se dit « responsable » devant le peuple seul.",
+   "tag": "notion"
+  },
+  {
+   "front": "Doc 4 : Alain Laquièze (Jus Politicum, 2014)",
+   "back": "La Charte de 1814 est un « texte ouvert » : lecture monarchiste (monarchie limitée) contre lecture parlementaire ; parlementarisation « erratique et contrariée » ; 1830 = crise constitutionnelle.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Doc 6 : Emeri et Bidegaray (1997)",
+   "back": "Le coup d'État du 2 décembre 1851, l'appel au peuple, le plébiscite et la Constitution du 14 janvier 1852 : un retour assumé aux institutions de l'an VIII (révisée en l'an X et l'an XII).",
+   "tag": "auteur"
+  },
+  {
+   "front": "Cens sous la Monarchie de Juillet",
+   "back": "Charte de 1830 : électeurs à 25 ans (art. 34), éligibles à 30 ans (art. 32) ; loi de 1831 : cens de 200 F (électeur) et 500 F (éligible).",
+   "tag": "notion"
+  },
+  {
+   "front": "Louis-Philippe face à la formule de Thiers",
+   "back": "Thiers : « le roi règne et ne gouverne pas » ; Louis-Philippe pratique au contraire un rôle actif : « le roi règne et gouverne ».",
+   "tag": "auteur"
+  }
+ ],
+ "qcm": [
+  {
+   "q": "Comment qualifie-t-on la Charte de 1814 ?",
+   "choices": [
+    "Une charte octroyée",
+    "Une charte-pacte",
+    "Une constitution votée par une assemblée constituante",
+    "Une constitution ratifiée par plébiscite"
+   ],
+   "answer": 0,
+   "explain": "Louis XVIII l'accorde par « concession et octroi » : le roi est seul titulaire du pouvoir constituant.",
+   "level": 1
+  },
+  {
+   "q": "Qui accepte la Charte du 14 août 1830 ?",
+   "choices": [
+    "Charles X",
+    "Louis XVIII",
+    "Louis-Philippe, « roi des Français »",
+    "Louis-Napoléon Bonaparte"
+   ],
+   "answer": 2,
+   "explain": "La Charte révisée par les Chambres est acceptée par Louis-Philippe, qui prend le titre de « roi des Français ».",
+   "level": 1
+  },
+  {
+   "q": "Qui détient l'initiative des lois sous la Charte de 1814 ?",
+   "choices": [
+    "Les deux Chambres",
+    "La Chambre des députés seule",
+    "Le roi et les deux Chambres",
+    "Le roi seul"
+   ],
+   "answer": 3,
+   "explain": "Art. 16 : « Le roi propose la loi » ; les Chambres peuvent seulement le « supplier » (art. 19).",
+   "level": 1
+  },
+  {
+   "q": "Quel régime est instauré par la Constitution du 4 novembre 1848 ?",
+   "choices": [
+    "Un régime parlementaire moniste",
+    "Une république à séparation stricte des pouvoirs",
+    "Une monarchie limitée",
+    "Un empire plébiscitaire"
+   ],
+   "answer": 1,
+   "explain": "Ni dissolution ni responsabilité politique : c'est une séparation stricte, régime « présidentiel » avant la lettre.",
+   "level": 1
+  },
+  {
+   "q": "Quel événement met fin à la IIe République ?",
+   "choices": [
+    "La révolution de février 1848",
+    "La défaite de Sedan",
+    "Le coup d'État du 2 décembre 1851",
+    "Les Trois Glorieuses"
+   ],
+   "answer": 2,
+   "explain": "Louis-Napoléon Bonaparte, ne pouvant être réélu, réalise le coup d'État du 2 décembre 1851.",
+   "level": 1
+  },
+  {
+   "q": "Quel mode de suffrage instaure la IIe République ?",
+   "choices": [
+    "Le suffrage universel masculin direct",
+    "Le suffrage censitaire",
+    "Le suffrage capacitaire",
+    "Le suffrage universel indirect à deux degrés"
+   ],
+   "answer": 0,
+   "explain": "Art. 24 : suffrage « direct et universel », appliqué dès mars 1848.",
+   "level": 1
+  },
+  {
+   "q": "De quelle constitution s'inspire celle du 14 janvier 1852 ?",
+   "choices": [
+    "La Constitution de 1791",
+    "La Charte de 1830",
+    "La Constitution de 1848",
+    "La Constitution de l'an VIII"
+   ],
+   "answer": 3,
+   "explain": "Louis-Napoléon assume le retour au « système créé par le Premier Consul ».",
+   "level": 1
+  },
+  {
+   "q": "Quand la République est-elle proclamée après la défaite de Sedan ?",
+   "choices": [
+    "Le 2 décembre 1851",
+    "Le 4 septembre 1870",
+    "Le 8 mai 1870",
+    "Le 2 janvier 1870"
+   ],
+   "answer": 1,
+   "explain": "La défaite de Sedan entraîne la chute de l'Empire et la proclamation de la République le 4 septembre 1870.",
+   "level": 1
+  },
+  {
+   "q": "Quel article de la Charte de 1814 Charles X invoque-t-il pour prendre les ordonnances de juillet 1830 ?",
+   "choices": [
+    "L'article 13",
+    "L'article 16",
+    "L'article 14",
+    "L'article 50"
+   ],
+   "answer": 2,
+   "explain": "L'art. 14 permet au roi de faire les ordonnances nécessaires « pour l'exécution des lois et la sûreté de l'Etat ».",
+   "level": 2
+  },
+  {
+   "q": "Quelle est la nature de la responsabilité des ministres prévue par la Charte de 1814 ?",
+   "choices": [
+    "Politique, devant la Chambre des députés",
+    "Pénale, pour trahison ou concussion",
+    "Politique, devant le roi et la Chambre",
+    "Aucune responsabilité n'est prévue"
+   ],
+   "answer": 1,
+   "explain": "Art. 55-56 : mise en accusation par les députés, jugement par les pairs, pour « trahison ou concussion ».",
+   "level": 2
+  },
+  {
+   "q": "Quel parlementarisme est pratiqué sous la Monarchie de Juillet ?",
+   "choices": [
+    "Un parlementarisme moniste",
+    "Un parlementarisme rationalisé",
+    "Un parlementarisme d'assemblée",
+    "Un parlementarisme dualiste ou orléaniste"
+   ],
+   "answer": 3,
+   "explain": "Le ministère doit avoir la double confiance du roi et de la Chambre.",
+   "level": 2
+  },
+  {
+   "q": "Que déclare l'Adresse des 221 au roi Charles X ?",
+   "choices": [
+    "Que le concours entre son gouvernement et le vœu du pays n'existe pas",
+    "Que la Charte doit être abrogée",
+    "Que le roi doit abdiquer",
+    "Que la Chambre refuse de voter l'impôt"
+   ],
+   "answer": 0,
+   "explain": "La Chambre affirme que « ce concours n'existe pas » : une motion de défiance qui ne dit pas son nom.",
+   "level": 2
+  },
+  {
+   "q": "Comment Charles X réagit-il immédiatement à l'Adresse des 221 ?",
+   "choices": [
+    "Il renvoie le ministère Polignac",
+    "Il abdique",
+    "Il proroge puis dissout la Chambre",
+    "Il nomme Louis-Philippe lieutenant général"
+   ],
+   "answer": 2,
+   "explain": "Il déclare ses résolutions « immuables », proroge puis dissout la Chambre ; les élections donnent 274 libéraux contre 145 ministériels.",
+   "level": 2
+  },
+  {
+   "q": "Quel article de la Charte de 1830 interdit au roi de suspendre les lois par ordonnance ?",
+   "choices": [
+    "L'article 14",
+    "L'article 13",
+    "L'article 7",
+    "L'article 15"
+   ],
+   "answer": 1,
+   "explain": "En 1830, l'article sur les ordonnances devient l'art. 13 et interdit de suspendre les lois ou d'en dispenser.",
+   "level": 2
+  },
+  {
+   "q": "Quelle est la durée du mandat du Président de la République en 1848 ?",
+   "choices": [
+    "3 ans, rééligible",
+    "7 ans, rééligible",
+    "10 ans",
+    "4 ans, non immédiatement rééligible"
+   ],
+   "answer": 3,
+   "explain": "Art. 45 : mandat de 4 ans, non immédiatement rééligible.",
+   "level": 2
+  },
+  {
+   "q": "Quelle formule est attribuée à Thiers ?",
+   "choices": [
+    "« Le roi règne et ne gouverne pas »",
+    "« Le roi règne et gouverne »",
+    "« Le pouvoir arrête le pouvoir »",
+    "« Le roi est le moteur souverain »"
+   ],
+   "answer": 0,
+   "explain": "Thiers défend un roi qui « règne et ne gouverne pas », contre la pratique de Louis-Philippe qui gouverne activement.",
+   "level": 2
+  },
+  {
+   "q": "Quelle loi restreint le suffrage universel sous la IIe République ?",
+   "choices": [
+    "La loi du 4 novembre 1848",
+    "La loi du 14 janvier 1852",
+    "La loi du 31 mai 1850",
+    "La loi de 1831"
+   ],
+   "answer": 2,
+   "explain": "La loi du 31 mai 1850, votée par l'Assemblée conservatrice, restreint le suffrage universel.",
+   "level": 2
+  },
+  {
+   "q": "Qui est l'auteur de la théorie du « pouvoir neutre » ?",
+   "choices": [
+    "Royer-Collard",
+    "Benjamin Constant",
+    "Guizot",
+    "Duvergier de Hauranne"
+   ],
+   "answer": 1,
+   "explain": "Pour Benjamin Constant, le roi inviolable arbitre entre les pouvoirs, distinct de l'exécutif exercé par les ministres.",
+   "level": 2
+  },
+  {
+   "q": "Quels organes apparaissent dès 1815 sans être prévus par la Charte ?",
+   "choices": [
+    "Le Conseil d'État et le Sénat",
+    "La Chambre des pairs et la Chambre des députés",
+    "La garde nationale et le Corps législatif",
+    "Le cabinet, le président du conseil et le conseil de cabinet"
+   ],
+   "answer": 3,
+   "explain": "Ces organes, non prévus par la Charte, naissent de la pratique et préparent la parlementarisation.",
+   "level": 2
+  },
+  {
+   "q": "Quel est le cens d'électorat fixé par la loi de 1831 ?",
+   "choices": [
+    "200 F",
+    "300 F",
+    "500 F",
+    "1 000 F"
+   ],
+   "answer": 0,
+   "explain": "La loi de 1831 fixe le cens à 200 F pour les électeurs et 500 F pour les éligibles.",
+   "level": 2
+  },
+  {
+   "q": "Quelle composition parlementaire prévoit la Constitution de 1848 ?",
+   "choices": [
+    "Deux chambres élues",
+    "Une Chambre des pairs et une Chambre des députés",
+    "Une Assemblée unique et permanente de 750 membres",
+    "Un Corps législatif et un Sénat"
+   ],
+   "answer": 2,
+   "explain": "Art. 20 : Assemblée unique ; art. 21 : 750 représentants ; art. 31 : élue pour 3 ans ; art. 32 : permanente.",
+   "level": 2
+  },
+  {
+   "q": "Quelle période correspond à l'« Empire libéral » ?",
+   "choices": [
+    "1852-1860",
+    "1860-1870",
+    "1848-1852",
+    "1867-1871"
+   ],
+   "answer": 1,
+   "explain": "La libéralisation commence en 1860 (droit d'adresse) et va jusqu'à la chute de l'Empire en 1870.",
+   "level": 2
+  },
+  {
+   "q": "Selon Laquièze, comment qualifier la parlementarisation sous la Restauration ?",
+   "choices": [
+    "Complète et consensuelle",
+    "Prévue expressément par la Charte",
+    "Inexistante",
+    "Erratique et contrariée"
+   ],
+   "answer": 3,
+   "explain": "La Charte est un « texte ouvert » ; la parlementarisation y est « erratique et contrariée », faute de consensus doctrinal.",
+   "level": 2
+  },
+  {
+   "q": "Pourquoi la mention « ses ministres sont responsables » (art. 13, 1814) ne suffit-elle pas à faire de la Restauration un régime parlementaire ?",
+   "choices": [
+    "Parce que la Charte n'organise que la responsabilité pénale des ministres",
+    "Parce que l'article a été abrogé en 1815",
+    "Parce que les ministres ne pouvaient pas être parlementaires",
+    "Parce que la responsabilité était exercée devant le peuple"
+   ],
+   "answer": 0,
+   "explain": "Les art. 55-56 ne visent que la « trahison ou concussion » ; la responsabilité politique naît de la pratique. Les ministres pouvaient d'ailleurs être parlementaires (art. 54).",
+   "level": 3
+  },
+  {
+   "q": "Quelle affirmation sur la Charte de 1830 est exacte ?",
+   "choices": [
+    "Elle est une constitution entièrement nouvelle rédigée par une assemblée constituante",
+    "Elle est la Charte de 1814 révisée, dont le fondement devient un pacte",
+    "Elle instaure le suffrage universel",
+    "Elle consacre expressément la responsabilité politique du ministère"
+   ],
+   "answer": 1,
+   "explain": "Piège classique : 1830 révise la Charte de 1814 ; ce qui change, c'est le fondement (pacte et non octroi). L'art. 69 annonce seulement une loi sur la responsabilité des ministres.",
+   "level": 3
+  },
+  {
+   "q": "Quel principe illustre le mieux l'opposition entre 1814-1848 et 1848-1869 ?",
+   "choices": [
+    "Centralisation contre décentralisation",
+    "Monarchie absolue contre république",
+    "Libéralisation sans démocratisation, puis démocratisation sans libéralisme",
+    "Démocratisation sans libéralisation, puis libéralisation sans démocratie"
+   ],
+   "answer": 2,
+   "explain": "1814-1848 : libertés sans suffrage universel ; 1848-1869 : suffrage universel sans libertés.",
+   "level": 3
+  },
+  {
+   "q": "Qu'est-ce qui distingue le plébiscite du référendum ?",
+   "choices": [
+    "Le plébiscite est toujours organisé par une assemblée",
+    "Le plébiscite ne concerne que les révisions constitutionnelles",
+    "Le référendum porte sur un homme",
+    "Le plébiscite porte sur un homme ou sur des institutions encore inconnues"
+   ],
+   "answer": 3,
+   "explain": "En décembre 1851, on vote pour Louis-Napoléon et pour une constitution qui n'est pas encore rédigée.",
+   "level": 3
+  },
+  {
+   "q": "Que prévoit l'article 68 de la Constitution de 1848 en cas de dissolution de l'Assemblée par le Président ?",
+   "choices": [
+    "Un crime de haute trahison entraînant sa déchéance",
+    "Un référendum de ratification",
+    "De nouvelles élections dans les 40 jours",
+    "Une simple demande de nouvelle délibération"
+   ],
+   "answer": 0,
+   "explain": "Toute dissolution vaut « crime de haute trahison » et le Président est déchu : la séparation est rigide.",
+   "level": 3
+  },
+  {
+   "q": "Pour Royer-Collard, que se passerait-il si la Chambre pouvait repousser les ministres du roi ?",
+   "choices": [
+    "La Charte serait enfin appliquée",
+    "« Nous sommes en république »",
+    "Le roi deviendrait un pouvoir neutre",
+    "Le gouvernement deviendrait représentatif"
+   ],
+   "answer": 1,
+   "explain": "Doctrinaire, Royer-Collard défend la prépondérance royale : « ce jour-là, nous sommes en république ».",
+   "level": 3
+  },
+  {
+   "q": "Quel organe la Constitution de 1852 désigne-t-elle sous le nom que le doc 6 rend à tort par « Conseil législatif » ?",
+   "choices": [
+    "Le Conseil d'État",
+    "Le Sénat",
+    "Le Corps législatif",
+    "La Chambre des députés"
+   ],
+   "answer": 2,
+   "explain": "Le doc 6 parle de « Conseil législatif », mais l'organe de 1852 s'appelle le Corps législatif.",
+   "level": 3
+  },
+  {
+   "q": "Quels facteurs expliquent le blocage de la IIe République ?",
+   "choices": [
+    "Un Président responsable devant l'Assemblée et une dissolution trop facile",
+    "Un suffrage censitaire trop étroit",
+    "Un Sénat conservateur opposé à la Chambre",
+    "Deux organes élus au suffrage universel, sans dissolution, avec un Président non rééligible et une révision très difficile"
+   ],
+   "answer": 3,
+   "explain": "La séparation stricte crée un face-à-face sans issue, résolu par le coup d'État du 2 décembre 1851.",
+   "level": 3
+  },
+  {
+   "q": "Quelle réforme du Second Empire rétablit l'interpellation ?",
+   "choices": [
+    "Celle de 1867",
+    "Celle de 1860",
+    "Celle de 1869",
+    "Le sénatus-consulte de 1870"
+   ],
+   "answer": 0,
+   "explain": "Droit d'adresse en 1860, interpellation en 1867, initiative des lois au Corps législatif en 1869.",
+   "level": 3
+  },
+  {
+   "q": "Quelle date les manuels retiennent-ils souvent pour le plébiscite qui suit le coup d'État, là où le doc 6 indique « 21 et 22 décembre » 1851 ?",
+   "choices": [
+    "Les 2 et 3 décembre 1851",
+    "Les 20 et 21 décembre 1851",
+    "Le 14 janvier 1852",
+    "Le 7 novembre 1852"
+   ],
+   "answer": 1,
+   "explain": "La fiche signale la divergence : les manuels retiennent souvent les 20-21 décembre 1851.",
+   "level": 3
+  },
+  {
+   "q": "Quelle mesure de 1831 transforme la Chambre des pairs ?",
+   "choices": [
+    "Son élection au suffrage censitaire",
+    "Sa fusion avec la Chambre des députés",
+    "La suppression de l'hérédité de la pairie",
+    "Le rétablissement des pairs nommés par Charles X"
+   ],
+   "answer": 2,
+   "explain": "L'hérédité de la pairie est supprimée en 1831 ; l'art. 68 de 1830 avait déjà annulé les nominations de Charles X.",
+   "level": 3
+  },
+  {
+   "q": "Selon l'art. 15 de la Charte de 1814, comment s'exerce la puissance législative ?",
+   "choices": [
+    "Collectivement par le roi, la Chambre des pairs et la Chambre des députés",
+    "Par le roi seul",
+    "Par la Chambre des députés seule, le roi sanctionnant",
+    "Par les deux Chambres, sans le roi"
+   ],
+   "answer": 0,
+   "explain": "Art. 15 : « collectivement » ; mais le roi seul propose (art. 16) et sanctionne (art. 22).",
+   "level": 1
+  },
+  {
+   "q": "Que prévoit l'art. 46 de la Charte de 1814 ?",
+   "choices": [
+    "La dissolution de la Chambre des députés",
+    "Aucun amendement sans proposition ou consentement du roi",
+    "La responsabilité pénale des ministres",
+    "L'élection du président de la Chambre"
+   ],
+   "answer": 1,
+   "explain": "Le roi contrôle même le droit d'amendement : il est maître de la loi.",
+   "level": 2
+  },
+  {
+   "q": "Quel article de la Charte de 1814 donne au roi le droit de dissoudre la Chambre des députés ?",
+   "choices": [
+    "L'article 14",
+    "L'article 27",
+    "L'article 50",
+    "L'article 54"
+   ],
+   "answer": 2,
+   "explain": "Art. 50 : le roi convoque, proroge et peut dissoudre, à charge de convoquer une nouvelle Chambre dans les trois mois.",
+   "level": 2
+  },
+  {
+   "q": "Quel article de la Charte de 1814 permet aux ministres d'être membres des Chambres ?",
+   "choices": [
+    "L'article 13",
+    "L'article 19",
+    "L'article 56",
+    "L'article 54"
+   ],
+   "answer": 3,
+   "explain": "Art. 54 : germe textuel du parlementarisme, avec l'art. 13 (ministres responsables) et l'art. 15.",
+   "level": 2
+  },
+  {
+   "q": "Quel article de la Charte de 1814 permet les « fournées » de pairs ?",
+   "choices": [
+    "L'article 27, qui laisse au roi la nomination des pairs en nombre illimité",
+    "L'article 22, qui réserve au roi la sanction",
+    "L'article 50, qui organise la dissolution",
+    "L'article 46, qui encadre les amendements"
+   ],
+   "answer": 0,
+   "explain": "Art. 27 : pairs nommés par le roi, nombre illimité, à vie ou héréditaires.",
+   "level": 2
+  },
+  {
+   "q": "Comment l'art. 6 évolue-t-il entre 1814 et 1830 ?",
+   "choices": [
+    "Le catholicisme devient religion de l'État en 1830",
+    "Le catholicisme passe de religion de l'État à religion « professée par la majorité des Français »",
+    "L'art. 6 supprime en 1830 tout traitement des cultes",
+    "L'art. 6 est identique dans les deux chartes"
+   ],
+   "answer": 1,
+   "explain": "1814 : religion de l'État ; 1830 : simple constat sociologique, signe de la fin de l'alliance du trône et de l'autel.",
+   "level": 3
+  },
+  {
+   "q": "Quel article de la Charte de 1830 rend la présidence de la Chambre des députés élective ?",
+   "choices": [
+    "L'article 15",
+    "L'article 13",
+    "L'article 37",
+    "L'article 66"
+   ],
+   "answer": 2,
+   "explain": "Art. 37 (1830) : président élu par la Chambre ; en 1814 (art. 43), il était nommé par le roi sur une liste de cinq.",
+   "level": 2
+  },
+  {
+   "q": "À qui l'art. 66 de la Charte de 1830 confie-t-il la Charte ?",
+   "choices": [
+    "À la Chambre des pairs",
+    "Au roi, gardien de la Constitution",
+    "À la Cour de cassation",
+    "Au patriotisme et au courage des gardes nationales et de tous les citoyens"
+   ],
+   "answer": 3,
+   "explain": "La garde nationale devient gardienne de la Charte, symbole de la souveraineté nationale de fait.",
+   "level": 2
+  },
+  {
+   "q": "Que décide l'art. 67 de la Charte de 1830 ?",
+   "choices": [
+    "Le retour de la cocarde tricolore",
+    "L'abolition de la censure",
+    "L'annulation des pairs de Charles X",
+    "Le partage de l'initiative des lois"
+   ],
+   "answer": 0,
+   "explain": "« La France reprend ses couleurs » ; la censure relève de l'art. 7, les pairs de l'art. 68, l'initiative de l'art. 15.",
+   "level": 2
+  },
+  {
+   "q": "Que prévoit l'art. 68 de la Charte de 1830 ?",
+   "choices": [
+    "La responsabilité politique des ministres",
+    "La nullité des nominations de pairs faites sous Charles X",
+    "La suppression immédiate de la Chambre des pairs",
+    "Le rétablissement de l'hérédité de la pairie"
+   ],
+   "answer": 1,
+   "explain": "Les pairs de Charles X sont annulés ; l'article sur la pairie est réexaminé en 1831 (hérédité supprimée).",
+   "level": 3
+  },
+  {
+   "q": "Que contient l'art. 69, 2° de la Charte de 1830 sur la responsabilité des ministres ?",
+   "choices": [
+    "La consécration de la motion de censure",
+    "L'obligation de démissionner après un vote de défiance",
+    "L'annonce d'une future loi sur la responsabilité des ministres",
+    "La suppression de toute responsabilité ministérielle"
+   ],
+   "answer": 2,
+   "explain": "La responsabilité politique n'est toujours pas écrite : elle reste une pratique (parlementarisme dualiste).",
+   "level": 3
+  },
+  {
+   "q": "Quelle innovation l'art. 27 de la Charte de 1830 apporte-t-il ?",
+   "choices": [
+    "L'élection des pairs",
+    "La suppression de la Chambre des pairs",
+    "La présidence élective de la Chambre des pairs",
+    "La publicité des séances de la Chambre des pairs"
+   ],
+   "answer": 3,
+   "explain": "En 1814 (art. 32), les délibérations des pairs étaient secrètes ; en 1830 elles deviennent publiques.",
+   "level": 3
+  },
+  {
+   "q": "Selon l'art. 18 de la Constitution de 1848, d'où émanent les pouvoirs publics ?",
+   "choices": [
+    "Du peuple",
+    "De la nation représentée par le roi",
+    "De l'Assemblée nationale",
+    "De la Constitution de l'an VIII"
+   ],
+   "answer": 0,
+   "explain": "« Tous les pouvoirs publics, quels qu'ils soient, émanent du peuple » ; ils ne peuvent être délégués héréditairement.",
+   "level": 1
+  },
+  {
+   "q": "Que peut faire le Président de 1848 face à une loi votée (art. 58) ?",
+   "choices": [
+    "Opposer un veto absolu",
+    "Demander une nouvelle délibération par message motivé",
+    "Dissoudre l'Assemblée",
+    "Soumettre la loi au référendum"
+   ],
+   "answer": 1,
+   "explain": "Pas de veto : après nouvelle délibération, la résolution de l'Assemblée est définitive.",
+   "level": 2
+  },
+  {
+   "q": "Quel article de la Constitution de 1848 prévoit le contreseing ministériel ?",
+   "choices": [
+    "L'article 51",
+    "L'article 64",
+    "L'article 67",
+    "L'article 45"
+   ],
+   "answer": 2,
+   "explain": "Art. 67 : actes du Président contresignés, sauf nomination et révocation des ministres (art. 64).",
+   "level": 3
+  },
+  {
+   "q": "Selon l'art. 64 de la Constitution de 1848, qui nomme et révoque les ministres ?",
+   "choices": [
+    "L'Assemblée nationale",
+    "Le Conseil d'État",
+    "Le président de l'Assemblée",
+    "Le président de la République"
+   ],
+   "answer": 3,
+   "explain": "Les ministres dépendent du Président, non de l'Assemblée : pas de responsabilité politique devant elle.",
+   "level": 2
+  },
+  {
+   "q": "Quel principe consacrent les art. 34-35 de la Constitution de 1848 ?",
+   "choices": [
+    "Le mandat représentatif : les élus représentent la France entière, sans mandat impératif",
+    "Le mandat impératif des représentants",
+    "La représentation des départements",
+    "La révocabilité des élus par leurs électeurs"
+   ],
+   "answer": 0,
+   "explain": "Art. 34 : représentants de la France entière ; art. 35 : pas de mandat impératif.",
+   "level": 2
+  },
+  {
+   "q": "Quel article de la Constitution de 1848 confie l'exécutif à un président de la République ?",
+   "choices": [
+    "L'article 20",
+    "L'article 43",
+    "L'article 19",
+    "L'article 68"
+   ],
+   "answer": 1,
+   "explain": "Art. 43 : le peuple délègue le pouvoir exécutif à un citoyen qui prend le titre de président de la République ; art. 46 : élection au suffrage direct.",
+   "level": 2
+  },
+  {
+   "q": "Quel est le résultat du plébiscite de décembre 1851 selon le doc 6 ?",
+   "choices": [
+    "7 824 129 « oui » contre 253 149 « non »",
+    "5 434 226 « oui » contre 1 448 302 « non »",
+    "7 436 216 « oui » contre 646 737 « non »",
+    "4 436 216 « oui » contre 1 646 737 « non »"
+   ],
+   "answer": 2,
+   "explain": "Doc 6 (Emeri et Bidegaray) ; le peuple délègue à Louis-Napoléon le pouvoir d'établir une constitution.",
+   "level": 3
+  },
+  {
+   "q": "Dans la proclamation du 2 décembre 1851, comment est désignée la seconde assemblée (futur Sénat) ?",
+   "choices": [
+    "Un « pouvoir neutre » arbitre entre les pouvoirs",
+    "Une chambre élue au suffrage universel",
+    "Un « pouvoir actif » exercé par les ministres",
+    "Un « pouvoir pondérateur », gardien du pacte fondamental"
+   ],
+   "answer": 3,
+   "explain": "Cinq bases : chef pour 10 ans, ministres dépendant de lui, Conseil d'État, Corps législatif, seconde assemblée « pouvoir pondérateur ».",
+   "level": 3
+  },
+  {
+   "q": "Quels ministères démissionnent face à une Chambre hostile sous la Restauration ?",
+   "choices": [
+    "Talleyrand (1815), Richelieu (1821), Villèle (1827)",
+    "Polignac (1829), Guizot (1840), Thiers (1836)",
+    "Richelieu (1815), Decazes (1818), Polignac (1830)",
+    "Villèle (1815), Talleyrand (1821), Martignac (1827)"
+   ],
+   "answer": 0,
+   "explain": "Ces démissions montrent une responsabilité politique de fait, née de la pratique (doc 4).",
+   "level": 3
+  },
+  {
+   "q": "Quel est le résultat des élections qui suivent la dissolution de 1830 ?",
+   "choices": [
+    "221 libéraux contre 181 ministériels",
+    "274 libéraux contre 145 ministériels",
+    "145 libéraux contre 274 ministériels",
+    "Une majorité ultra favorable à Polignac"
+   ],
+   "answer": 1,
+   "explain": "221 contre 181 est le vote de l'Adresse ; les élections renforcent l'opposition libérale.",
+   "level": 3
+  },
+  {
+   "q": "Comment Laquièze (doc 4) qualifie-t-il la Charte de 1814 ?",
+   "choices": [
+    "Un texte fermé consacrant le régime parlementaire",
+    "Une constitution républicaine déguisée",
+    "Un « texte ouvert », susceptible de lectures monarchiste et parlementaire",
+    "Un texte de monarchie absolue"
+   ],
+   "answer": 2,
+   "explain": "Faute de consensus doctrinal, la Charte est lue comme monarchie limitée par les uns, comme gouvernement parlementaire par les autres.",
+   "level": 2
+  },
+  {
+   "q": "Comment l'Adresse des 221 décrit-elle l'intervention du pays dans les affaires publiques ?",
+   "choices": [
+    "Directe et souveraine",
+    "Purement consultative et sans effet",
+    "Supérieure à la prérogative royale",
+    "« indirecte, largement mesurée, circonscrite », mais « positive dans son résultat »"
+   ],
+   "answer": 3,
+   "explain": "L'Adresse respecte les formes monarchiques tout en exigeant le « concours permanent » du gouvernement et du pays.",
+   "level": 3
+  },
+  {
+   "q": "Pour Louis XVIII, que veut faire la Charte de 1814 selon son préambule ?",
+   "choices": [
+    "« renouer la chaîne des temps »",
+    "« fermer l'ère des révolutions »",
+    "rétablir la monarchie absolue",
+    "consacrer la souveraineté nationale"
+   ],
+   "answer": 0,
+   "explain": "Logique de légitimité : la Charte relie l'Ancien Régime au présent ; « fermer l'ère des révolutions » est de Louis-Napoléon (1851).",
+   "level": 2
+  },
+  {
+   "q": "Quel article de la Charte de 1814 maintient le Code civil ?",
+   "choices": [
+    "L'article 1",
+    "L'article 68",
+    "L'article 11",
+    "L'article 57"
+   ],
+   "answer": 1,
+   "explain": "Art. 1 : égalité devant la loi ; art. 11 : oubli des votes antérieurs ; art. 57 : toute justice émane du roi ; art. 68 : Code civil maintenu.",
+   "level": 3
+  }
+ ],
+ "truefalse": [
+  {
+   "s": "La Charte de 1814 a été octroyée par Louis XVIII.",
+   "answer": true,
+   "explain": "Elle est accordée par « concession et octroi » du roi."
+  },
+  {
+   "s": "La Charte de 1814 organise la responsabilité politique des ministres devant la Chambre des députés.",
+   "answer": false,
+   "explain": "Elle ne prévoit qu'une responsabilité pénale (« trahison ou concussion », art. 55-56)."
+  },
+  {
+   "s": "Sous la Charte de 1814, les Chambres peuvent seulement « supplier » le roi de proposer une loi.",
+   "answer": true,
+   "explain": "Art. 19 ; l'initiative appartient au roi seul (art. 16)."
+  },
+  {
+   "s": "La Charte de 1830 est une constitution entièrement nouvelle, rédigée de toutes pièces.",
+   "answer": false,
+   "explain": "C'est la Charte de 1814 révisée ; seul son fondement change (pacte au lieu d'octroi)."
+  },
+  {
+   "s": "La Charte de 1830 partage l'initiative des lois entre le roi et les deux Chambres.",
+   "answer": true,
+   "explain": "Art. 15 de la Charte de 1830."
+  },
+  {
+   "s": "L'article sur les ordonnances est l'article 14 en 1814 comme en 1830.",
+   "answer": false,
+   "explain": "C'est l'art. 14 en 1814 mais l'art. 13 en 1830."
+  },
+  {
+   "s": "La Charte de 1830 dispose que « la censure ne pourra jamais être rétablie ».",
+   "answer": true,
+   "explain": "Art. 7 de la Charte de 1830."
+  },
+  {
+   "s": "La Constitution de 1848 est un régime parlementaire.",
+   "answer": false,
+   "explain": "Ni responsabilité politique des ministres devant l'Assemblée, ni dissolution : c'est une séparation stricte."
+  },
+  {
+   "s": "En 1848, le Président de la République ne peut ni dissoudre ni proroger l'Assemblée.",
+   "answer": true,
+   "explain": "Art. 51 ; une dissolution serait un crime de haute trahison (art. 68)."
+  },
+  {
+   "s": "Le plébiscite et le référendum sont deux termes synonymes.",
+   "answer": false,
+   "explain": "Le plébiscite porte sur un homme ou des institutions encore inconnues, le référendum sur un texte."
+  },
+  {
+   "s": "Sous la Monarchie de Juillet, le suffrage reste censitaire.",
+   "answer": true,
+   "explain": "Loi de 1831 : 200 F pour les électeurs, 500 F pour les éligibles."
+  },
+  {
+   "s": "La période 1814-1848 se caractérise par une démocratisation sans libéralisation.",
+   "answer": false,
+   "explain": "C'est l'inverse : libertés sans suffrage universel (libéralisation sans démocratisation)."
+  },
+  {
+   "s": "Le parlementarisme orléaniste implique une double responsabilité du gouvernement, devant le roi et devant la Chambre.",
+   "answer": true,
+   "explain": "C'est la définition du parlementarisme dualiste."
+  },
+  {
+   "s": "L'Adresse des 221 a été adoptée à l'unanimité de la Chambre.",
+   "answer": false,
+   "explain": "Elle a été votée par 221 voix contre 181."
+  },
+  {
+   "s": "Le cabinet et le président du conseil sont des organes prévus par la Charte de 1814.",
+   "answer": false,
+   "explain": "Ils apparaissent dès 1815 par la pratique, hors du texte."
+  },
+  {
+   "s": "La Constitution du 14 janvier 1852 s'inspire des institutions de l'an VIII.",
+   "answer": true,
+   "explain": "Chef responsable pour 10 ans, Conseil d'État, Corps législatif, Sénat : copie assumée du Consulat."
+  },
+  {
+   "s": "Le Président de 1848 est élu au suffrage universel direct pour 4 ans.",
+   "answer": true,
+   "explain": "Art. 45 et 46 de la Constitution de 1848."
+  },
+  {
+   "s": "Le Corps législatif obtient l'initiative des lois dès 1852.",
+   "answer": false,
+   "explain": "Il est sans initiative sous l'Empire autoritaire ; il l'obtient en 1869."
+  },
+  {
+   "s": "En 1814, les pairs sont nommés par le roi en nombre illimité.",
+   "answer": true,
+   "explain": "Art. 27, ce qui permet les « fournées » de pairs."
+  },
+  {
+   "s": "Le doc 6 parle d'un « Conseil législatif », mais l'organe de 1852 s'appelle le Corps législatif.",
+   "answer": true,
+   "explain": "Erreur du doc 6 signalée par la fiche."
+  },
+  {
+   "s": "Louis-Napoléon Bonaparte pouvait être immédiatement réélu en 1852.",
+   "answer": false,
+   "explain": "L'art. 45 interdit la réélection immédiate, d'où la tentative de révision puis le coup d'État."
+  },
+  {
+   "s": "La République est proclamée le 4 septembre 1870, après la défaite de Sedan.",
+   "answer": true,
+   "explain": "La chute de l'Empire suit la défaite militaire."
+  },
+  {
+   "s": "Pour Thiers, « le roi règne et gouverne ».",
+   "answer": false,
+   "explain": "La formule de Thiers est « le roi règne et ne gouverne pas » ; Louis-Philippe, lui, gouverne."
+  },
+  {
+   "s": "En 1848, le Président dispose d'un droit de veto sur les lois votées par l'Assemblée.",
+   "answer": false,
+   "explain": "Art. 58 : simple demande de nouvelle délibération ; la décision de l'Assemblée est définitive."
+  },
+  {
+   "s": "Sous la Charte de 1814, aucun amendement ne peut être fait à une loi sans l'accord du roi.",
+   "answer": true,
+   "explain": "Art. 46 de la Charte de 1814."
+  },
+  {
+   "s": "La Charte de 1814 interdit aux ministres d'être membres des Chambres.",
+   "answer": false,
+   "explain": "Art. 54 : ils peuvent être pairs ou députés et doivent être entendus quand ils le demandent."
+  },
+  {
+   "s": "La Charte de 1830 maintient le catholicisme comme religion de l'État.",
+   "answer": false,
+   "explain": "Art. 6 (1830) : religion « professée par la majorité des Français » ; c'est en 1814 (art. 6) qu'elle était religion de l'État."
+  },
+  {
+   "s": "Sous la Charte de 1830, le président de la Chambre des députés est nommé par le roi.",
+   "answer": false,
+   "explain": "Art. 37 (1830) : il est élu par la Chambre ; la nomination royale était la règle de 1814."
+  },
+  {
+   "s": "La Charte de 1830 confie sa garde au patriotisme et au courage des gardes nationales.",
+   "answer": true,
+   "explain": "Art. 66 de la Charte de 1830."
+  },
+  {
+   "s": "La Charte de 1830 consacre expressément la responsabilité politique des ministres devant la Chambre.",
+   "answer": false,
+   "explain": "L'art. 69, 2° annonce seulement une loi sur la responsabilité des ministres ; le dualisme est pratique."
+  },
+  {
+   "s": "En 1848, le Président nomme et révoque les ministres.",
+   "answer": true,
+   "explain": "Art. 64 ; ses autres actes doivent être contresignés (art. 67)."
+  },
+  {
+   "s": "Selon l'art. 18 de la Constitution de 1848, tous les pouvoirs publics émanent du peuple.",
+   "answer": true,
+   "explain": "Ils ne peuvent en outre être délégués héréditairement."
+  },
+  {
+   "s": "L'Assemblée de 1848 siège par sessions annuelles convoquées par le Président.",
+   "answer": false,
+   "explain": "Art. 32 : elle est permanente."
+  },
+  {
+   "s": "En 1814, la puissance législative s'exerce collectivement par le roi et les deux Chambres.",
+   "answer": true,
+   "explain": "Art. 15 ; mais le roi seul propose (art. 16) et sanctionne (art. 22)."
+  },
+  {
+   "s": "Le doc 6 date le plébiscite des « 21 et 22 décembre » 1851, alors que les manuels retiennent souvent les 20-21 décembre.",
+   "answer": true,
+   "explain": "Divergence de dates signalée par la fiche."
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1814,
+   "label": "4 juin 1814",
+   "event": "Charte constitutionnelle octroyée par Louis XVIII"
+  },
+  {
+   "year": 1815,
+   "label": "1815",
+   "event": "Cent-Jours puis Seconde Restauration ; apparition du cabinet et du président du conseil"
+  },
+  {
+   "year": 1824,
+   "label": "1824",
+   "event": "Avènement de Charles X"
+  },
+  {
+   "year": 1830.2,
+   "label": "16 mars 1830",
+   "event": "Adresse des 221 (221 voix contre 181) contre le ministère Polignac"
+  },
+  {
+   "year": 1830.5,
+   "label": "25 juillet 1830",
+   "event": "Ordonnances de Charles X fondées sur l'art. 14"
+  },
+  {
+   "year": 1830.55,
+   "label": "27-29 juillet 1830",
+   "event": "Les Trois Glorieuses"
+  },
+  {
+   "year": 1830.6,
+   "label": "14 août 1830",
+   "event": "Charte révisée acceptée par Louis-Philippe, « roi des Français »"
+  },
+  {
+   "year": 1831,
+   "label": "1831",
+   "event": "Loi électorale (cens 200 F / 500 F) et suppression de l'hérédité de la pairie"
+  },
+  {
+   "year": 1848.1,
+   "label": "Février 1848",
+   "event": "Révolution après le refus de la réforme électorale par Guizot"
+  },
+  {
+   "year": 1848.8,
+   "label": "4 novembre 1848",
+   "event": "Constitution de la IIe République"
+  },
+  {
+   "year": 1848.9,
+   "label": "10 décembre 1848",
+   "event": "Élection de Louis-Napoléon Bonaparte à la présidence"
+  },
+  {
+   "year": 1850,
+   "label": "31 mai 1850",
+   "event": "Loi restreignant le suffrage universel"
+  },
+  {
+   "year": 1851,
+   "label": "2 décembre 1851",
+   "event": "Coup d'État de Louis-Napoléon Bonaparte"
+  },
+  {
+   "year": 1851.97,
+   "label": "20-21 décembre 1851",
+   "event": "Plébiscite approuvant le coup d'État (7 436 216 oui)"
+  },
+  {
+   "year": 1852,
+   "label": "14 janvier 1852",
+   "event": "Constitution calquée sur l'an VIII"
+  },
+  {
+   "year": 1852.8,
+   "label": "7 novembre 1852",
+   "event": "Rétablissement de l'Empire"
+  },
+  {
+   "year": 1860,
+   "label": "1860",
+   "event": "Rétablissement du droit d'adresse : début de l'Empire libéral"
+  },
+  {
+   "year": 1867,
+   "label": "1867",
+   "event": "Rétablissement de l'interpellation"
+  },
+  {
+   "year": 1869,
+   "label": "1869",
+   "event": "Sénatus-consulte : initiative des lois au Corps législatif"
+  },
+  {
+   "year": 1870.01,
+   "label": "2 janvier 1870",
+   "event": "Napoléon III nomme le ministère Ollivier"
+  },
+  {
+   "year": 1870.35,
+   "label": "8 mai 1870",
+   "event": "Plébiscite approuvant le sénatus-consulte de 1870 (Empire « parlementaire »)"
+  },
+  {
+   "year": 1870.6,
+   "label": "4 septembre 1870",
+   "event": "Après Sedan, proclamation de la République"
+  }
+ ],
+ "match": [
+  {
+   "left": "Charte de 1814",
+   "right": "Texte octroyé par « concession et octroi »"
+  },
+  {
+   "left": "Charte de 1830",
+   "right": "Pacte entre le roi et les Chambres"
+  },
+  {
+   "left": "Constitution de 1848",
+   "right": "Séparation stricte des pouvoirs"
+  },
+  {
+   "left": "Constitution de 1852",
+   "right": "Retour aux institutions de l'an VIII"
+  },
+  {
+   "left": "Benjamin Constant",
+   "right": "Le roi comme pouvoir neutre"
+  },
+  {
+   "left": "Duvergier de Hauranne",
+   "right": "Le dernier mot appartient au parlement"
+  },
+  {
+   "left": "Royer-Collard",
+   "right": "Si la Chambre repousse les ministres, « nous sommes en république »"
+  },
+  {
+   "left": "Thiers",
+   "right": "« Le roi règne et ne gouverne pas »"
+  },
+  {
+   "left": "Charles X",
+   "right": "« Ces résolutions sont immuables »"
+  },
+  {
+   "left": "Adresse des 221",
+   "right": "Le concours entre gouvernement et pays « n'existe pas »"
+  },
+  {
+   "left": "Art. 14 (1814)",
+   "right": "Ordonnances pour la sûreté de l'État"
+  },
+  {
+   "left": "Art. 51 (1848)",
+   "right": "Ni dissolution ni prorogation de l'Assemblée"
+  },
+  {
+   "left": "Parlementarisme orléaniste",
+   "right": "Double responsabilité devant le roi et la Chambre"
+  },
+  {
+   "left": "Plébiscite",
+   "right": "Vote sur un homme ou des institutions inconnues"
+  },
+  {
+   "left": "Alain Laquièze (doc 4)",
+   "right": "La Charte de 1814, « texte ouvert » à la parlementarisation contrariée"
+  },
+  {
+   "left": "Emeri et Bidegaray (doc 6)",
+   "right": "Du coup d'État de 1851 à la Constitution de 1852, copie de l'an VIII"
+  },
+  {
+   "left": "Art. 67 (1830)",
+   "right": "Retour de la cocarde tricolore"
+  },
+  {
+   "left": "Art. 58 (1848)",
+   "right": "Nouvelle délibération, sans veto"
+  },
+  {
+   "left": "Art. 46 (1814)",
+   "right": "Aucun amendement sans l'accord du roi"
+  }
+ ],
+ "quotes": [
+  {
+   "before": "La personne du roi est inviolable et sacrée. Ses ministres sont ",
+   "answer": "responsables",
+   "after": ". Au roi seul appartient la puissance exécutive.",
+   "author": "Charte de 1814, art. 13",
+   "distractors": [
+    "inviolables",
+    "révocables",
+    "souverains"
+   ]
+  },
+  {
+   "before": "Sire, notre loyauté, notre dévouement, nous condamnent à vous dire que ce ",
+   "answer": "concours",
+   "after": " n'existe pas.",
+   "author": "Adresse des 221 (mars 1830)",
+   "distractors": [
+    "consentement",
+    "pacte",
+    "accord"
+   ]
+  },
+  {
+   "before": "Ces résolutions sont ",
+   "answer": "immuables",
+   "after": " ; l'intérêt de mon peuple me défend de m'en écarter.",
+   "author": "Charles X, réponse à l'Adresse des 221 (1830)",
+   "distractors": [
+    "irrévocables",
+    "souveraines",
+    "définitives"
+   ]
+  },
+  {
+   "before": "Le gouvernement parlementaire est […] celui où, en cas de conflit entre les pouvoirs établis par la constitution, le dernier mot appartient au ",
+   "answer": "parlement",
+   "after": ".",
+   "author": "Duvergier de Hauranne, cité par Laquièze",
+   "distractors": [
+    "roi",
+    "peuple",
+    "cabinet"
+   ]
+  },
+  {
+   "before": "Le roi a les honneurs sans le pouvoir, les ministres ont le ",
+   "answer": "pouvoir",
+   "after": " sans les honneurs.",
+   "author": "Laquièze, résumant Saint-Simon sur l'Angleterre",
+   "distractors": [
+    "trône",
+    "prestige",
+    "droit"
+   ]
+  },
+  {
+   "before": "le jour où il sera établi en fait que la Chambre peut repousser les ministres du Roi […] ce jour-là, nous sommes en ",
+   "answer": "république",
+   "after": ".",
+   "author": "Royer-Collard, cité par Laquièze (doc 4)",
+   "distractors": [
+    "monarchie",
+    "anarchie",
+    "révolution"
+   ]
+  },
+  {
+   "before": "La séparation des pouvoirs est la première condition d'un gouvernement ",
+   "answer": "libre",
+   "after": ".",
+   "author": "Constitution du 4 novembre 1848, art. 19",
+   "distractors": [
+    "juste",
+    "stable",
+    "démocratique"
+   ]
+  },
+  {
+   "before": "je l'ai dissoute et je rends le Peuple entier ",
+   "answer": "juge",
+   "after": " entre elle et moi.",
+   "author": "Louis-Napoléon Bonaparte, proclamation du 2 décembre 1851",
+   "distractors": [
+    "arbitre",
+    "maître",
+    "témoin"
+   ]
+  },
+  {
+   "before": "Cette mission consiste à fermer l'ère des ",
+   "answer": "révolutions",
+   "after": ".",
+   "author": "Louis-Napoléon Bonaparte, proclamation du 2 décembre 1851",
+   "distractors": [
+    "guerres",
+    "complots",
+    "partis"
+   ]
+  },
+  {
+   "before": "NOUS AVONS volontairement, et par le libre exercice de notre autorité royale, ACCORDÉ ET ACCORDONS. FAIT CONCESSION ET ",
+   "answer": "OCTROI",
+   "after": " à nos sujets […] de la Charte constitutionnelle",
+   "author": "Charte de 1814, préambule",
+   "distractors": [
+    "PACTE",
+    "SERMENT",
+    "DÉLÉGATION"
+   ]
+  },
+  {
+   "before": "elle fait du concours permanent des vues politiques de votre gouvernement avec les vœux de votre peuple la condition ",
+   "answer": "indispensable",
+   "after": " de la marche régulière des affaires publiques.",
+   "author": "Adresse des 221 (16 mars 1830)",
+   "distractors": [
+    "suffisante",
+    "secondaire",
+    "provisoire"
+   ]
+  },
+  {
+   "before": "Tous les pouvoirs publics, quels qu'ils soient, émanent du ",
+   "answer": "peuple",
+   "after": ".",
+   "author": "Constitution du 4 novembre 1848, art. 18",
+   "distractors": [
+    "roi",
+    "Parlement",
+    "Président"
+   ]
+  },
+  {
+   "before": "La censure ne pourra jamais être ",
+   "answer": "rétablie",
+   "after": ".",
+   "author": "Charte de 1830, art. 7",
+   "distractors": [
+    "supprimée",
+    "exercée",
+    "contestée"
+   ]
+  },
+  {
+   "before": "La présente Charte et tous les droits qu'elle consacre demeurent confiés au patriotisme et au courage des ",
+   "answer": "gardes nationales",
+   "after": " et de tous les citoyens français.",
+   "author": "Charte de 1830, art. 66",
+   "distractors": [
+    "Chambres",
+    "pairs de France",
+    "magistrats"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "situation": "Un étudiant affirme : « L'article 13 de la Charte de 1814 dit que les ministres sont responsables, donc la Restauration est un régime parlementaire. » Que lui répondez-vous ?",
+   "answer": "La Charte n'organise qu'une responsabilité pénale (art. 55-56 : mise en accusation par les députés, jugement par les pairs, pour trahison ou concussion). La responsabilité politique, c'est-à-dire l'obligation de démissionner face à une Chambre hostile, n'est pas prévue : elle naît de la pratique (démissions de Talleyrand en 1815, Richelieu en 1821, Villèle en 1827). La parlementarisation est donc pratique, « erratique et contrariée » (Laquièze), et non textuelle."
+  },
+  {
+   "situation": "En mars 1830, la Chambre vote l'Adresse des 221. En quoi cet acte pose-t-il une question constitutionnelle et comment la crise se dénoue-t-elle ?",
+   "answer": "La Chambre affirme que le « concours » entre le gouvernement et les vœux du pays « n'existe pas » : elle revendique en fait la responsabilité politique du ministère Polignac, non prévue par la Charte. Charles X, fidèle à la lecture monarchiste, déclare ses résolutions « immuables », proroge puis dissout la Chambre. Les électeurs renvoient une majorité libérale (274 contre 145). Le roi prend alors les ordonnances du 25 juillet (art. 14), ce qui provoque les Trois Glorieuses et la chute du régime."
+  },
+  {
+   "situation": "Comparez la place du roi et des Chambres dans la Charte de 1814 et dans la Charte de 1830.",
+   "answer": "En 1814, le roi concentre l'exécutif, l'initiative exclusive (art. 16), la sanction (art. 22), la nomination illimitée des pairs (art. 27) et la dissolution (art. 50) ; les Chambres consentent à la loi et à l'impôt. En 1830, la Charte devient un pacte : initiative partagée (art. 15), président de la Chambre élu (art. 37), ordonnances qui ne peuvent suspendre les lois (art. 13), censure abolie (art. 7), hérédité de la pairie supprimée en 1831. Le Parlement se renforce, dans un parlementarisme dualiste."
+  },
+  {
+   "situation": "Pourquoi peut-on dire que la Constitution de 1848 « programmait sa propre crise » ?",
+   "answer": "Elle organise une séparation stricte entre deux organes élus au suffrage universel direct, tous deux légitimes : une Assemblée unique et permanente et un Président élu pour 4 ans. Aucun moyen de résoudre un conflit : ni dissolution (art. 51, et art. 68 qui en fait un crime de haute trahison), ni responsabilité politique. Le Président n'étant pas immédiatement rééligible (art. 45) et la révision étant très difficile, le conflit entre Louis-Napoléon Bonaparte et l'Assemblée conservatrice se résout par le coup d'État du 2 décembre 1851."
+  },
+  {
+   "situation": "En décembre 1851, les Français approuvent la délégation à Louis-Napoléon du pouvoir d'établir une constitution sur des bases données. S'agit-il d'un référendum ?",
+   "answer": "Non, c'est un plébiscite : le vote porte sur un homme et sur des institutions encore inconnues, puisque la Constitution du 14 janvier 1852 n'est pas encore rédigée. Il traduit le césarisme : un pouvoir personnel légitimé par l'appel direct au peuple. Le chef sera ensuite « responsable » devant le peuple seul, selon le modèle de l'an VIII."
+  },
+  {
+   "situation": "Montrez que l'histoire constitutionnelle de 1814 à 1870 dissocie longtemps libéralisation et démocratisation.",
+   "answer": "De 1814 à 1848, les monarchies constitutionnelles garantissent des libertés et voient naître le parlementarisme, mais le suffrage reste censitaire : libéralisation sans démocratisation. De 1848 à 1869, le suffrage universel est acquis, mais l'Empire autoritaire réduit les libertés (Corps législatif sans initiative, candidatures officielles) : démocratisation sans libéralisme. À partir de 1869-1870 (initiative des lois, ministère Ollivier, plébiscite du 8 mai 1870), la libéralisation accompagne enfin la démocratisation, jusqu'à Sedan."
+  },
+  {
+   "situation": "Sujet transversal : « La responsabilité ministérielle de 1814 à 1870 ». Quelles étapes textuelles et pratiques retenir ?",
+   "answer": "1814 : « ses ministres sont responsables » (art. 13), mais seulement pénalement (art. 55-56, trahison ou concussion) ; la pratique fait naître une responsabilité politique (démissions Talleyrand 1815, Richelieu 1821, Villèle 1827), contestée en 1830 (Adresse des 221). 1830 : l'art. 69, 2° annonce une loi, et la pratique devient dualiste (double confiance du roi et de la Chambre). 1848 : ministres nommés et révoqués par le Président (art. 64), « responsables » de leurs actes (art. 68) mais non politiquement devant l'Assemblée. 1852 : ministres dépendant du chef seul, lui-même « responsable » devant le peuple ; l'Empire libéral (interpellation 1867, ministère Ollivier 1870) rapproche la pratique du parlementarisme."
+  },
+  {
+   "situation": "Montrez, articles à l'appui, que la Charte de 1814 place le roi au centre de la fonction législative.",
+   "answer": "Si la puissance législative s'exerce « collectivement » (art. 15), le roi seul propose la loi (art. 16), les Chambres ne pouvant que le « supplier » (art. 19) ; aucun amendement n'est possible sans son accord (art. 46) ; il sanctionne et promulgue seul (art. 22). Il maîtrise aussi la composition du Parlement : nomination illimitée des pairs (art. 27, « fournées ») et dissolution de la Chambre des députés (art. 50). Les Chambres ne font que consentir à la loi et à l'impôt : c'est une monarchie limitée."
+  }
+ ]
 }

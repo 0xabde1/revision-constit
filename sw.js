@@ -1,4 +1,4 @@
-const CACHE = "constit-v1";
+const CACHE = "constit-v2";
 const FILES = [
   "./", "index.html", "manifest.webmanifest", "vendor/marked.min.js",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",

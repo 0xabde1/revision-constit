@@ -1,169 +1,1382 @@
 {
-  "id": "s3",
-  "num": "3",
-  "title": "Le régime politique de la Grande-Bretagne",
-  "theme": "Thème 3 du cours",
-  "essentials": [
-    "Le Royaume-Uni n'a pas de constitution **écrite codifiée**, mais une constitution **coutumière** et **souple** : lois (*statutes*), **common law**, **conventions** et ouvrages faisant autorité.",
-    "La **souveraineté du Parlement** (*King/Queen in Parliament*, formulée par **Dicey**) : le Parlement peut tout faire par la loi, aucune loi ne lui est supérieure ; une **loi ordinaire** suffit à modifier la Constitution.",
-    "Selon **Craig** (doc 1), l'exécutif n'a **aucun domaine réservé** : ses pouvoirs viennent de la **loi** ou de la **prérogative royale**, simple **résidu** encadré par les juges et le Parlement.",
-    "Pourtant, en pratique, **l'exécutif domine le législatif** : extension du suffrage, partis organisés, **discipline de parti** (*whips*), guillotine, **législation déléguée** ; Bagehot parle de **fusion** des pouvoirs.",
-    "Régime parlementaire **modèle** et **non rationalisé** : **responsabilité** du gouvernement devant les Communes et, en contrepartie, **droit de dissolution** ; **bipartisme** et scrutin majoritaire à un tour.",
-    "La **motion de censure** réussie est rarissime : **Callaghan** renversé le **28 mars 1979** par **311 voix contre 310** (seul précédent depuis **1924**).",
-    "La vraie sanction du PM vient de **son parti** : **Thatcher** tombe en **novembre 1990** sous les coups de l'opinion, du parti parlementaire et surtout du **Cabinet** (Jones, doc 3).",
-    "Le **House of Lords Act 1999** exclut **667 pairs héréditaires** (92 restent) : preuve de la maîtrise du PM sur sa majorité et de la **souplesse** constitutionnelle. Bicamérisme **inégalitaire** (veto suspensif des Lords, Parliament Acts **1911** et **1949**).",
-    "Le **Fixed-term Parliaments Act 2011** supprime la dissolution discrétionnaire : élections anticipées seulement par motion aux **2/3** des sièges ou **défiance** non suivie de confiance sous **14 jours**.",
-    "Pour **Antoine** (doc 6), le FTPA « **dévoie le parlementarisme** » ; le Brexit révèle un « **Parlement qui parlemente** » (*meaningful vote*, Bercow, *Miller 1* et *2*, loi Benn) et la **résilience** du système.",
-    "Le **Dissolution and Calling of Parliament Act 2022** abroge le FTPA : la dissolution redevient une **prérogative** exercée par le PM.",
-    "La « **valse des PM** » de 2022 (Johnson, Truss, **Sunak**) pose un problème de **légitimité démocratique** : PM désigné sans élections, sans vote des militants (lien *manifesto* / **convention de Salisbury**)."
-  ],
-  "flashcards": [
-    {"front": "Constitution coutumière (Royaume-Uni)", "back": "Constitution sans document unique, combinant lois (statutes), common law, conventions et ouvrages faisant autorité. Elle est matérielle et en partie écrite, pas inexistante.", "tag": "notion"},
-    {"front": "Constitution souple", "back": "Constitution modifiable par une loi ordinaire, sans procédure spéciale (ex. réforme des Lords en 1999, FTPA 2011 puis son abrogation en 2022).", "tag": "notion"},
-    {"front": "Souveraineté du Parlement", "back": "Le Parlement (King/Queen in Parliament) peut tout faire par la loi et aucune loi ne lui est supérieure ; il peut retirer à l'exécutif n'importe quel pouvoir. Formulée par Dicey.", "tag": "notion"},
-    {"front": "Prérogative royale", "back": "Résidu de pouvoirs de la Couronne exercés sans habilitation législative (nomination des ministres, dissolution, prorogation, traités). Exercée en pratique par les ministres / le PM, elle n'est pas un domaine réservé.", "tag": "notion"},
-    {"front": "Conventions de la Constitution", "back": "Règles politiques non sanctionnées par le juge mais respectées : nomination du chef du parti majoritaire, sanction royale automatique, convention de Salisbury, règle de 1604.", "tag": "notion"},
-    {"front": "Convention de Salisbury", "back": "Les Lords ne s'opposent pas aux textes figurant dans le manifesto du parti vainqueur des élections.", "tag": "notion"},
-    {"front": "Règle de 1604", "back": "Convention invoquée par le Speaker Bercow en 2019 : le gouvernement ne peut soumettre une motion identique à une motion déjà rejetée (blocage d'un 3e meaningful vote).", "tag": "notion"},
-    {"front": "Prorogation", "back": "Suspension de la session parlementaire par la Couronne (à ne pas confondre avec la dissolution, qui met fin à la législature). Non affectée par le FTPA ; celle de 2019 a été jugée illégale (Miller 2).", "tag": "notion"},
-    {"front": "Whips", "back": "Parlementaires chargés de faire respecter la discipline de parti lors des votes.", "tag": "notion"},
-    {"front": "Meaningful vote", "back": "Vote obligatoire des Communes sur l'accord de retrait de l'UE, imposé par amendement le 13 décembre 2017.", "tag": "notion"},
-    {"front": "Bicamérisme inégalitaire", "back": "La Chambre des Lords, non élue, ne dispose que d'un veto suspensif face aux Communes (Parliament Acts 1911 et 1949).", "tag": "notion"},
-    {"front": "Opposition officielle / Shadow Cabinet", "back": "Opposition institutionnalisée (« His Majesty's Loyal Opposition ») avec un cabinet fantôme.", "tag": "notion"},
-    {"front": "Dissolution « à l'anglaise »", "back": "Dissolution stratégique : le PM choisit la date des élections au moment qui lui est favorable. Supprimée par le FTPA 2011, rétablie en 2022.", "tag": "régime"},
-    {"front": "Régime parlementaire britannique", "back": "Modèle historique non rationalisé : collaboration des pouvoirs, responsabilité du gouvernement devant les Communes, droit de dissolution, bipartisme et fait majoritaire.", "tag": "régime"},
-    {"front": "P. Craig (doc 1)", "back": "L'exécutif n'a aucun domaine réservé (pouvoirs issus de la loi ou d'une prérogative résiduelle) mais domine en pratique le législatif.", "tag": "auteur"},
-    {"front": "G. W. Jones, « Qui a tué Maggie ? » (doc 3)", "back": "Thatcher est tombée par l'opinion, le parti parlementaire et, pour finir, le Cabinet, qui lui a porté le coup de grâce.", "tag": "auteur"},
-    {"front": "A. Antoine (doc 6)", "back": "Le Brexit montre un « Parlement qui parlemente » ; le FTPA « dévoie le parlementarisme » ; thèse de la résilience du parlementarisme britannique.", "tag": "auteur"},
-    {"front": "Bagehot", "back": "The English Constitution (1867) : analyse classique de la fusion des pouvoirs entre Cabinet et majorité parlementaire.", "tag": "auteur"},
-    {"front": "Dicey", "back": "Introduction to the Study of the Law of the Constitution (1885) : formulation classique de la souveraineté parlementaire.", "tag": "auteur"},
-    {"front": "28 mars 1979", "back": "Callaghan (travailliste, minoritaire) est renversé par une motion de censure adoptée par 311 voix contre 310 ; il obtient la dissolution, élections le 3 mai (victoire de Thatcher).", "tag": "date"},
-    {"front": "Novembre 1990", "back": "Chute de Margaret Thatcher, lâchée par son parti et son Cabinet, non par une censure des Communes.", "tag": "date"},
-    {"front": "11 novembre 1999", "back": "House of Lords Act : exclusion de 667 pairs héréditaires (92 maintenus à titre transitoire).", "tag": "date"},
-    {"front": "Fixed-term Parliaments Act 2011", "back": "Mandat fixe de 5 ans ; élections anticipées seulement si motion votée par 2/3 des sièges ou défiance non suivie d'une confiance sous 14 jours ; « Il ne pourra être procédé autrement à la dissolution » (s. 3(2)).", "tag": "article"},
-    {"front": "Dissolution and Calling of Parliament Act 2022", "back": "Abroge le FTPA et rétablit la dissolution comme prérogative exercée par le PM.", "tag": "article"},
-    {"front": "Miller 1 (24 janvier 2017)", "back": "La Cour suprême juge que la prérogative ne suffit pas pour notifier le retrait (art. 50 TUE) : une loi est nécessaire.", "tag": "date"},
-    {"front": "Miller 2 (24 septembre 2019)", "back": "La Cour suprême juge illégale la prorogation de 5 semaines voulue par Johnson, car elle porte atteinte à la souveraineté du Parlement et à son contrôle du gouvernement.", "tag": "date"},
-    {"front": "15 janvier 2019", "back": "Défaite inédite de Theresa May sur le meaningful vote (432 voix contre, 202 pour) ; la motion de défiance de Corbyn échoue ensuite.", "tag": "date"},
-    {"front": "12 décembre 2019", "back": "Élections anticipées (permises par l'Early Parliamentary General Election Act du 29 oct. 2019) : 365 sièges conservateurs, fin du blocage du Brexit.", "tag": "date"},
-    {"front": "25 octobre 2022", "back": "Rishi Sunak, 3e PM en moins de 4 mois, est nommé par Charles III sans campagne ni vote des militants.", "tag": "date"},
-    {"front": "Septennial Act", "back": "Loi fixant à 7 ans la durée maximale du Parlement, datée de 1716 par Craig et de 1715 par la note du FTPA (qui l'abroge).", "tag": "article"},
-    {"front": "Parliament Acts 1911 et 1949", "back": "Réduisent le veto des Lords à un veto suspensif de 2 ans (1911) puis 1 an (1949).", "tag": "article"},
-    {"front": "Constitutional Reform Act 2005", "back": "Crée la Cour suprême du Royaume-Uni (en fonction en 2009), qui remplace les Law Lords.", "tag": "article"}
-  ],
-  "qcm": [
-    {"q": "Quelle affirmation décrit le mieux la Constitution britannique ?", "choices": ["Elle est coutumière et souple, en partie écrite", "Elle n'existe pas", "Elle est codifiée dans le Bill of Rights", "Elle est rigide et révisable aux 2/3"], "answer": 0, "explain": "Il n'y a pas de document unique, mais une constitution matérielle faite de lois, de common law et de conventions, modifiable par loi ordinaire.", "level": 1},
-    {"q": "Qui a formulé classiquement la souveraineté du Parlement ?", "choices": ["Bagehot", "Dicey", "Montesquieu", "Locke"], "answer": 1, "explain": "Dicey, dans son Introduction to the Study of the Law of the Constitution (1885).", "level": 1},
-    {"q": "Par quel vote le gouvernement Callaghan est-il renversé le 28 mars 1979 ?", "choices": ["432 voix contre 202", "365 voix contre 310", "311 voix contre 310", "311 voix contre 300"], "answer": 2, "explain": "La motion de censure est adoptée à une voix près : 311 contre 310.", "level": 1},
-    {"q": "Combien de pairs héréditaires le House of Lords Act 1999 exclut-il ?", "choices": ["92", "311", "1911", "667"], "answer": 3, "explain": "667 pairs héréditaires sont exclus ; 92 restent à titre transitoire.", "level": 1},
-    {"q": "Quelle loi a abrogé le Fixed-term Parliaments Act ?", "choices": ["Le Dissolution and Calling of Parliament Act 2022", "L'Early Parliamentary General Election Act 2019", "Le Constitutional Reform Act 2005", "Le Human Rights Act 1998"], "answer": 0, "explain": "La loi de 2022 abroge le FTPA et rétablit la prérogative de dissolution.", "level": 1},
-    {"q": "Quelle est la durée du mandat fixe des Communes prévue par le FTPA 2011 ?", "choices": ["4 ans", "5 ans", "7 ans", "6 ans"], "answer": 1, "explain": "Le FTPA fixe un mandat de 5 ans, avec élections le premier jeudi de mai.", "level": 1},
-    {"q": "Quel rôle jouent les whips ?", "choices": ["Présider les Communes", "Conseiller le monarque", "Faire respecter la discipline de parti", "Juger la constitutionnalité des lois"], "answer": 2, "explain": "Les whips sont les parlementaires chargés de la discipline de vote du parti.", "level": 1},
-    {"q": "Que prévoit la convention de Salisbury ?", "choices": ["Le monarque nomme le chef du parti majoritaire", "Une motion identique ne peut être revotée", "La sanction royale est automatique", "Les Lords ne s'opposent pas aux textes du manifesto du parti vainqueur"], "answer": 3, "explain": "La convention de Salisbury limite l'opposition des Lords aux engagements électoraux du parti au pouvoir.", "level": 1},
-    {"q": "Quel mode de scrutin favorise le bipartisme britannique ?", "choices": ["Le scrutin majoritaire uninominal à un tour", "La proportionnelle intégrale", "Le scrutin majoritaire à deux tours", "Le scrutin mixte"], "answer": 0, "explain": "Le first past the post produit en principe une majorité homogène.", "level": 1},
-    {"q": "Quel PM devient chef du gouvernement après les élections du 4 juillet 2024 ?", "choices": ["Rishi Sunak", "Keir Starmer", "Liz Truss", "Boris Johnson"], "answer": 1, "explain": "La victoire travailliste porte Keir Starmer au pouvoir (complément de cours, absent du dossier).", "level": 1},
-    {"q": "Selon Craig, d'où viennent les pouvoirs de l'exécutif britannique ?", "choices": ["D'un domaine réservé constitutionnel", "Du seul monarque", "De la loi et d'une prérogative résiduelle", "Des conventions uniquement"], "answer": 2, "explain": "La loi est la source principale ; la prérogative n'est qu'un résidu encadré par les juges et le Parlement.", "level": 2},
-    {"q": "Après sa mise en minorité en 1979, que fait Callaghan ?", "choices": ["Il démissionne et Thatcher est nommée sans élections", "Il pose la question de confiance", "Il proroge le Parlement", "Il demande la dissolution"], "answer": 3, "explain": "« Nous porterons notre cause devant le pays » : il obtient la dissolution ; élections le 3 mai 1979.", "level": 2},
-    {"q": "Selon G. W. Jones, qui a porté le « coup de grâce » à Thatcher ?", "choices": ["Le Cabinet", "L'électorat", "Le Parti parlementaire", "La Chambre des communes par une censure"], "answer": 0, "explain": "« le coup de grâce ne vint ni du Parti parlementaire ni de l'électorat, mais du cabinet. »", "level": 2},
-    {"q": "Qu'a jugé la Cour suprême dans Miller 1 (2017) ?", "choices": ["La prorogation de 5 semaines est illégale", "La notification de l'art. 50 TUE exige une loi", "Le FTPA est inconstitutionnel", "Le référendum de 2016 est contraignant"], "answer": 1, "explain": "La prérogative ne suffit pas pour notifier le retrait : une loi du Parlement est nécessaire.", "level": 2},
-    {"q": "Qu'a jugé la Cour suprême dans Miller 2 (2019) ?", "choices": ["La notification du Brexit exige une loi", "La loi Benn est illégale", "La prorogation de 5 semaines est illégale", "La dissolution anticipée est interdite"], "answer": 2, "explain": "La prorogation porte atteinte à la souveraineté du Parlement et à son contrôle du gouvernement.", "level": 2},
-    {"q": "Quels textes ont réduit le veto des Lords à un veto suspensif ?", "choices": ["Les Reform Acts 1832-1884", "Le Bill of Rights 1689", "Le House of Lords Act 1999", "Les Parliament Acts 1911 et 1949"], "answer": 3, "explain": "Veto réduit à 2 ans en 1911, puis à 1 an en 1949.", "level": 2},
-    {"q": "Quelle loi a permis les élections anticipées du 12 décembre 2019 ?", "choices": ["L'Early Parliamentary General Election Act 2019", "Une motion votée aux 2/3 selon le FTPA", "Une motion de défiance contre Johnson", "La prérogative royale de dissolution"], "answer": 0, "explain": "Après l'échec des motions aux 2/3, une loi ad hoc du 29 octobre 2019 a contourné le FTPA.", "level": 2},
-    {"q": "Quel événement illustre la souplesse de la Constitution britannique selon le doc 4 ?", "choices": ["La censure de 1979", "La réforme des Lords par une loi ordinaire en 1999", "Le référendum de 2016", "La chute de Thatcher"], "answer": 1, "explain": "Une loi ordinaire suffit à transformer la composition d'une chambre du Parlement.", "level": 2},
-    {"q": "Quelle est la différence entre dissolution et prorogation ?", "choices": ["Aucune, ce sont des synonymes", "La dissolution suspend la session, la prorogation met fin à la législature", "La dissolution met fin à la législature, la prorogation suspend la session", "La prorogation est décidée par les Communes"], "answer": 2, "explain": "Piège classique : la dissolution entraîne des élections, la prorogation suspend seulement la session.", "level": 2},
-    {"q": "Quel document consacre la suprématie du Parlement après la Glorieuse Révolution ?", "choices": ["La Magna Carta", "Le Septennial Act", "Le Parliament Act", "Le Bill of Rights"], "answer": 3, "explain": "Le Bill of Rights de 1689.", "level": 2},
-    {"q": "Quel PM est considéré comme le premier « Premier ministre » de fait ?", "choices": ["Walpole", "Pitt", "Disraeli", "Gladstone"], "answer": 0, "explain": "Walpole (1721-1742), dont la pratique marque la naissance de la responsabilité politique.", "level": 2},
-    {"q": "Pourquoi la légitimité de Rishi Sunak a-t-elle été contestée en 2022 ?", "choices": ["Il n'était pas député", "Il a été désigné sans élections générales ni vote des militants", "Il a été nommé par le Speaker", "Il était chef d'un parti minoritaire"], "answer": 1, "explain": "Le PM tire normalement sa légitimité du manifesto approuvé par les électeurs (doc 7).", "level": 2},
-    {"q": "Quelle loi crée la Cour suprême du Royaume-Uni ?", "choices": ["Le Human Rights Act 1998", "Le House of Lords Act 1999", "Le Constitutional Reform Act 2005", "Le FTPA 2011"], "answer": 2, "explain": "Le Constitutional Reform Act 2005 ; la Cour entre en fonction en 2009.", "level": 2},
-    {"q": "Qu'impose le meaningful vote obtenu par amendement le 13 décembre 2017 ?", "choices": ["Un référendum sur l'accord de retrait", "L'accord des Lords sur le Brexit", "La dissolution en cas de rejet de l'accord", "Un vote des Communes sur l'accord de retrait"], "answer": 3, "explain": "Le Parlement obtient le droit de se prononcer sur l'accord de retrait de l'UE.", "level": 2},
-    {"q": "Sous le FTPA, quelle majorité fallait-il pour une motion d'élections anticipées ?", "choices": ["Les 2/3 des sièges des Communes, sièges vacants compris", "Les 2/3 des suffrages exprimés", "La majorité absolue des membres", "Les 3/5 des sièges"], "answer": 0, "explain": "La s. 2 exige au moins les deux tiers du nombre de sièges, y compris les sièges vacants.", "level": 3},
-    {"q": "Sous le FTPA, quel délai après une motion de défiance entraînait des élections faute de vote de confiance ?", "choices": ["7 jours", "14 jours", "21 jours", "2 mois"], "answer": 1, "explain": "Élections anticipées si aucune motion de confiance n'est adoptée dans les 14 jours.", "level": 3},
-    {"q": "Selon Craig, quel principe permet au juge de contrôler la manière d'exercer la prérogative ?", "choices": ["Le principe de légalité criminelle", "La séparation stricte des pouvoirs", "Le principe d'équivalence (affaire GCHQ, 1984)", "La convention de Salisbury"], "answer": 2, "explain": "À la fin du XXe s., les juges contrôlent la prérogative comme un pouvoir d'origine législative (GCHQ, 1984).", "level": 3},
-    {"q": "Quel arrêt du XVIIe siècle interdit au roi de modifier la loi par proclamation ?", "choices": ["GCHQ", "Miller", "Entick v. Carrington", "Case of Proclamations (1610)"], "answer": 3, "explain": "Le Case of Proclamations (1610) est la première étape de l'encadrement judiciaire de la prérogative.", "level": 3},
-    {"q": "Pourquoi le Septennial Act est-il daté différemment selon les documents ?", "choices": ["Craig le date de 1716, la note du FTPA de 1715", "Il a été adopté deux fois", "Il date de 1689", "Il est daté de 1911 par Antoine"], "answer": 0, "explain": "Les deux dates circulent ; il faut signaler l'écart plutôt que trancher.", "level": 3},
-    {"q": "Pour Antoine, pourquoi le FTPA « dévoie » le parlementarisme ?", "choices": ["Il supprime la responsabilité du gouvernement", "Il prive le PM de la dissolution et exige un consensus introuvable en temps de crise", "Il renforce les pouvoirs des Lords", "Il instaure le référendum obligatoire"], "answer": 1, "explain": "La dissolution n'est possible qu'en présence d'un consensus qui ne peut être trouvé lors d'une crise de majorité (2019).", "level": 3},
-    {"q": "Quelle convention Bercow invoque-t-il pour refuser un troisième meaningful vote identique ?", "choices": ["La convention de Salisbury", "La règle de la sanction royale automatique", "Une convention de 1604", "Le Septennial Act"], "answer": 2, "explain": "Une motion identique à une motion déjà rejetée ne peut être de nouveau soumise.", "level": 3},
-    {"q": "Quelle est la thèse centrale de Craig dans le doc 1 ?", "choices": ["Le Parlement domine l'exécutif grâce à sa souveraineté", "Le monarque conserve un domaine réservé", "Le juge domine les deux pouvoirs", "L'exécutif domine le législatif malgré l'absence de protection constitutionnelle"], "answer": 3, "explain": "« l'exécutif domine le corps législatif, et ce en dépit de l'absence de toute protection constitutionnellement garantie du pouvoir de l'exécutif. »", "level": 3},
-    {"q": "Combien de censures réussies contre un gouvernement depuis 1924 ?", "choices": ["Une seule, en 1979", "Aucune", "Trois (1979, 1990, 2019)", "Deux (1979 et 2019)"], "answer": 0, "explain": "Seule la censure de Callaghan en 1979 a réussi ; Thatcher et May sont tombées par leur parti.", "level": 3},
-    {"q": "Quels documents illustrent l'idée que la responsabilité du PM s'exerce surtout devant son parti ?", "choices": ["Docs 1 et 5", "Docs 3 et 7", "Docs 2 et 5", "Docs 4 et 8"], "answer": 1, "explain": "Doc 3 (chute de Thatcher) et doc 7 (valse des PM de 2022) montrent la sanction partisane.", "level": 3},
-    {"q": "Qu'est-ce qui distingue la prérogative royale d'un domaine réservé « à la française » (art. 37) ?", "choices": ["Elle est exercée personnellement par le monarque", "Elle est inscrite dans un texte constitutionnel", "Elle peut être restreinte par la loi et contrôlée par le juge", "Elle échappe à tout contrôle"], "answer": 2, "explain": "La prérogative est un résidu : le Parlement souverain peut la retirer et le juge l'encadre.", "level": 3}
-  ],
-  "truefalse": [
-    {"s": "Le Royaume-Uni n'a aucune constitution.", "answer": false, "explain": "Il n'a pas de constitution écrite codifiée, mais une constitution matérielle, en partie écrite (lois, common law, conventions)."},
-    {"s": "Une loi ordinaire suffit à modifier la Constitution britannique.", "answer": true, "explain": "La Constitution est souple : ex. réforme des Lords en 1999, FTPA en 2011, abrogation en 2022."},
-    {"s": "La souveraineté du Parlement signifie que le Parlement domine en fait l'exécutif.", "answer": false, "explain": "Piège : le Parlement est juridiquement souverain, mais c'est l'exécutif qui domine en pratique (Craig, doc 1)."},
-    {"s": "La prérogative royale est un pouvoir personnel du monarque.", "answer": false, "explain": "Elle est exercée par les ministres / le PM ; le monarque n'a qu'un rôle formel."},
-    {"s": "L'exécutif britannique ne dispose d'aucun domaine réservé constitutionnellement protégé.", "answer": true, "explain": "Faute de constitution écrite, le Parlement souverain peut légiférer en toute matière (doc 1)."},
-    {"s": "Le Fixed-term Parliaments Act 2011 est toujours en vigueur.", "answer": false, "explain": "Il a été abrogé par le Dissolution and Calling of Parliament Act 2022."},
-    {"s": "Le gouvernement Callaghan a été renversé en 1979 par 311 voix contre 310.", "answer": true, "explain": "Motion de censure adoptée le 28 mars 1979, à une voix près."},
-    {"s": "Les Premiers ministres britanniques tombent le plus souvent par une motion de censure.", "answer": false, "explain": "Une seule censure réussie depuis 1924 (1979) ; les chutes viennent surtout du parti (Thatcher, May, Johnson, Truss)."},
-    {"s": "La Chambre des Lords a été supprimée en 1999.", "answer": false, "explain": "Seuls 667 pairs héréditaires ont été exclus ; 92 sont restés, ainsi que les pairs à vie et les évêques."},
-    {"s": "Dissolution et prorogation désignent la même chose.", "answer": false, "explain": "La dissolution met fin à la législature ; la prorogation suspend seulement la session."},
-    {"s": "Sous le FTPA, une motion votée par les 2/3 des sièges des Communes permettait des élections anticipées.", "answer": true, "explain": "C'était l'une des deux voies prévues par la s. 2, avec la défiance non suivie de confiance sous 14 jours."},
-    {"s": "Selon Jones, c'est l'électorat qui a porté le coup de grâce à Thatcher.", "answer": false, "explain": "Le coup de grâce vint du Cabinet, ni du parti parlementaire ni de l'électorat."},
-    {"s": "Dans Miller 1, la Cour suprême a jugé qu'une loi était nécessaire pour notifier le retrait de l'UE.", "answer": true, "explain": "La prérogative ne suffisait pas pour déclencher l'art. 50 TUE (24 janvier 2017)."},
-    {"s": "Dans Miller 2, la Cour suprême a validé la prorogation de 5 semaines voulue par Johnson.", "answer": false, "explain": "Elle l'a jugée illégale (24 septembre 2019)."},
-    {"s": "Depuis 2022, la dissolution est redevenue une prérogative exercée par le PM.", "answer": true, "explain": "Le Dissolution and Calling of Parliament Act 2022 a rétabli la prérogative de dissolution."},
-    {"s": "Les Lords disposent d'un veto absolu sur les lois votées par les Communes.", "answer": false, "explain": "Les Parliament Acts de 1911 et 1949 l'ont réduit à un veto suspensif (2 ans puis 1 an)."},
-    {"s": "Le régime britannique est un régime parlementaire rationalisé par des règles écrites encadrant la censure.", "answer": false, "explain": "C'est le modèle historique non rationalisé : aucune règle écrite n'encadre la censure."},
-    {"s": "Pour Antoine, le FTPA a « dévoyé » le parlementarisme britannique.", "answer": true, "explain": "En privant le PM de la dissolution, il a provoqué le blocage de 2019 (doc 6)."},
-    {"s": "Rishi Sunak a été désigné PM après une campagne et un vote des militants conservateurs.", "answer": false, "explain": "Il a été désigné sans campagne ni vote des militants, d'où la question de sa légitimité (doc 7)."},
-    {"s": "Les conventions de la Constitution sont des règles politiques non sanctionnées par le juge.", "answer": true, "explain": "Elles sont respectées par les acteurs sans être juridiquement sanctionnées (ex. convention de Salisbury)."},
-    {"s": "Le Septennial Act limitait la durée du Parlement à 7 ans.", "answer": true, "explain": "Daté de 1716 par Craig et de 1715 par la note du FTPA, qui l'abroge."},
-    {"s": "La Cour suprême du Royaume-Uni a été créée par le Human Rights Act 1998.", "answer": false, "explain": "Elle a été créée par le Constitutional Reform Act 2005 (en fonction en 2009)."},
-    {"s": "Le 15 janvier 2019, Theresa May subit une défaite inédite sur le meaningful vote (432 contre 202).", "answer": true, "explain": "Défaite qualifiée d'inédite ; la motion de défiance de Corbyn qui suit échoue."}
-  ],
-  "timeline": [
-    {"year": 1215, "label": "1215", "event": "Magna Carta : limitation du pouvoir royal"},
-    {"year": 1689, "label": "1689", "event": "Bill of Rights : suprématie du Parlement après la Glorieuse Révolution"},
-    {"year": 1716, "label": "1716 (ou 1715)", "event": "Septennial Act : législature de 7 ans maximum"},
-    {"year": 1721, "label": "1721-1742", "event": "Walpole, premier « Premier ministre » de fait"},
-    {"year": 1911, "label": "1911", "event": "Parliament Act : veto des Lords réduit à un veto suspensif de 2 ans (1 an en 1949)"},
-    {"year": 1979, "label": "28 mars 1979", "event": "Censure de Callaghan (311-310), dernier gouvernement renversé"},
-    {"year": 1990, "label": "Nov. 1990", "event": "Chute de Thatcher, lâchée par son parti et son Cabinet"},
-    {"year": 1999, "label": "11 nov. 1999", "event": "House of Lords Act : exclusion de 667 pairs héréditaires"},
-    {"year": 2011, "label": "15 sept. 2011", "event": "Fixed-term Parliaments Act : fin de la dissolution discrétionnaire"},
-    {"year": 2016, "label": "23 juin 2016", "event": "Référendum sur le Brexit (52 %), démission de Cameron"},
-    {"year": 2017, "label": "24 janv. 2017", "event": "*Miller 1* : une loi est nécessaire pour notifier l'art. 50 TUE"},
-    {"year": 2019, "label": "24 sept. 2019", "event": "*Miller 2* : prorogation de 5 semaines jugée illégale"},
-    {"year": 2019.9, "label": "12 déc. 2019", "event": "Élections anticipées : 365 sièges conservateurs, fin du blocage"},
-    {"year": 2022, "label": "2022", "event": "Dissolution and Calling of Parliament Act : abrogation du FTPA"},
-    {"year": 2022.8, "label": "25 oct. 2022", "event": "Sunak nommé par Charles III, 3e PM en moins de 4 mois"}
-  ],
-  "match": [
-    {"left": "P. Craig", "right": "L'exécutif n'a aucun domaine réservé mais domine le législatif"},
-    {"left": "G. W. Jones", "right": "Thatcher a été « tuée » par l'opinion, le parti et le Cabinet"},
-    {"left": "A. Antoine", "right": "Le FTPA « dévoie le parlementarisme »"},
-    {"left": "Dicey", "right": "Formulation classique de la souveraineté parlementaire"},
-    {"left": "Bagehot", "right": "Fusion des pouvoirs entre Cabinet et majorité"},
-    {"left": "Callaghan", "right": "Renversé par une motion de censure en 1979"},
-    {"left": "Convention de Salisbury", "right": "Les Lords respectent le manifesto du parti vainqueur"},
-    {"left": "Prorogation", "right": "Suspension de la session parlementaire"},
-    {"left": "Whips", "right": "Garants de la discipline de parti"},
-    {"left": "Miller 1 (2017)", "right": "Une loi est nécessaire pour notifier l'art. 50 TUE"},
-    {"left": "Miller 2 (2019)", "right": "Prorogation de 5 semaines jugée illégale"},
-    {"left": "House of Lords Act 1999", "right": "Exclusion de 667 pairs héréditaires"},
-    {"left": "FTPA 2011", "right": "Élections anticipées aux 2/3 ou après défiance + 14 jours"},
-    {"left": "Loi de 2022", "right": "Retour de la prérogative de dissolution"}
-  ],
-  "quotes": [
-    {"before": "Au Royaume-Uni, c'est donc ", "answer": "l'exécutif", "after": " qui contrôle le corps et le processus législatifs.", "author": "P. Craig, « Pouvoir exécutif et pouvoir législatif au Royaume-Uni » (2005)", "distractors": ["le Parlement", "le monarque", "le juge"]},
-    {"before": "Il s'agit tout au contraire d'un ", "answer": "résidu", "after": " de pouvoirs de l'exécutif dont les contours peuvent être aujourd'hui dessinés par les juridictions et le pouvoir législatif.", "author": "P. Craig, à propos de la prérogative (2005)", "distractors": ["domaine réservé", "monopole", "noyau dur"]},
-    {"before": "Le Premier ministre ne peut rester au pouvoir sans le soutien ", "answer": "du parti", "after": " à la Chambre, qui a le pouvoir de vie et de mort sur le Premier ministre comme le Gouvernement.", "author": "G. W. Jones, « Qui a tué Maggie ? » (1991)", "distractors": ["du monarque", "de l'opinion", "des électeurs"]},
-    {"before": "le coup de grâce ne vint ni du Parti parlementaire ni de l'électorat, mais du ", "answer": "cabinet", "after": ".", "author": "G. W. Jones, « Qui a tué Maggie ? » (1991)", "distractors": ["Speaker", "monarque", "juge"]},
-    {"before": "Ce gouvernement a réussi là où tous ses prédécesseurs, depuis ", "answer": "1911", "after": ", se sont cassé les dents.", "author": "Baronne Jay, citée par P. Claude, Le Monde (1999)", "distractors": ["1832", "1949", "1689"]},
-    {"before": "Il ne pourra être procédé autrement à la ", "answer": "dissolution", "after": " du Parlement.", "author": "Fixed-term Parliaments Act 2011, s. 3(2)", "distractors": ["prorogation", "convocation", "censure"]},
-    {"before": "Cet épisode du Brexit donne à voir un « Parlement qui ", "answer": "parlemente", "after": " », ce qui est plutôt rare dans les démocraties rationalisées et dominées par des exécutifs puissants.", "author": "A. Antoine, Jus Politicum (2019)", "distractors": ["légifère", "gouverne", "délibère"]},
-    {"before": "En retenant une telle alternative, la loi de 2011 ", "answer": "dévoie", "after": " le parlementarisme.", "author": "A. Antoine, Jus Politicum (2019)", "distractors": ["rationalise", "renforce", "protège"]},
-    {"before": "Cet énième acte du Brexit permet de comprendre qu'", "answer": "une norme écrite", "after": " (le FTPA en l'espèce) n'est pas la garantie d'un meilleur fonctionnement des institutions.", "author": "A. Antoine, Jus Politicum (2019)", "distractors": ["une convention", "une coutume", "une jurisprudence"]},
-    {"before": "La démocratie britannique a certainement autant besoin ", "answer": "d'alternance", "after": " que le parti conservateur d'un examen de conscience.", "author": "A. Antoine, Le Club des juristes (2022)", "distractors": ["de stabilité", "de dissolution", "de référendum"]}
-  ],
-  "cases": [
-    {"situation": "Un étudiant écrit : « Le Royaume-Uni n'ayant pas de constitution, le Parlement y est tout-puissant et domine le gouvernement. » Corrigez les deux erreurs.", "answer": "1) Le Royaume-Uni a une constitution, non écrite et non codifiée mais matérielle : lois (Bill of Rights, Parliament Acts, HRA…), common law et conventions. 2) La souveraineté du Parlement est juridique : en pratique, c'est l'exécutif qui domine grâce au fait majoritaire, au bipartisme et à la discipline de parti (Craig : « c'est donc l'exécutif qui contrôle le corps et le processus législatifs »)."},
-    {"situation": "En 2019, sous l'empire du FTPA, Boris Johnson, privé de majorité, veut des élections anticipées. Quelles voies s'offrent à lui et comment le blocage a-t-il été levé ?", "answer": "Le FTPA ne permettait des élections anticipées que par une motion votée par les 2/3 des sièges des Communes ou après une motion de défiance non suivie d'un vote de confiance sous 14 jours. Johnson échoue à obtenir les 2/3. Le blocage est levé par une loi ad hoc, l'Early Parliamentary General Election Act du 29 octobre 2019, d'où les élections du 12 décembre 2019 (365 sièges conservateurs). Antoine y voit la preuve que le FTPA « dévoie le parlementarisme »."},
-    {"situation": "Un PM conservateur veut aujourd'hui provoquer des élections au moment le plus favorable pour son parti. Le peut-il ? Comparez avec la situation de 2011 à 2022.", "answer": "Oui : depuis le Dissolution and Calling of Parliament Act 2022, la dissolution est redevenue une prérogative exercée par le PM (dissolution « à l'anglaise », stratégique). De 2011 à 2022, le FTPA avait supprimé ce droit discrétionnaire : mandat fixe de 5 ans, élections anticipées seulement aux 2/3 ou après défiance + 14 jours. Ce va-et-vient par simples lois illustre la souplesse constitutionnelle."},
-    {"situation": "Le gouvernement veut proroger le Parlement pendant cinq semaines afin d'éviter son contrôle sur une négociation internationale décisive. Que pourrait décider la Cour suprême ?", "answer": "Par analogie avec Miller 2 (24 septembre 2019), la Cour suprême pourrait juger la prorogation illégale : la prérogative n'est pas un domaine réservé et le juge contrôle son exercice lorsqu'il porte atteinte, sans justification, à la souveraineté du Parlement et à son contrôle du gouvernement. Cela prolonge l'encadrement jurisprudentiel de la prérogative (Case of Proclamations, GCHQ, Miller 1)."},
-    {"situation": "Thatcher (1990) et Truss (2022) ont quitté le pouvoir sans motion de censure. Que révèlent ces chutes sur la responsabilité politique au Royaume-Uni ?", "answer": "La censure formelle est rarissime (seul succès depuis 1924 : Callaghan en 1979, gouvernement minoritaire). La vraie sanction vient du parti majoritaire : Jones montre que Thatcher est tombée sous les coups de l'opinion, du parti parlementaire et du Cabinet. Le PM peut ainsi changer sans élections, ce qui pose un problème de légitimité démocratique (Sunak, doc 7 ; lien avec le manifesto et la convention de Salisbury)."},
-    {"situation": "Dissertation : « Le régime britannique est-il encore le modèle du régime parlementaire ? » Proposez une problématique et un plan.", "answer": "Problématique : comment un exécutif dépourvu de domaine protégé domine-t-il un Parlement juridiquement souverain, et cette domination est-elle sans limites ? I. Un exécutif juridiquement subordonné : A. absence de domaine réservé et souveraineté parlementaire (doc 1) ; B. prérogative résiduelle encadrée par le juge et la loi (Septennial Act, FTPA, Miller). II. Un exécutif politiquement dominant mais responsable : A. fait majoritaire et discipline de parti (docs 1, 4) ; B. contrepoids : parti et Communes (docs 2, 3), Parlement du Brexit et juges (doc 6), exigence de légitimité (doc 7)."}
-  ]
+ "id": "s3",
+ "num": "3",
+ "title": "Le régime politique de la Grande-Bretagne",
+ "theme": "Thème 3 du cours",
+ "essentials": [
+  "Le Royaume-Uni n'a pas de constitution **écrite codifiée**, mais une constitution **coutumière** et **souple** : lois (*statutes*), **common law**, **conventions** et ouvrages faisant autorité.",
+  "La **souveraineté du Parlement** (*King/Queen in Parliament*, formulée par **Dicey**) : le Parlement peut tout faire par la loi, aucune loi ne lui est supérieure ; une **loi ordinaire** suffit à modifier la Constitution.",
+  "Selon **Craig** (doc 1), l'exécutif n'a **aucun domaine réservé** : ses pouvoirs viennent de la **loi** ou de la **prérogative royale**, simple **résidu** encadré par les juges et le Parlement.",
+  "Les **juges** encadrent la prérogative : *Case of Proclamations* (**1610**), effacement devant la loi (XIXe-XXe s.), contrôle de son exercice (**GCHQ**, 1984), puis *Miller 1* (**2017**) et *Miller 2* (**2019**).",
+  "Pourtant, en pratique, **l'exécutif domine le législatif** : extension du suffrage, partis organisés, **discipline de parti** (*whips*), guillotine, **législation déléguée** ; Bagehot parle de **fusion** des pouvoirs.",
+  "Régime parlementaire **modèle** et **non rationalisé** : **responsabilité** du gouvernement devant les Communes et, en contrepartie, **droit de dissolution** ; **bipartisme** et scrutin majoritaire à un tour.",
+  "La **motion de censure** réussie est rarissime : **Callaghan** renversé le **28 mars 1979** par **311 voix contre 310** (seul précédent depuis **1924**).",
+  "La vraie sanction du PM vient de **son parti** : **Thatcher** tombe en **novembre 1990** sous les coups de l'opinion, du parti parlementaire et surtout du **Cabinet** (Jones, doc 3).",
+  "Le **House of Lords Act 1999** exclut **667 pairs héréditaires** (92 restent) : preuve de la maîtrise du PM sur sa majorité et de la **souplesse** constitutionnelle. Bicamérisme **inégalitaire** (veto suspensif des Lords, Parliament Acts **1911** et **1949**).",
+  "Le **Fixed-term Parliaments Act 2011** supprime la dissolution discrétionnaire : élections anticipées seulement par motion aux **2/3** des sièges ou **défiance** non suivie de confiance sous **14 jours**.",
+  "Pour **Antoine** (doc 6), le FTPA « **dévoie le parlementarisme** » ; le Brexit révèle un « **Parlement qui parlemente** » (*meaningful vote*, Bercow, *Miller 1* et *2*, loi Benn) et la **résilience** du système.",
+  "Le **Dissolution and Calling of Parliament Act 2022** abroge le FTPA : la dissolution redevient une **prérogative** exercée par le PM.",
+  "La « **valse des PM** » de 2022 (Johnson, Truss, **Sunak**) pose un problème de **légitimité démocratique** : PM désigné sans élections, sans vote des militants (lien *manifesto* / **convention de Salisbury**)."
+ ],
+ "flashcards": [
+  {
+   "front": "Constitution coutumière (Royaume-Uni)",
+   "back": "Constitution sans document unique, combinant lois (statutes), common law, conventions et ouvrages faisant autorité. Elle est matérielle et en partie écrite, pas inexistante.",
+   "tag": "notion"
+  },
+  {
+   "front": "Constitution souple",
+   "back": "Constitution modifiable par une loi ordinaire, sans procédure spéciale (ex. réforme des Lords en 1999, FTPA 2011 puis son abrogation en 2022).",
+   "tag": "notion"
+  },
+  {
+   "front": "Souveraineté du Parlement",
+   "back": "Le Parlement (King/Queen in Parliament) peut tout faire par la loi et aucune loi ne lui est supérieure ; il peut retirer à l'exécutif n'importe quel pouvoir. Formulée par Dicey.",
+   "tag": "notion"
+  },
+  {
+   "front": "Prérogative royale",
+   "back": "Résidu de pouvoirs de la Couronne exercés sans habilitation législative (nomination des ministres, dissolution, prorogation, traités). Exercée en pratique par les ministres / le PM, elle n'est pas un domaine réservé.",
+   "tag": "notion"
+  },
+  {
+   "front": "Conventions de la Constitution",
+   "back": "Règles politiques non sanctionnées par le juge mais respectées : nomination du chef du parti majoritaire, sanction royale automatique, convention de Salisbury, règle de 1604.",
+   "tag": "notion"
+  },
+  {
+   "front": "Convention de Salisbury",
+   "back": "Les Lords ne s'opposent pas aux textes figurant dans le manifesto du parti vainqueur des élections.",
+   "tag": "notion"
+  },
+  {
+   "front": "Règle de 1604",
+   "back": "Convention invoquée par le Speaker Bercow en 2019 : le gouvernement ne peut soumettre une motion identique à une motion déjà rejetée (blocage d'un 3e meaningful vote).",
+   "tag": "notion"
+  },
+  {
+   "front": "Prorogation",
+   "back": "Suspension de la session parlementaire par la Couronne (à ne pas confondre avec la dissolution, qui met fin à la législature). Non affectée par le FTPA ; celle de 2019 a été jugée illégale (Miller 2).",
+   "tag": "notion"
+  },
+  {
+   "front": "Whips",
+   "back": "Parlementaires chargés de faire respecter la discipline de parti lors des votes.",
+   "tag": "notion"
+  },
+  {
+   "front": "Meaningful vote",
+   "back": "Vote obligatoire des Communes sur l'accord de retrait de l'UE, imposé par amendement le 13 décembre 2017.",
+   "tag": "notion"
+  },
+  {
+   "front": "Bicamérisme inégalitaire",
+   "back": "La Chambre des Lords, non élue, ne dispose que d'un veto suspensif face aux Communes (Parliament Acts 1911 et 1949).",
+   "tag": "notion"
+  },
+  {
+   "front": "Opposition officielle / Shadow Cabinet",
+   "back": "Opposition institutionnalisée (« His Majesty's Loyal Opposition ») avec un cabinet fantôme.",
+   "tag": "notion"
+  },
+  {
+   "front": "Dissolution « à l'anglaise »",
+   "back": "Dissolution stratégique : le PM choisit la date des élections au moment qui lui est favorable. Supprimée par le FTPA 2011, rétablie en 2022.",
+   "tag": "régime"
+  },
+  {
+   "front": "Régime parlementaire britannique",
+   "back": "Modèle historique non rationalisé : collaboration des pouvoirs, responsabilité du gouvernement devant les Communes, droit de dissolution, bipartisme et fait majoritaire.",
+   "tag": "régime"
+  },
+  {
+   "front": "P. Craig (doc 1)",
+   "back": "L'exécutif n'a aucun domaine réservé (pouvoirs issus de la loi ou d'une prérogative résiduelle) mais domine en pratique le législatif.",
+   "tag": "auteur"
+  },
+  {
+   "front": "G. W. Jones, « Qui a tué Maggie ? » (doc 3)",
+   "back": "Thatcher est tombée par l'opinion, le parti parlementaire et, pour finir, le Cabinet, qui lui a porté le coup de grâce.",
+   "tag": "auteur"
+  },
+  {
+   "front": "A. Antoine (doc 6)",
+   "back": "Le Brexit montre un « Parlement qui parlemente » ; le FTPA « dévoie le parlementarisme » ; thèse de la résilience du parlementarisme britannique.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Bagehot",
+   "back": "The English Constitution (1867) : analyse classique de la fusion des pouvoirs entre Cabinet et majorité parlementaire.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Dicey",
+   "back": "Introduction to the Study of the Law of the Constitution (1885) : formulation classique de la souveraineté parlementaire.",
+   "tag": "auteur"
+  },
+  {
+   "front": "28 mars 1979",
+   "back": "Callaghan (travailliste, minoritaire) est renversé par une motion de censure adoptée par 311 voix contre 310 ; il obtient la dissolution, élections le 3 mai (victoire de Thatcher).",
+   "tag": "date"
+  },
+  {
+   "front": "Novembre 1990",
+   "back": "Chute de Margaret Thatcher, lâchée par son parti et son Cabinet, non par une censure des Communes.",
+   "tag": "date"
+  },
+  {
+   "front": "11 novembre 1999",
+   "back": "House of Lords Act : exclusion de 667 pairs héréditaires (92 maintenus à titre transitoire).",
+   "tag": "date"
+  },
+  {
+   "front": "Fixed-term Parliaments Act 2011",
+   "back": "Mandat fixe de 5 ans ; élections anticipées seulement si motion votée par 2/3 des sièges ou défiance non suivie d'une confiance sous 14 jours ; « Il ne pourra être procédé autrement à la dissolution » (s. 3(2)).",
+   "tag": "article"
+  },
+  {
+   "front": "Dissolution and Calling of Parliament Act 2022",
+   "back": "Abroge le FTPA et rétablit la dissolution comme prérogative exercée par le PM.",
+   "tag": "article"
+  },
+  {
+   "front": "Miller 1 (24 janvier 2017)",
+   "back": "La Cour suprême juge que la prérogative ne suffit pas pour notifier le retrait (art. 50 TUE) : une loi est nécessaire.",
+   "tag": "date"
+  },
+  {
+   "front": "Miller 2 (24 septembre 2019)",
+   "back": "La Cour suprême juge illégale la prorogation de 5 semaines voulue par Johnson, car elle porte atteinte à la souveraineté du Parlement et à son contrôle du gouvernement.",
+   "tag": "date"
+  },
+  {
+   "front": "15 janvier 2019",
+   "back": "Défaite inédite de Theresa May sur le meaningful vote (432 voix contre, 202 pour) ; la motion de défiance de Corbyn échoue ensuite.",
+   "tag": "date"
+  },
+  {
+   "front": "12 décembre 2019",
+   "back": "Élections anticipées (permises par l'Early Parliamentary General Election Act du 29 oct. 2019) : 365 sièges conservateurs, fin du blocage du Brexit.",
+   "tag": "date"
+  },
+  {
+   "front": "25 octobre 2022",
+   "back": "Rishi Sunak, 3e PM en moins de 4 mois, est nommé par Charles III sans campagne ni vote des militants.",
+   "tag": "date"
+  },
+  {
+   "front": "Septennial Act",
+   "back": "Loi fixant à 7 ans la durée maximale du Parlement, datée de 1716 par Craig et de 1715 par la note du FTPA (qui l'abroge).",
+   "tag": "article"
+  },
+  {
+   "front": "Parliament Acts 1911 et 1949",
+   "back": "Réduisent le veto des Lords à un veto suspensif de 2 ans (1911) puis 1 an (1949).",
+   "tag": "article"
+  },
+  {
+   "front": "Constitutional Reform Act 2005",
+   "back": "Crée la Cour suprême du Royaume-Uni (en fonction en 2009), qui remplace les Law Lords.",
+   "tag": "article"
+  },
+  {
+   "front": "Cabinet et Premier ministre",
+   "back": "Le Cabinet est l'organe collégial au cœur du pouvoir ; le PM, leader du parti majoritaire, y est en pratique dominant (primus inter pares devenu chef).",
+   "tag": "régime"
+  },
+  {
+   "front": "« Le monarque règne mais ne gouverne pas »",
+   "back": "Ses pouvoirs juridiques (nomination du PM, sanction des lois, dissolution) sont exercés sur avis du PM ou selon des conventions.",
+   "tag": "régime"
+  },
+  {
+   "front": "Instruments de la domination de l'exécutif (Craig)",
+   "back": "Maîtrise de l'ordre du jour, standing committees tenus par la discipline de parti, guillotine, comités du Cabinet, législation déléguée.",
+   "tag": "régime"
+  },
+  {
+   "front": "Causes historiques de la domination de l'exécutif (Craig)",
+   "back": "Extension du suffrage (Reform Acts 1832, 1867, 1884), naissance de partis organisés et État interventionniste.",
+   "tag": "régime"
+  },
+  {
+   "front": "Contrôle judiciaire de la prérogative : 3 étapes (Craig)",
+   "back": "XVIIe s. : le roi ne peut modifier la loi par proclamation (1610). XIXe-XXe s. : quand la loi a réglé une matière, la prérogative s'efface. Fin XXe s. : contrôle de la manière de l'exercer (principe d'équivalence, GCHQ 1984).",
+   "tag": "notion"
+  },
+  {
+   "front": "Affaire GCHQ (1984)",
+   "back": "Arrêt de la Chambre des Lords (non nommé par Craig) : le juge contrôle la manière d'exercer la prérogative, selon le principe d'équivalence avec les pouvoirs d'origine législative.",
+   "tag": "date"
+  },
+  {
+   "front": "Case of Proclamations (1610)",
+   "back": "Les juges posent que le roi ne peut modifier la loi par proclamation : première limite judiciaire de la prérogative.",
+   "tag": "date"
+  },
+  {
+   "front": "Reform Acts (1832, 1867, 1884)",
+   "back": "Extension du suffrage : naissance des partis de masse et renforcement de l'exécutif (doc 1).",
+   "tag": "article"
+  },
+  {
+   "front": "Human Rights Act 1998",
+   "back": "Renforce le contrôle juridictionnel de l'action de l'exécutif (doc 1).",
+   "tag": "article"
+  },
+  {
+   "front": "Magna Carta (1215)",
+   "back": "Premier grand texte de limitation du pouvoir royal, élément de la Constitution britannique.",
+   "tag": "article"
+  },
+  {
+   "front": "1924",
+   "back": "Chute du gouvernement MacDonald sur un vote de confiance : précédent cité par le doc 2 avant la censure de 1979.",
+   "tag": "date"
+  },
+  {
+   "front": "23 juin 2016",
+   "back": "Référendum sur le Brexit (52 % pour la sortie) ; démission de David Cameron.",
+   "tag": "date"
+  },
+  {
+   "front": "8 juin 2017",
+   "back": "Élections anticipées provoquées par Theresa May selon le FTPA (motion aux 2/3) : les conservateurs perdent la majorité absolue et s'allient au DUP.",
+   "tag": "date"
+  },
+  {
+   "front": "Loi Cooper et loi Benn (2019)",
+   "back": "Lois d'initiative parlementaire (EU Withdrawal Act d'avril 2019, proposée par Yvette Cooper ; loi Benn du 6 sept. 2019) imposant au gouvernement de demander un report du Brexit : les MPs reprennent la main sur l'ordre du jour.",
+   "tag": "article"
+  },
+  {
+   "front": "Doc 8 : tableau des PM depuis 1945",
+   "back": "Alternance conservateurs / travaillistes, longévité de Thatcher et Blair, PM entrés en fonction en cours de législature (Eden, Major, Brown, May, Johnson). S'arrête à Johnson.",
+   "tag": "régime"
+  },
+  {
+   "front": "P. Claude, Le Monde, 13 nov. 1999 (doc 4)",
+   "back": "Blair « licencie » 667 aristocrates des Lords : illustre la maîtrise du PM sur sa majorité, qui vote la réforme « sans avoir la moindre idée de ce qui va les remplacer », et la souplesse constitutionnelle.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Doc 2 : Le Monde, 30 mars 1979",
+   "back": "« Pour la première fois depuis un demi-siècle le gouvernement est renversé » : censure de Callaghan, gouvernement travailliste minoritaire.",
+   "tag": "auteur"
+  },
+  {
+   "front": "A. Antoine, Le Club des juristes, 2022 (doc 7)",
+   "back": "« Valse des PM » : Sunak désigné sans élections ni vote des militants pose un problème de légitimité ; besoin d'alternance ; la dissolution est redevenue une prérogative (loi de 2022).",
+   "tag": "auteur"
+  }
+ ],
+ "qcm": [
+  {
+   "q": "Quelle affirmation décrit le mieux la Constitution britannique ?",
+   "choices": [
+    "Elle est coutumière et souple, en partie écrite",
+    "Elle n'existe pas",
+    "Elle est codifiée dans le Bill of Rights",
+    "Elle est rigide et révisable aux 2/3"
+   ],
+   "answer": 0,
+   "explain": "Il n'y a pas de document unique, mais une constitution matérielle faite de lois, de common law et de conventions, modifiable par loi ordinaire.",
+   "level": 1
+  },
+  {
+   "q": "Qui a formulé classiquement la souveraineté du Parlement ?",
+   "choices": [
+    "Bagehot",
+    "Dicey",
+    "Montesquieu",
+    "Locke"
+   ],
+   "answer": 1,
+   "explain": "Dicey, dans son Introduction to the Study of the Law of the Constitution (1885).",
+   "level": 1
+  },
+  {
+   "q": "Par quel vote le gouvernement Callaghan est-il renversé le 28 mars 1979 ?",
+   "choices": [
+    "432 voix contre 202",
+    "365 voix contre 310",
+    "311 voix contre 310",
+    "311 voix contre 300"
+   ],
+   "answer": 2,
+   "explain": "La motion de censure est adoptée à une voix près : 311 contre 310.",
+   "level": 1
+  },
+  {
+   "q": "Combien de pairs héréditaires le House of Lords Act 1999 exclut-il ?",
+   "choices": [
+    "92",
+    "311",
+    "1911",
+    "667"
+   ],
+   "answer": 3,
+   "explain": "667 pairs héréditaires sont exclus ; 92 restent à titre transitoire.",
+   "level": 1
+  },
+  {
+   "q": "Quelle loi a abrogé le Fixed-term Parliaments Act ?",
+   "choices": [
+    "Le Dissolution and Calling of Parliament Act 2022",
+    "L'Early Parliamentary General Election Act 2019",
+    "Le Constitutional Reform Act 2005",
+    "Le Human Rights Act 1998"
+   ],
+   "answer": 0,
+   "explain": "La loi de 2022 abroge le FTPA et rétablit la prérogative de dissolution.",
+   "level": 1
+  },
+  {
+   "q": "Quelle est la durée du mandat fixe des Communes prévue par le FTPA 2011 ?",
+   "choices": [
+    "4 ans",
+    "5 ans",
+    "7 ans",
+    "6 ans"
+   ],
+   "answer": 1,
+   "explain": "Le FTPA fixe un mandat de 5 ans, avec élections le premier jeudi de mai.",
+   "level": 1
+  },
+  {
+   "q": "Quel rôle jouent les whips ?",
+   "choices": [
+    "Présider les Communes",
+    "Conseiller le monarque",
+    "Faire respecter la discipline de parti",
+    "Juger la constitutionnalité des lois"
+   ],
+   "answer": 2,
+   "explain": "Les whips sont les parlementaires chargés de la discipline de vote du parti.",
+   "level": 1
+  },
+  {
+   "q": "Que prévoit la convention de Salisbury ?",
+   "choices": [
+    "Le monarque nomme le chef du parti majoritaire",
+    "Une motion identique ne peut être revotée",
+    "La sanction royale est automatique",
+    "Les Lords ne s'opposent pas aux textes du manifesto du parti vainqueur"
+   ],
+   "answer": 3,
+   "explain": "La convention de Salisbury limite l'opposition des Lords aux engagements électoraux du parti au pouvoir.",
+   "level": 1
+  },
+  {
+   "q": "Quel mode de scrutin favorise le bipartisme britannique ?",
+   "choices": [
+    "Le scrutin majoritaire uninominal à un tour",
+    "La proportionnelle intégrale",
+    "Le scrutin majoritaire à deux tours",
+    "Le scrutin mixte"
+   ],
+   "answer": 0,
+   "explain": "Le first past the post produit en principe une majorité homogène.",
+   "level": 1
+  },
+  {
+   "q": "Quel PM devient chef du gouvernement après les élections du 4 juillet 2024 ?",
+   "choices": [
+    "Rishi Sunak",
+    "Keir Starmer",
+    "Liz Truss",
+    "Boris Johnson"
+   ],
+   "answer": 1,
+   "explain": "La victoire travailliste porte Keir Starmer au pouvoir (complément de cours, absent du dossier).",
+   "level": 1
+  },
+  {
+   "q": "Selon Craig, d'où viennent les pouvoirs de l'exécutif britannique ?",
+   "choices": [
+    "D'un domaine réservé constitutionnel",
+    "Du seul monarque",
+    "De la loi et d'une prérogative résiduelle",
+    "Des conventions uniquement"
+   ],
+   "answer": 2,
+   "explain": "La loi est la source principale ; la prérogative n'est qu'un résidu encadré par les juges et le Parlement.",
+   "level": 2
+  },
+  {
+   "q": "Après sa mise en minorité en 1979, que fait Callaghan ?",
+   "choices": [
+    "Il démissionne et Thatcher est nommée sans élections",
+    "Il pose la question de confiance",
+    "Il proroge le Parlement",
+    "Il demande la dissolution"
+   ],
+   "answer": 3,
+   "explain": "« Nous porterons notre cause devant le pays » : il obtient la dissolution ; élections le 3 mai 1979.",
+   "level": 2
+  },
+  {
+   "q": "Selon G. W. Jones, qui a porté le « coup de grâce » à Thatcher ?",
+   "choices": [
+    "Le Cabinet",
+    "L'électorat",
+    "Le Parti parlementaire",
+    "La Chambre des communes par une censure"
+   ],
+   "answer": 0,
+   "explain": "« le coup de grâce ne vint ni du Parti parlementaire ni de l'électorat, mais du cabinet. »",
+   "level": 2
+  },
+  {
+   "q": "Qu'a jugé la Cour suprême dans Miller 1 (2017) ?",
+   "choices": [
+    "La prorogation de 5 semaines est illégale",
+    "La notification de l'art. 50 TUE exige une loi",
+    "Le FTPA est inconstitutionnel",
+    "Le référendum de 2016 est contraignant"
+   ],
+   "answer": 1,
+   "explain": "La prérogative ne suffit pas pour notifier le retrait : une loi du Parlement est nécessaire.",
+   "level": 2
+  },
+  {
+   "q": "Qu'a jugé la Cour suprême dans Miller 2 (2019) ?",
+   "choices": [
+    "La notification du Brexit exige une loi",
+    "La loi Benn est illégale",
+    "La prorogation de 5 semaines est illégale",
+    "La dissolution anticipée est interdite"
+   ],
+   "answer": 2,
+   "explain": "La prorogation porte atteinte à la souveraineté du Parlement et à son contrôle du gouvernement.",
+   "level": 2
+  },
+  {
+   "q": "Quels textes ont réduit le veto des Lords à un veto suspensif ?",
+   "choices": [
+    "Les Reform Acts 1832-1884",
+    "Le Bill of Rights 1689",
+    "Le House of Lords Act 1999",
+    "Les Parliament Acts 1911 et 1949"
+   ],
+   "answer": 3,
+   "explain": "Veto réduit à 2 ans en 1911, puis à 1 an en 1949.",
+   "level": 2
+  },
+  {
+   "q": "Quelle loi a permis les élections anticipées du 12 décembre 2019 ?",
+   "choices": [
+    "L'Early Parliamentary General Election Act 2019",
+    "Une motion votée aux 2/3 selon le FTPA",
+    "Une motion de défiance contre Johnson",
+    "La prérogative royale de dissolution"
+   ],
+   "answer": 0,
+   "explain": "Après l'échec des motions aux 2/3, une loi ad hoc du 29 octobre 2019 a contourné le FTPA.",
+   "level": 2
+  },
+  {
+   "q": "Quel événement illustre la souplesse de la Constitution britannique selon le doc 4 ?",
+   "choices": [
+    "La censure de 1979",
+    "La réforme des Lords par une loi ordinaire en 1999",
+    "Le référendum de 2016",
+    "La chute de Thatcher"
+   ],
+   "answer": 1,
+   "explain": "Une loi ordinaire suffit à transformer la composition d'une chambre du Parlement.",
+   "level": 2
+  },
+  {
+   "q": "Quelle est la différence entre dissolution et prorogation ?",
+   "choices": [
+    "Aucune, ce sont des synonymes",
+    "La dissolution suspend la session, la prorogation met fin à la législature",
+    "La dissolution met fin à la législature, la prorogation suspend la session",
+    "La prorogation est décidée par les Communes"
+   ],
+   "answer": 2,
+   "explain": "Piège classique : la dissolution entraîne des élections, la prorogation suspend seulement la session.",
+   "level": 2
+  },
+  {
+   "q": "Quel document consacre la suprématie du Parlement après la Glorieuse Révolution ?",
+   "choices": [
+    "La Magna Carta",
+    "Le Septennial Act",
+    "Le Parliament Act",
+    "Le Bill of Rights"
+   ],
+   "answer": 3,
+   "explain": "Le Bill of Rights de 1689.",
+   "level": 2
+  },
+  {
+   "q": "Quel PM est considéré comme le premier « Premier ministre » de fait ?",
+   "choices": [
+    "Walpole",
+    "Pitt",
+    "Disraeli",
+    "Gladstone"
+   ],
+   "answer": 0,
+   "explain": "Walpole (1721-1742), dont la pratique marque la naissance de la responsabilité politique.",
+   "level": 2
+  },
+  {
+   "q": "Pourquoi la légitimité de Rishi Sunak a-t-elle été contestée en 2022 ?",
+   "choices": [
+    "Il n'était pas député",
+    "Il a été désigné sans élections générales ni vote des militants",
+    "Il a été nommé par le Speaker",
+    "Il était chef d'un parti minoritaire"
+   ],
+   "answer": 1,
+   "explain": "Le PM tire normalement sa légitimité du manifesto approuvé par les électeurs (doc 7).",
+   "level": 2
+  },
+  {
+   "q": "Quelle loi crée la Cour suprême du Royaume-Uni ?",
+   "choices": [
+    "Le Human Rights Act 1998",
+    "Le House of Lords Act 1999",
+    "Le Constitutional Reform Act 2005",
+    "Le FTPA 2011"
+   ],
+   "answer": 2,
+   "explain": "Le Constitutional Reform Act 2005 ; la Cour entre en fonction en 2009.",
+   "level": 2
+  },
+  {
+   "q": "Qu'impose le meaningful vote obtenu par amendement le 13 décembre 2017 ?",
+   "choices": [
+    "Un référendum sur l'accord de retrait",
+    "L'accord des Lords sur le Brexit",
+    "La dissolution en cas de rejet de l'accord",
+    "Un vote des Communes sur l'accord de retrait"
+   ],
+   "answer": 3,
+   "explain": "Le Parlement obtient le droit de se prononcer sur l'accord de retrait de l'UE.",
+   "level": 2
+  },
+  {
+   "q": "Sous le FTPA, quelle majorité fallait-il pour une motion d'élections anticipées ?",
+   "choices": [
+    "Les 2/3 des sièges des Communes, sièges vacants compris",
+    "Les 2/3 des suffrages exprimés",
+    "La majorité absolue des membres",
+    "Les 3/5 des sièges"
+   ],
+   "answer": 0,
+   "explain": "La s. 2 exige au moins les deux tiers du nombre de sièges, y compris les sièges vacants.",
+   "level": 3
+  },
+  {
+   "q": "Sous le FTPA, quel délai après une motion de défiance entraînait des élections faute de vote de confiance ?",
+   "choices": [
+    "7 jours",
+    "14 jours",
+    "21 jours",
+    "2 mois"
+   ],
+   "answer": 1,
+   "explain": "Élections anticipées si aucune motion de confiance n'est adoptée dans les 14 jours.",
+   "level": 3
+  },
+  {
+   "q": "Selon Craig, quel principe permet au juge de contrôler la manière d'exercer la prérogative ?",
+   "choices": [
+    "Le principe de légalité criminelle",
+    "La séparation stricte des pouvoirs",
+    "Le principe d'équivalence (affaire GCHQ, 1984)",
+    "La convention de Salisbury"
+   ],
+   "answer": 2,
+   "explain": "À la fin du XXe s., les juges contrôlent la prérogative comme un pouvoir d'origine législative (GCHQ, 1984).",
+   "level": 3
+  },
+  {
+   "q": "Quel arrêt du XVIIe siècle interdit au roi de modifier la loi par proclamation ?",
+   "choices": [
+    "GCHQ",
+    "Miller",
+    "Entick v. Carrington",
+    "Case of Proclamations (1610)"
+   ],
+   "answer": 3,
+   "explain": "Le Case of Proclamations (1610) est la première étape de l'encadrement judiciaire de la prérogative.",
+   "level": 3
+  },
+  {
+   "q": "Pourquoi le Septennial Act est-il daté différemment selon les documents ?",
+   "choices": [
+    "Craig le date de 1716, la note du FTPA de 1715",
+    "Il a été adopté deux fois",
+    "Il date de 1689",
+    "Il est daté de 1911 par Antoine"
+   ],
+   "answer": 0,
+   "explain": "Les deux dates circulent ; il faut signaler l'écart plutôt que trancher.",
+   "level": 3
+  },
+  {
+   "q": "Pour Antoine, pourquoi le FTPA « dévoie » le parlementarisme ?",
+   "choices": [
+    "Il supprime la responsabilité du gouvernement",
+    "Il prive le PM de la dissolution et exige un consensus introuvable en temps de crise",
+    "Il renforce les pouvoirs des Lords",
+    "Il instaure le référendum obligatoire"
+   ],
+   "answer": 1,
+   "explain": "La dissolution n'est possible qu'en présence d'un consensus qui ne peut être trouvé lors d'une crise de majorité (2019).",
+   "level": 3
+  },
+  {
+   "q": "Quelle convention Bercow invoque-t-il pour refuser un troisième meaningful vote identique ?",
+   "choices": [
+    "La convention de Salisbury",
+    "La règle de la sanction royale automatique",
+    "Une convention de 1604",
+    "Le Septennial Act"
+   ],
+   "answer": 2,
+   "explain": "Une motion identique à une motion déjà rejetée ne peut être de nouveau soumise.",
+   "level": 3
+  },
+  {
+   "q": "Quelle est la thèse centrale de Craig dans le doc 1 ?",
+   "choices": [
+    "Le Parlement domine l'exécutif grâce à sa souveraineté",
+    "Le monarque conserve un domaine réservé",
+    "Le juge domine les deux pouvoirs",
+    "L'exécutif domine le législatif malgré l'absence de protection constitutionnelle"
+   ],
+   "answer": 3,
+   "explain": "« l'exécutif domine le corps législatif, et ce en dépit de l'absence de toute protection constitutionnellement garantie du pouvoir de l'exécutif. »",
+   "level": 3
+  },
+  {
+   "q": "Combien de censures réussies contre un gouvernement depuis 1924 ?",
+   "choices": [
+    "Une seule, en 1979",
+    "Aucune",
+    "Trois (1979, 1990, 2019)",
+    "Deux (1979 et 2019)"
+   ],
+   "answer": 0,
+   "explain": "Seule la censure de Callaghan en 1979 a réussi ; Thatcher et May sont tombées par leur parti.",
+   "level": 3
+  },
+  {
+   "q": "Quels documents illustrent l'idée que la responsabilité du PM s'exerce surtout devant son parti ?",
+   "choices": [
+    "Docs 1 et 5",
+    "Docs 3 et 7",
+    "Docs 2 et 5",
+    "Docs 4 et 8"
+   ],
+   "answer": 1,
+   "explain": "Doc 3 (chute de Thatcher) et doc 7 (valse des PM de 2022) montrent la sanction partisane.",
+   "level": 3
+  },
+  {
+   "q": "Qu'est-ce qui distingue la prérogative royale d'un domaine réservé « à la française » (art. 37) ?",
+   "choices": [
+    "Elle est exercée personnellement par le monarque",
+    "Elle est inscrite dans un texte constitutionnel",
+    "Elle peut être restreinte par la loi et contrôlée par le juge",
+    "Elle échappe à tout contrôle"
+   ],
+   "answer": 2,
+   "explain": "La prérogative est un résidu : le Parlement souverain peut la retirer et le juge l'encadre.",
+   "level": 3
+  },
+  {
+   "q": "Lequel n'est PAS un instrument de domination de l'exécutif cité par Craig ?",
+   "choices": [
+    "La guillotine",
+    "La législation déléguée",
+    "La question prioritaire de constitutionnalité",
+    "Les comités du Cabinet"
+   ],
+   "answer": 2,
+   "explain": "Craig cite l'ordre du jour, les standing committees, la guillotine, les comités du Cabinet et la législation déléguée ; la QPC est française.",
+   "level": 2
+  },
+  {
+   "q": "Selon Craig, à partir des XIXe-XXe siècles, que devient la prérogative lorsqu'une loi a réglé la matière ?",
+   "choices": [
+    "Elle s'efface au profit de la loi",
+    "Elle prime sur la loi",
+    "Elle se cumule avec la loi",
+    "Elle est transférée aux Lords"
+   ],
+   "answer": 0,
+   "explain": "Deuxième étape de l'encadrement : la loi l'emporte et la prérogative s'efface.",
+   "level": 3
+  },
+  {
+   "q": "Quelles causes historiques expliquent la domination de l'exécutif selon Craig ?",
+   "choices": [
+    "La création de la Cour suprême",
+    "L'extension du suffrage, les partis organisés et l'État interventionniste",
+    "Le Bill of Rights et la Magna Carta",
+    "Le référendum de 2016"
+   ],
+   "answer": 1,
+   "explain": "Les Reform Acts (1832-1884) font naître des partis de masse disciplinés qui renforcent l'exécutif.",
+   "level": 2
+  },
+  {
+   "q": "Quelle chute de gouvernement est le précédent de la censure de 1979 cité par le doc 2 ?",
+   "choices": [
+    "Chamberlain, 1940",
+    "Eden, 1957",
+    "Heath, 1974",
+    "MacDonald, 1924"
+   ],
+   "answer": 3,
+   "explain": "En 1924, MacDonald tombe sur un vote de confiance ; d'où le titre « pour la première fois depuis un demi-siècle ».",
+   "level": 3
+  },
+  {
+   "q": "Quel est le résultat des élections anticipées du 8 juin 2017 ?",
+   "choices": [
+    "Les conservateurs perdent leur majorité absolue",
+    "Les travaillistes l'emportent",
+    "Les conservateurs obtiennent 365 sièges",
+    "Le Brexit est annulé"
+   ],
+   "answer": 0,
+   "explain": "May, qui a provoqué ces élections selon le FTPA, perd la majorité absolue et doit s'allier au DUP.",
+   "level": 2
+  },
+  {
+   "q": "Quel était le résultat du référendum du 23 juin 2016 ?",
+   "choices": [
+    "48 % pour la sortie",
+    "52 % pour la sortie",
+    "52 % pour le maintien",
+    "Égalité parfaite"
+   ],
+   "answer": 1,
+   "explain": "52 % pour le Brexit ; David Cameron démissionne.",
+   "level": 1
+  },
+  {
+   "q": "Que montrent la loi Cooper et la loi Benn (2019) ?",
+   "choices": [
+    "La domination de l'exécutif sur les Communes",
+    "Le rôle des Lords dans le Brexit",
+    "Les MPs reprenant la main sur l'ordre du jour pour imposer un report du Brexit",
+    "L'application de la convention de Salisbury"
+   ],
+   "answer": 2,
+   "explain": "Ces lois d'initiative parlementaire illustrent le rééquilibrage, les checks and balances révélés par le Brexit (doc 6).",
+   "level": 3
+  },
+  {
+   "q": "Lequel de ces PM est entré en fonction en cours de législature, sans élections générales préalables ?",
+   "choices": [
+    "Tony Blair (1997)",
+    "Margaret Thatcher (1979)",
+    "Clement Attlee (1945)",
+    "John Major (1990)"
+   ],
+   "answer": 3,
+   "explain": "Major succède à Thatcher en 1990 par changement de leader du parti (doc 8 : aussi Eden, Brown, May, Johnson).",
+   "level": 2
+  },
+  {
+   "q": "Quelle date est fixée par le FTPA pour les élections générales ?",
+   "choices": [
+    "Le premier jeudi de mai",
+    "Le premier dimanche de juin",
+    "Le 1er mai",
+    "Une date choisie par le PM"
+   ],
+   "answer": 0,
+   "explain": "Le FTPA (s. 1) fixe un mandat de 5 ans avec scrutin le premier jeudi de mai.",
+   "level": 2
+  },
+  {
+   "q": "Comment s'exercent les pouvoirs juridiques du monarque (nomination du PM, sanction, dissolution) ?",
+   "choices": [
+    "Personnellement et librement",
+    "Sur avis du PM ou selon des conventions",
+    "Sur décision de la Cour suprême",
+    "Après vote des Lords"
+   ],
+   "answer": 1,
+   "explain": "Le monarque règne mais ne gouverne pas.",
+   "level": 1
+  },
+  {
+   "q": "Quel texte a renforcé en 1998 le contrôle juridictionnel de l'exécutif ?",
+   "choices": [
+    "Le Constitutional Reform Act",
+    "Le House of Lords Act",
+    "Le Human Rights Act",
+    "Le Parliament Act"
+   ],
+   "answer": 2,
+   "explain": "Le Human Rights Act 1998, cité par Craig (doc 1).",
+   "level": 2
+  },
+  {
+   "q": "Quel auteur a écrit l'article du Monde sur la réforme des Lords de 1999 (doc 4) ?",
+   "choices": [
+    "P. Craig",
+    "G. W. Jones",
+    "A. Antoine",
+    "P. Claude"
+   ],
+   "answer": 3,
+   "explain": "P. Claude, « Le jour où M. Blair licencia 667 aristocrates de la Chambre des lords », Le Monde, 13 nov. 1999.",
+   "level": 2
+  },
+  {
+   "q": "Le FTPA a-t-il affecté le pouvoir de prorogation ?",
+   "choices": [
+    "Non, la s. 6(1) le préserve",
+    "Oui, il l'a supprimé",
+    "Oui, il le soumet aux 2/3",
+    "Oui, il le confie au Speaker"
+   ],
+   "answer": 0,
+   "explain": "Le FTPA encadre la dissolution, pas la prorogation (s. 6(1)) ; d'où la prorogation de 2019 jugée dans Miller 2.",
+   "level": 3
+  },
+  {
+   "q": "Quelle est la problématique adaptée à un commentaire du FTPA 2011 ?",
+   "choices": [
+    "Le Parlement britannique est-il encore souverain ?",
+    "En encadrant par écrit la dissolution, le FTPA a-t-il rationalisé ou dénaturé le parlementarisme ?",
+    "Les Lords doivent-ils être élus ?",
+    "Le Brexit est-il réversible ?"
+   ],
+   "answer": 1,
+   "explain": "I. Une rationalisation inédite du droit de dissolution ; II. Une rationalisation inadaptée à la logique britannique.",
+   "level": 3
+  }
+ ],
+ "truefalse": [
+  {
+   "s": "Le Royaume-Uni n'a aucune constitution.",
+   "answer": false,
+   "explain": "Il n'a pas de constitution écrite codifiée, mais une constitution matérielle, en partie écrite (lois, common law, conventions)."
+  },
+  {
+   "s": "Une loi ordinaire suffit à modifier la Constitution britannique.",
+   "answer": true,
+   "explain": "La Constitution est souple : ex. réforme des Lords en 1999, FTPA en 2011, abrogation en 2022."
+  },
+  {
+   "s": "La souveraineté du Parlement signifie que le Parlement domine en fait l'exécutif.",
+   "answer": false,
+   "explain": "Piège : le Parlement est juridiquement souverain, mais c'est l'exécutif qui domine en pratique (Craig, doc 1)."
+  },
+  {
+   "s": "La prérogative royale est un pouvoir personnel du monarque.",
+   "answer": false,
+   "explain": "Elle est exercée par les ministres / le PM ; le monarque n'a qu'un rôle formel."
+  },
+  {
+   "s": "L'exécutif britannique ne dispose d'aucun domaine réservé constitutionnellement protégé.",
+   "answer": true,
+   "explain": "Faute de constitution écrite, le Parlement souverain peut légiférer en toute matière (doc 1)."
+  },
+  {
+   "s": "Le Fixed-term Parliaments Act 2011 est toujours en vigueur.",
+   "answer": false,
+   "explain": "Il a été abrogé par le Dissolution and Calling of Parliament Act 2022."
+  },
+  {
+   "s": "Le gouvernement Callaghan a été renversé en 1979 par 311 voix contre 310.",
+   "answer": true,
+   "explain": "Motion de censure adoptée le 28 mars 1979, à une voix près."
+  },
+  {
+   "s": "Les Premiers ministres britanniques tombent le plus souvent par une motion de censure.",
+   "answer": false,
+   "explain": "Une seule censure réussie depuis 1924 (1979) ; les chutes viennent surtout du parti (Thatcher, May, Johnson, Truss)."
+  },
+  {
+   "s": "La Chambre des Lords a été supprimée en 1999.",
+   "answer": false,
+   "explain": "Seuls 667 pairs héréditaires ont été exclus ; 92 sont restés, ainsi que les pairs à vie et les évêques."
+  },
+  {
+   "s": "Dissolution et prorogation désignent la même chose.",
+   "answer": false,
+   "explain": "La dissolution met fin à la législature ; la prorogation suspend seulement la session."
+  },
+  {
+   "s": "Sous le FTPA, une motion votée par les 2/3 des sièges des Communes permettait des élections anticipées.",
+   "answer": true,
+   "explain": "C'était l'une des deux voies prévues par la s. 2, avec la défiance non suivie de confiance sous 14 jours."
+  },
+  {
+   "s": "Selon Jones, c'est l'électorat qui a porté le coup de grâce à Thatcher.",
+   "answer": false,
+   "explain": "Le coup de grâce vint du Cabinet, ni du parti parlementaire ni de l'électorat."
+  },
+  {
+   "s": "Dans Miller 1, la Cour suprême a jugé qu'une loi était nécessaire pour notifier le retrait de l'UE.",
+   "answer": true,
+   "explain": "La prérogative ne suffisait pas pour déclencher l'art. 50 TUE (24 janvier 2017)."
+  },
+  {
+   "s": "Dans Miller 2, la Cour suprême a validé la prorogation de 5 semaines voulue par Johnson.",
+   "answer": false,
+   "explain": "Elle l'a jugée illégale (24 septembre 2019)."
+  },
+  {
+   "s": "Depuis 2022, la dissolution est redevenue une prérogative exercée par le PM.",
+   "answer": true,
+   "explain": "Le Dissolution and Calling of Parliament Act 2022 a rétabli la prérogative de dissolution."
+  },
+  {
+   "s": "Les Lords disposent d'un veto absolu sur les lois votées par les Communes.",
+   "answer": false,
+   "explain": "Les Parliament Acts de 1911 et 1949 l'ont réduit à un veto suspensif (2 ans puis 1 an)."
+  },
+  {
+   "s": "Le régime britannique est un régime parlementaire rationalisé par des règles écrites encadrant la censure.",
+   "answer": false,
+   "explain": "C'est le modèle historique non rationalisé : aucune règle écrite n'encadre la censure."
+  },
+  {
+   "s": "Pour Antoine, le FTPA a « dévoyé » le parlementarisme britannique.",
+   "answer": true,
+   "explain": "En privant le PM de la dissolution, il a provoqué le blocage de 2019 (doc 6)."
+  },
+  {
+   "s": "Rishi Sunak a été désigné PM après une campagne et un vote des militants conservateurs.",
+   "answer": false,
+   "explain": "Il a été désigné sans campagne ni vote des militants, d'où la question de sa légitimité (doc 7)."
+  },
+  {
+   "s": "Les conventions de la Constitution sont des règles politiques non sanctionnées par le juge.",
+   "answer": true,
+   "explain": "Elles sont respectées par les acteurs sans être juridiquement sanctionnées (ex. convention de Salisbury)."
+  },
+  {
+   "s": "Le Septennial Act limitait la durée du Parlement à 7 ans.",
+   "answer": true,
+   "explain": "Daté de 1716 par Craig et de 1715 par la note du FTPA, qui l'abroge."
+  },
+  {
+   "s": "La Cour suprême du Royaume-Uni a été créée par le Human Rights Act 1998.",
+   "answer": false,
+   "explain": "Elle a été créée par le Constitutional Reform Act 2005 (en fonction en 2009)."
+  },
+  {
+   "s": "Le 15 janvier 2019, Theresa May subit une défaite inédite sur le meaningful vote (432 contre 202).",
+   "answer": true,
+   "explain": "Défaite qualifiée d'inédite ; la motion de défiance de Corbyn qui suit échoue."
+  },
+  {
+   "s": "Le monarque britannique exerce librement ses pouvoirs de nomination du PM et de dissolution.",
+   "answer": false,
+   "explain": "Il règne mais ne gouverne pas : ces pouvoirs s'exercent sur avis du PM ou selon des conventions."
+  },
+  {
+   "s": "Après 1999, les pairs à vie et les évêques continuent de siéger à la Chambre des Lords.",
+   "answer": true,
+   "explain": "Seuls les héréditaires ont été exclus (92 maintenus) ; les Law Lords sont partis en 2009 avec la Cour suprême."
+  },
+  {
+   "s": "Le FTPA a supprimé le pouvoir de prorogation.",
+   "answer": false,
+   "explain": "La s. 6(1) préserve la prorogation ; seul le droit de dissolution est encadré."
+  },
+  {
+   "s": "La chute de Thatcher en 1990 résulte d'une motion de censure des Communes.",
+   "answer": false,
+   "explain": "Elle tombe sous les coups de l'opinion, du parti parlementaire et du Cabinet (Jones, doc 3)."
+  },
+  {
+   "s": "Le PM britannique peut changer en cours de législature sans élections générales.",
+   "answer": true,
+   "explain": "Ex. Major (1990), May (2016), Johnson (2019), Truss et Sunak (2022) : d'où la question de légitimité (doc 7)."
+  },
+  {
+   "s": "Les élections anticipées de juin 2017 ont été obtenues par une motion votée aux 2/3 selon le FTPA.",
+   "answer": true,
+   "explain": "May provoque l'« autodissolution » du 8 juin 2017 et perd la majorité absolue."
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1215,
+   "label": "1215",
+   "event": "Magna Carta : limitation du pouvoir royal"
+  },
+  {
+   "year": 1610,
+   "label": "1610",
+   "event": "*Case of Proclamations* : le roi ne peut modifier la loi par proclamation"
+  },
+  {
+   "year": 1689,
+   "label": "1689",
+   "event": "Bill of Rights : suprématie du Parlement après la Glorieuse Révolution"
+  },
+  {
+   "year": 1716,
+   "label": "1716 (ou 1715)",
+   "event": "Septennial Act : législature de 7 ans maximum"
+  },
+  {
+   "year": 1721,
+   "label": "1721-1742",
+   "event": "Walpole, premier « Premier ministre » de fait"
+  },
+  {
+   "year": 1832,
+   "label": "1832, 1867, 1884",
+   "event": "Reform Acts : extension du suffrage, partis de masse"
+  },
+  {
+   "year": 1911,
+   "label": "1911",
+   "event": "Parliament Act : veto des Lords réduit à un veto suspensif de 2 ans (1 an en 1949)"
+  },
+  {
+   "year": 1924,
+   "label": "1924",
+   "event": "Chute de MacDonald sur un vote de confiance"
+  },
+  {
+   "year": 1979,
+   "label": "28 mars 1979",
+   "event": "Censure de Callaghan (311-310), dernier gouvernement renversé"
+  },
+  {
+   "year": 1990,
+   "label": "Nov. 1990",
+   "event": "Chute de Thatcher, lâchée par son parti et son Cabinet"
+  },
+  {
+   "year": 1998,
+   "label": "1998",
+   "event": "Human Rights Act : contrôle juridictionnel renforcé"
+  },
+  {
+   "year": 1999,
+   "label": "11 nov. 1999",
+   "event": "House of Lords Act : exclusion de 667 pairs héréditaires"
+  },
+  {
+   "year": 2005,
+   "label": "2005",
+   "event": "Constitutional Reform Act : création de la Cour suprême (en fonction en 2009)"
+  },
+  {
+   "year": 2011,
+   "label": "15 sept. 2011",
+   "event": "Fixed-term Parliaments Act : fin de la dissolution discrétionnaire"
+  },
+  {
+   "year": 2016,
+   "label": "23 juin 2016",
+   "event": "Référendum sur le Brexit (52 %), démission de Cameron"
+  },
+  {
+   "year": 2017,
+   "label": "24 janv. 2017",
+   "event": "*Miller 1* : une loi est nécessaire pour notifier l'art. 50 TUE"
+  },
+  {
+   "year": 2017.4,
+   "label": "8 juin 2017",
+   "event": "Élections anticipées (FTPA, 2/3) : May perd la majorité absolue"
+  },
+  {
+   "year": 2019,
+   "label": "24 sept. 2019",
+   "event": "*Miller 2* : prorogation de 5 semaines jugée illégale"
+  },
+  {
+   "year": 2019.9,
+   "label": "12 déc. 2019",
+   "event": "Élections anticipées : 365 sièges conservateurs, fin du blocage"
+  },
+  {
+   "year": 2022,
+   "label": "2022",
+   "event": "Dissolution and Calling of Parliament Act : abrogation du FTPA"
+  },
+  {
+   "year": 2022.8,
+   "label": "25 oct. 2022",
+   "event": "Sunak nommé par Charles III, 3e PM en moins de 4 mois"
+  },
+  {
+   "year": 2024,
+   "label": "4 juil. 2024",
+   "event": "Victoire travailliste, Starmer PM (hors dossier)"
+  }
+ ],
+ "match": [
+  {
+   "left": "P. Craig",
+   "right": "L'exécutif n'a aucun domaine réservé mais domine le législatif"
+  },
+  {
+   "left": "G. W. Jones",
+   "right": "Thatcher a été « tuée » par l'opinion, le parti et le Cabinet"
+  },
+  {
+   "left": "A. Antoine",
+   "right": "Le FTPA « dévoie le parlementarisme »"
+  },
+  {
+   "left": "Dicey",
+   "right": "Formulation classique de la souveraineté parlementaire"
+  },
+  {
+   "left": "Bagehot",
+   "right": "Fusion des pouvoirs entre Cabinet et majorité"
+  },
+  {
+   "left": "Callaghan",
+   "right": "Renversé par une motion de censure en 1979"
+  },
+  {
+   "left": "Convention de Salisbury",
+   "right": "Les Lords respectent le manifesto du parti vainqueur"
+  },
+  {
+   "left": "Prorogation",
+   "right": "Suspension de la session parlementaire"
+  },
+  {
+   "left": "Whips",
+   "right": "Garants de la discipline de parti"
+  },
+  {
+   "left": "Miller 1 (2017)",
+   "right": "Une loi est nécessaire pour notifier l'art. 50 TUE"
+  },
+  {
+   "left": "Miller 2 (2019)",
+   "right": "Prorogation de 5 semaines jugée illégale"
+  },
+  {
+   "left": "House of Lords Act 1999",
+   "right": "Exclusion de 667 pairs héréditaires"
+  },
+  {
+   "left": "FTPA 2011",
+   "right": "Élections anticipées aux 2/3 ou après défiance + 14 jours"
+  },
+  {
+   "left": "Loi de 2022",
+   "right": "Retour de la prérogative de dissolution"
+  },
+  {
+   "left": "P. Claude (doc 4)",
+   "right": "Blair « licencie » 667 aristocrates de la Chambre des lords"
+  },
+  {
+   "left": "Loi Benn (2019)",
+   "right": "Impose au gouvernement de demander un report du Brexit"
+  },
+  {
+   "left": "Affaire GCHQ (1984)",
+   "right": "Contrôle de la manière d'exercer la prérogative (équivalence)"
+  }
+ ],
+ "quotes": [
+  {
+   "before": "Au Royaume-Uni, c'est donc ",
+   "answer": "l'exécutif",
+   "after": " qui contrôle le corps et le processus législatifs.",
+   "author": "P. Craig, « Pouvoir exécutif et pouvoir législatif au Royaume-Uni » (2005)",
+   "distractors": [
+    "le Parlement",
+    "le monarque",
+    "le juge"
+   ]
+  },
+  {
+   "before": "Il s'agit tout au contraire d'un ",
+   "answer": "résidu",
+   "after": " de pouvoirs de l'exécutif dont les contours peuvent être aujourd'hui dessinés par les juridictions et le pouvoir législatif.",
+   "author": "P. Craig, à propos de la prérogative (2005)",
+   "distractors": [
+    "domaine réservé",
+    "monopole",
+    "noyau dur"
+   ]
+  },
+  {
+   "before": "Le Premier ministre ne peut rester au pouvoir sans le soutien ",
+   "answer": "du parti",
+   "after": " à la Chambre, qui a le pouvoir de vie et de mort sur le Premier ministre comme le Gouvernement.",
+   "author": "G. W. Jones, « Qui a tué Maggie ? » (1991)",
+   "distractors": [
+    "du monarque",
+    "de l'opinion",
+    "des électeurs"
+   ]
+  },
+  {
+   "before": "le coup de grâce ne vint ni du Parti parlementaire ni de l'électorat, mais du ",
+   "answer": "cabinet",
+   "after": ".",
+   "author": "G. W. Jones, « Qui a tué Maggie ? » (1991)",
+   "distractors": [
+    "Speaker",
+    "monarque",
+    "juge"
+   ]
+  },
+  {
+   "before": "Ce gouvernement a réussi là où tous ses prédécesseurs, depuis ",
+   "answer": "1911",
+   "after": ", se sont cassé les dents.",
+   "author": "Baronne Jay, citée par P. Claude, Le Monde (1999)",
+   "distractors": [
+    "1832",
+    "1949",
+    "1689"
+   ]
+  },
+  {
+   "before": "Il ne pourra être procédé autrement à la ",
+   "answer": "dissolution",
+   "after": " du Parlement.",
+   "author": "Fixed-term Parliaments Act 2011, s. 3(2)",
+   "distractors": [
+    "prorogation",
+    "convocation",
+    "censure"
+   ]
+  },
+  {
+   "before": "Cet épisode du Brexit donne à voir un « Parlement qui ",
+   "answer": "parlemente",
+   "after": " », ce qui est plutôt rare dans les démocraties rationalisées et dominées par des exécutifs puissants.",
+   "author": "A. Antoine, Jus Politicum (2019)",
+   "distractors": [
+    "légifère",
+    "gouverne",
+    "délibère"
+   ]
+  },
+  {
+   "before": "En retenant une telle alternative, la loi de 2011 ",
+   "answer": "dévoie",
+   "after": " le parlementarisme.",
+   "author": "A. Antoine, Jus Politicum (2019)",
+   "distractors": [
+    "rationalise",
+    "renforce",
+    "protège"
+   ]
+  },
+  {
+   "before": "Cet énième acte du Brexit permet de comprendre qu'",
+   "answer": "une norme écrite",
+   "after": " (le FTPA en l'espèce) n'est pas la garantie d'un meilleur fonctionnement des institutions.",
+   "author": "A. Antoine, Jus Politicum (2019)",
+   "distractors": [
+    "une convention",
+    "une coutume",
+    "une jurisprudence"
+   ]
+  },
+  {
+   "before": "La démocratie britannique a certainement autant besoin ",
+   "answer": "d'alternance",
+   "after": " que le parti conservateur d'un examen de conscience.",
+   "author": "A. Antoine, Le Club des juristes (2022)",
+   "distractors": [
+    "de stabilité",
+    "de dissolution",
+    "de référendum"
+   ]
+  },
+  {
+   "before": "La Chambre des communes s'est prononcée ; nous porterons notre cause devant ",
+   "answer": "le pays",
+   "after": ".",
+   "author": "J. Callaghan, cité par Le Monde (30 mars 1979)",
+   "distractors": [
+    "la reine",
+    "les Lords",
+    "le parti"
+   ]
+  },
+  {
+   "before": "si son ",
+   "answer": "cabinet",
+   "after": " était contre elle, les chiffres ne comptaient plus",
+   "author": "M. Thatcher, citée par G. W. Jones (1991)",
+   "distractors": [
+    "parti",
+    "électorat",
+    "groupe parlementaire"
+   ]
+  },
+  {
+   "before": "l'exécutif domine le corps législatif, et ce en dépit de l'absence de toute ",
+   "answer": "protection constitutionnellement garantie",
+   "after": " du pouvoir de l'exécutif.",
+   "author": "P. Craig (2005)",
+   "distractors": [
+    "légitimité démocratique",
+    "majorité parlementaire",
+    "prérogative royale"
+   ]
+  },
+  {
+   "before": "La ",
+   "answer": "plasticité",
+   "after": " des arrangements institutionnels britanniques a en conséquence contribué à sortir de l'ornière",
+   "author": "A. Antoine, Jus Politicum (2019)",
+   "distractors": [
+    "rigidité",
+    "stabilité",
+    "codification"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "situation": "Un étudiant écrit : « Le Royaume-Uni n'ayant pas de constitution, le Parlement y est tout-puissant et domine le gouvernement. » Corrigez les deux erreurs.",
+   "answer": "1) Le Royaume-Uni a une constitution, non écrite et non codifiée mais matérielle : lois (Bill of Rights, Parliament Acts, HRA…), common law et conventions. 2) La souveraineté du Parlement est juridique : en pratique, c'est l'exécutif qui domine grâce au fait majoritaire, au bipartisme et à la discipline de parti (Craig : « c'est donc l'exécutif qui contrôle le corps et le processus législatifs »)."
+  },
+  {
+   "situation": "En 2019, sous l'empire du FTPA, Boris Johnson, privé de majorité, veut des élections anticipées. Quelles voies s'offrent à lui et comment le blocage a-t-il été levé ?",
+   "answer": "Le FTPA ne permettait des élections anticipées que par une motion votée par les 2/3 des sièges des Communes ou après une motion de défiance non suivie d'un vote de confiance sous 14 jours. Johnson échoue à obtenir les 2/3. Le blocage est levé par une loi ad hoc, l'Early Parliamentary General Election Act du 29 octobre 2019, d'où les élections du 12 décembre 2019 (365 sièges conservateurs). Antoine y voit la preuve que le FTPA « dévoie le parlementarisme »."
+  },
+  {
+   "situation": "Un PM conservateur veut aujourd'hui provoquer des élections au moment le plus favorable pour son parti. Le peut-il ? Comparez avec la situation de 2011 à 2022.",
+   "answer": "Oui : depuis le Dissolution and Calling of Parliament Act 2022, la dissolution est redevenue une prérogative exercée par le PM (dissolution « à l'anglaise », stratégique). De 2011 à 2022, le FTPA avait supprimé ce droit discrétionnaire : mandat fixe de 5 ans, élections anticipées seulement aux 2/3 ou après défiance + 14 jours. Ce va-et-vient par simples lois illustre la souplesse constitutionnelle."
+  },
+  {
+   "situation": "Le gouvernement veut proroger le Parlement pendant cinq semaines afin d'éviter son contrôle sur une négociation internationale décisive. Que pourrait décider la Cour suprême ?",
+   "answer": "Par analogie avec Miller 2 (24 septembre 2019), la Cour suprême pourrait juger la prorogation illégale : la prérogative n'est pas un domaine réservé et le juge contrôle son exercice lorsqu'il porte atteinte, sans justification, à la souveraineté du Parlement et à son contrôle du gouvernement. Cela prolonge l'encadrement jurisprudentiel de la prérogative (Case of Proclamations, GCHQ, Miller 1)."
+  },
+  {
+   "situation": "Thatcher (1990) et Truss (2022) ont quitté le pouvoir sans motion de censure. Que révèlent ces chutes sur la responsabilité politique au Royaume-Uni ?",
+   "answer": "La censure formelle est rarissime (seul succès depuis 1924 : Callaghan en 1979, gouvernement minoritaire). La vraie sanction vient du parti majoritaire : Jones montre que Thatcher est tombée sous les coups de l'opinion, du parti parlementaire et du Cabinet. Le PM peut ainsi changer sans élections, ce qui pose un problème de légitimité démocratique (Sunak, doc 7 ; lien avec le manifesto et la convention de Salisbury)."
+  },
+  {
+   "situation": "Dissertation : « Le régime britannique est-il encore le modèle du régime parlementaire ? » Proposez une problématique et un plan.",
+   "answer": "Problématique : comment un exécutif dépourvu de domaine protégé domine-t-il un Parlement juridiquement souverain, et cette domination est-elle sans limites ? I. Un exécutif juridiquement subordonné : A. absence de domaine réservé et souveraineté parlementaire (doc 1) ; B. prérogative résiduelle encadrée par le juge et la loi (Septennial Act, FTPA, Miller). II. Un exécutif politiquement dominant mais responsable : A. fait majoritaire et discipline de parti (docs 1, 4) ; B. contrepoids : parti et Communes (docs 2, 3), Parlement du Brexit et juges (doc 6), exigence de légitimité (doc 7)."
+  },
+  {
+   "situation": "Commentaire du doc 6 (Antoine) : la crise du Brexit traduit-elle une faillite ou une résilience du parlementarisme britannique ? Proposez un plan.",
+   "answer": "I. Un Parlement qui reprend la main sur l'exécutif : meaningful vote (13 déc. 2017), Speaker Bercow (règle de 1604), lois Cooper et Benn, Miller 2. II. Un système qui retrouve sa logique majoritaire : critique du FTPA qui « dévoie le parlementarisme », contournement par l'Act du 29 oct. 2019, élections du 12 déc. 2019 (365 sièges conservateurs). Thèse : résilience, grâce à la plasticité des arrangements institutionnels."
+  },
+  {
+   "situation": "Commentaire du FTPA 2011 (doc 5) : proposez une problématique et un plan.",
+   "answer": "Problématique : en encadrant par écrit le droit de dissolution, le FTPA a-t-il rationalisé le parlementarisme ou l'a-t-il dénaturé ? I. Une rationalisation inédite : A. fin de la dissolution discrétionnaire, mandat fixe (ss. 1 et 3(2)) ; B. élections anticipées soumises aux Communes (2/3 ou défiance + 14 jours, s. 2). II. Une rationalisation inadaptée : A. paralysie en 2019, contournement par l'Act ad hoc ; B. réforme réversible, abrogée en 2022 (doc 7), preuve de la souplesse."
+  }
+ ]
 }

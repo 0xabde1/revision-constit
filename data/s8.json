@@ -1,1025 +1,1459 @@
 {
-  "id": "s8",
-  "num": "8",
-  "title": "La Troisième République (1870/1875-1940)",
-  "theme": "Histoire constitutionnelle : la IIIe République",
-  "essentials": [
-    "Une Assemblée **monarchiste** élue en 1871 organise un **provisoire** (Thiers, loi Rivet, loi de Broglie, septennat) qui devient définitif faute de restauration.",
-    "L'**amendement Wallon** (30 janv. 1875, adopté à **une voix**, 353 contre 352) institue un « président de la République » élu pour 7 ans, rééligible : la République entre dans les textes.",
-    "Il n'y a pas de « Constitution de 1875 » unique mais **trois lois constitutionnelles** (24 févr., 25 févr., 16 juil. 1875), brèves, techniques, **sans déclaration des droits** : un **compromis orléaniste**.",
-    "Sur le papier, le régime est **parlementaire dualiste** : Président fort (initiative, nominations, traités, ajournement, **dissolution sur avis conforme du Sénat**), **bicamérisme égalitaire**.",
-    "Mécanismes parlementaires : **responsabilité solidaire des ministres** devant les Chambres (art. 6), **irresponsabilité** du Président sauf haute trahison et **contreseing** de tous ses actes (art. 3).",
-    "La **crise du 16 mai 1877** oppose la lecture dualiste de **Mac-Mahon** (« responsabilité envers la France ») à la « vérité constitutionnelle » de **Gambetta** (prépondérance parlementaire).",
-    "Après la **dissolution** (25 juin 1877) et la victoire républicaine d'octobre, Mac-Mahon « se soumet » (14 déc. 1877) puis « se démet » (30 janv. 1879).",
-    "La **« Constitution Grévy »** (message du 6 févr. 1879) est une **coutume** : le Président renonce à « entrer en lutte contre la volonté nationale » ; la dissolution tombe en **désuétude**.",
-    "Le régime devient **moniste** puis **parlementarisme absolu** (Carré de Malberg) : le pouvoir passe au **président du Conseil**, absent des lois de 1875.",
-    "Conséquence : **instabilité ministérielle** (une centaine de cabinets, environ 8 mois en moyenne), renversés par la Chambre mais aussi par le **Sénat**.",
-    "Les tentatives de réforme échouent : discours d'**Évreux** de **Millerand** (1923) puis sa **démission forcée** (1924) ; le Parlement recourt aux **décrets-lois**.",
-    "Le **10 juillet 1940**, l'Assemblée nationale donne les pleins pouvoirs constituants à **Pétain** : fin de fait du régime ; 1958 en tirera le **parlementarisme rationalisé**."
-  ],
-  "flashcards": [
-    {
-      "front": "4 septembre 1870",
-      "back": "Proclamation de la République après la défaite de Sedan.",
-      "tag": "date"
-    },
-    {
-      "front": "8 février 1871",
-      "back": "Élection d'une Assemblée nationale à majorité monarchiste.",
-      "tag": "date"
-    },
-    {
-      "front": "Décret du 17 février 1871",
-      "back": "Thiers est nommé « chef du pouvoir exécutif » de la République française.",
-      "tag": "date"
-    },
-    {
-      "front": "Loi Rivet (31 août 1871)",
-      "back": "Thiers prend le titre de président de la République et reste responsable devant l'Assemblée (gouvernement d'assemblée).",
-      "tag": "date"
-    },
-    {
-      "front": "Loi de Broglie (13 mars 1873)",
-      "back": "Le Président communique par messages ; les interpellations ne visent que les ministres. Thiers est écarté de la tribune (« cérémonial chinois »).",
-      "tag": "date"
-    },
-    {
-      "front": "Loi du septennat (20 nov. 1873)",
-      "back": "Mac-Mahon, élu le 24 mai 1873, reçoit le pouvoir exécutif pour 7 ans, pour « garder la place » au roi.",
-      "tag": "date"
-    },
-    {
-      "front": "Amendement Wallon",
-      "back": "30 janv. 1875, adopté à une voix (353 contre 352) : le président de la République est élu par les Chambres réunies pour 7 ans, rééligible. La présidence devient une institution détachée de Mac-Mahon.",
-      "tag": "date"
-    },
-    {
-      "front": "Lois constitutionnelles de 1875",
-      "back": "Trois lois : 24 févr. (Sénat), 25 févr. (organisation des pouvoirs publics), 16 juil. (rapports des pouvoirs publics). Texte bref, sans préambule ni droits.",
-      "tag": "notion"
-    },
-    {
-      "front": "Art. 3, loi du 25 févr. 1875 (alinéa final)",
-      "back": "« Chacun des actes du président de la République doit être contresigné par un ministre. »",
-      "tag": "article"
-    },
-    {
-      "front": "Art. 5, loi du 25 févr. 1875",
-      "back": "Le Président peut dissoudre la Chambre des députés « sur l'avis conforme du Sénat » ; élections dans les 3 mois (2 mois depuis 1884).",
-      "tag": "article"
-    },
-    {
-      "front": "Art. 6, loi du 25 févr. 1875",
-      "back": "Ministres « solidairement responsables devant les chambres » de la politique générale ; le Président n'est responsable que dans le cas de haute trahison.",
-      "tag": "article"
-    },
-    {
-      "front": "Art. 2, loi du 25 févr. 1875",
-      "back": "Président élu à la majorité absolue par le Sénat et la Chambre réunis en Assemblée nationale, pour 7 ans, rééligible.",
-      "tag": "article"
-    },
-    {
-      "front": "Art. 2, loi du 16 juil. 1875",
-      "back": "Le Président peut ajourner les Chambres (1 mois maximum, 2 fois par session). Base de l'ajournement du 18 mai 1877.",
-      "tag": "article"
-    },
-    {
-      "front": "Sénat de 1875 (loi du 24 févr.)",
-      "back": "300 sénateurs dont 75 inamovibles élus par l'Assemblée ; élection indirecte, à dominante rurale (« Grand conseil des communes de France ») ; légifère à égalité avec la Chambre.",
-      "tag": "régime"
-    },
-    {
-      "front": "Régime parlementaire dualiste (orléaniste)",
-      "back": "Le gouvernement est doublement responsable : devant le chef de l'État et devant les Chambres. Lecture de Mac-Mahon en 1877.",
-      "tag": "régime"
-    },
-    {
-      "front": "Régime parlementaire moniste",
-      "back": "Le gouvernement n'est responsable que devant le Parlement ; le chef de l'État est réduit à un rôle symbolique. Pratique après 1877-1879.",
-      "tag": "régime"
-    },
-    {
-      "front": "Crise du 16 mai 1877",
-      "back": "Mac-Mahon pousse Jules Simon à démissionner, nomme le duc de Broglie, ajourne puis dissout la Chambre. Les républicains gagnent : il se soumet puis se démet.",
-      "tag": "notion"
-    },
-    {
-      "front": "Les « 363 »",
-      "back": "Députés républicains qui votent la défiance au cabinet de Broglie le 19 juin 1877 (manifeste des 363).",
-      "tag": "notion"
-    },
-    {
-      "front": "Gambetta",
-      "back": "Chef républicain : oppose à Mac-Mahon la « vérité constitutionnelle » et la « prépondérance du pouvoir parlementaire » ; à Lille, « se soumettre ou se démettre ».",
-      "tag": "auteur"
-    },
-    {
-      "front": "« Constitution Grévy »",
-      "back": "Coutume née du message de Grévy du 6 févr. 1879 : le Président renonce à dissoudre et à intervenir politiquement. Le texte de 1875 n'est pas modifié.",
-      "tag": "notion"
-    },
-    {
-      "front": "Contreseing",
-      "back": "Signature d'un ministre sur chaque acte du Président ; contrepartie de son irresponsabilité. Il transfère le pouvoir réel aux ministres.",
-      "tag": "notion"
-    },
-    {
-      "front": "Président du Conseil",
-      "back": "Non prévu par les lois de 1875 (seul le « conseil des ministres » y figure) ; il s'impose par la pratique comme véritable chef du gouvernement.",
-      "tag": "notion"
-    },
-    {
-      "front": "Poincaré, lettre au Temps (1920)",
-      "back": "Les pouvoirs du Président sont immenses sur le papier mais neutralisés par le contreseing (« cette phrase ironique ») : il ne lui reste qu'une « autorité morale ».",
-      "tag": "auteur"
-    },
-    {
-      "front": "Millerand, discours d'Évreux (14 oct. 1923)",
-      "back": "Plaide pour un exécutif plus fort et une révision ; après la victoire du Cartel des gauches, il est contraint de démissionner (juin 1924).",
-      "tag": "auteur"
-    },
-    {
-      "front": "Parlementarisme absolu",
-      "back": "Expression de Carré de Malberg (1931) : souveraineté parlementaire sans contrepoids, ni dissolution ni contrôle de constitutionnalité.",
-      "tag": "régime"
-    },
-    {
-      "front": "Interpellation",
-      "back": "Procédure par laquelle un parlementaire met en cause un ministre ; elle se conclut par un ordre du jour motivé et peut renverser le cabinet.",
-      "tag": "notion"
-    },
-    {
-      "front": "Décrets-lois",
-      "back": "Décrets pris sur habilitation par une loi de pleins pouvoirs, pouvant modifier des lois (1924, 1926, 1934, 1935, 1938). Nés de la pratique ; ancêtres des ordonnances de l'art. 38 C. 1958.",
-      "tag": "notion"
-    },
-    {
-      "front": "Révision du 14 août 1884",
-      "back": "La forme républicaine ne peut faire l'objet d'une révision ; fin des sénateurs inamovibles ; suppression des prières publiques.",
-      "tag": "date"
-    },
-    {
-      "front": "Loi constitutionnelle du 10 juillet 1940",
-      "back": "L'Assemblée nationale donne « tous pouvoirs » au gouvernement Pétain pour promulguer une nouvelle constitution : fin de fait de la IIIe République.",
-      "tag": "date"
-    },
-    {
-      "front": "Combien de dissolutions sous la IIIe République ?",
-      "back": "Une seule : celle de 1877 (25 juin), avec l'avis conforme du Sénat.",
-      "tag": "notion"
-    }
-  ],
-  "qcm": [
-    {
-      "q": "Combien de lois constitutionnelles composent la « Constitution » de 1875 ?",
-      "choices": [
-        "Trois",
-        "Une seule",
-        "Deux",
-        "Quatre"
-      ],
-      "answer": 0,
-      "explain": "Trois lois : 24 févr., 25 févr. et 16 juil. 1875. Il n'existe pas de texte unique.",
-      "level": 1
-    },
-    {
-      "q": "Quelle était la majorité de l'Assemblée nationale élue le 8 février 1871 ?",
-      "choices": [
-        "Républicaine radicale",
-        "Monarchiste",
-        "Bonapartiste",
-        "Socialiste"
-      ],
-      "answer": 1,
-      "explain": "L'Assemblée était monarchiste et attendait une restauration, d'où l'organisation d'un provisoire.",
-      "level": 1
-    },
-    {
-      "q": "Quel titre reçoit Thiers par le décret du 17 février 1871 ?",
-      "choices": [
-        "Président de la République",
-        "Président du Conseil",
-        "Chef du pouvoir exécutif",
-        "Lieutenant général du royaume"
-      ],
-      "answer": 2,
-      "explain": "Il devient « chef du pouvoir exécutif » ; le titre de président de la République vient avec la loi Rivet.",
-      "level": 2
-    },
-    {
-      "q": "Quelle loi donne à Thiers le titre de président de la République ?",
-      "choices": [
-        "La loi de Broglie",
-        "La loi du septennat",
-        "L'amendement Wallon",
-        "La loi Rivet"
-      ],
-      "answer": 3,
-      "explain": "La loi Rivet du 31 août 1871 ; Thiers reste responsable devant l'Assemblée.",
-      "level": 1
-    },
-    {
-      "q": "Que prévoit la loi de Broglie du 13 mars 1873 ?",
-      "choices": [
-        "Le Président communique par messages et les interpellations ne visent que les ministres",
-        "L'élection du Président pour 7 ans",
-        "La création du Sénat",
-        "La responsabilité du Président devant le Sénat"
-      ],
-      "answer": 0,
-      "explain": "Elle écarte Thiers de la tribune par un « cérémonial chinois ».",
-      "level": 2
-    },
-    {
-      "q": "À quelle majorité l'amendement Wallon a-t-il été adopté ?",
-      "choices": [
-        "À l'unanimité",
-        "À une voix d'écart",
-        "À la majorité des deux tiers",
-        "À une large majorité"
-      ],
-      "answer": 1,
-      "explain": "353 voix contre 352, le 30 janvier 1875.",
-      "level": 1
-    },
-    {
-      "q": "Pourquoi l'amendement Wallon est-il décisif ?",
-      "choices": [
-        "Il crée le Sénat",
-        "Il supprime la dissolution",
-        "Il institutionnalise la présidence de la République, détachée de la personne de Mac-Mahon",
-        "Il instaure le suffrage universel"
-      ],
-      "answer": 2,
-      "explain": "Le « président de la République » devient une institution permanente : la République entre dans les textes.",
-      "level": 2
-    },
-    {
-      "q": "Pour combien de temps le Président est-il élu en 1875 ?",
-      "choices": [
-        "4 ans",
-        "5 ans",
-        "10 ans",
-        "7 ans"
-      ],
-      "answer": 3,
-      "explain": "Septennat, rééligible (art. 2 de la loi du 25 févr. 1875).",
-      "level": 1
-    },
-    {
-      "q": "Qui élit le président de la République sous la IIIe République ?",
-      "choices": [
-        "Les deux Chambres réunies en Assemblée nationale",
-        "Le peuple au suffrage universel direct",
-        "La Chambre des députés seule",
-        "Le Sénat seul"
-      ],
-      "answer": 0,
-      "explain": "Majorité absolue des suffrages du Sénat et de la Chambre réunis en Assemblée nationale.",
-      "level": 1
-    },
-    {
-      "q": "Quelle condition encadre la dissolution de la Chambre en 1875 ?",
-      "choices": [
-        "Un référendum",
-        "L'avis conforme du Sénat",
-        "Le contreseing du président de la Chambre",
-        "Un délai d'un an après les élections"
-      ],
-      "answer": 1,
-      "explain": "Art. 5 de la loi du 25 févr. 1875 : dissolution « sur l'avis conforme du Sénat ».",
-      "level": 1
-    },
-    {
-      "q": "Combien de fois la dissolution a-t-elle été utilisée sous la IIIe République ?",
-      "choices": [
-        "Jamais",
-        "Trois fois",
-        "Une fois",
-        "Une dizaine de fois"
-      ],
-      "answer": 2,
-      "explain": "Une seule fois, le 25 juin 1877, puis elle tombe en désuétude.",
-      "level": 1
-    },
-    {
-      "q": "Que dispose l'art. 3 (alinéa final) de la loi du 25 février 1875 ?",
-      "choices": [
-        "Le Président est responsable devant les Chambres",
-        "Le Président préside le conseil des ministres",
-        "Le Président peut déclarer la guerre seul",
-        "Chacun des actes du Président doit être contresigné par un ministre"
-      ],
-      "answer": 3,
-      "explain": "C'est le contreseing, que Poincaré qualifiera de « phrase ironique ».",
-      "level": 2
-    },
-    {
-      "q": "Dans quel cas le Président est-il responsable selon l'art. 6 de la loi du 25 février 1875 ?",
-      "choices": [
-        "En cas de haute trahison",
-        "En cas de défiance de la Chambre",
-        "En cas de refus du Sénat",
-        "Jamais, en aucun cas"
-      ],
-      "answer": 0,
-      "explain": "Il n'est responsable « que dans le cas de haute trahison » ; les ministres, eux, sont solidairement responsables.",
-      "level": 2
-    },
-    {
-      "q": "Quel acteur n'est PAS prévu par les lois constitutionnelles de 1875 ?",
-      "choices": [
-        "Le Sénat",
-        "Le président du Conseil",
-        "Le président de la République",
-        "Les ministres"
-      ],
-      "answer": 1,
-      "explain": "Le président du Conseil s'impose par la pratique ; les lois parlent seulement de « conseil des ministres ».",
-      "level": 2
-    },
-    {
-      "q": "Combien de sénateurs inamovibles prévoyait la loi du 24 février 1875 ?",
-      "choices": [
-        "25",
-        "50",
-        "75",
-        "100"
-      ],
-      "answer": 2,
-      "explain": "75 inamovibles sur 300 sénateurs, élus par l'Assemblée ; supprimés pour l'avenir en 1884.",
-      "level": 2
-    },
-    {
-      "q": "Comment qualifier le bicamérisme de 1875 ?",
-      "choices": [
-        "Inégalitaire au profit de la Chambre",
-        "Purement consultatif pour le Sénat",
-        "Monocaméral de fait",
-        "Égalitaire, le Sénat pouvant renverser les cabinets"
-      ],
-      "answer": 3,
-      "explain": "Le Sénat légifère à égalité (sauf priorité financière de la Chambre) et renverse des cabinets (Bourgeois 1896, Blum 1937).",
-      "level": 2
-    },
-    {
-      "q": "Qui Mac-Mahon pousse-t-il à la démission le 16 mai 1877 ?",
-      "choices": [
-        "Jules Simon",
-        "Léon Gambetta",
-        "Le duc de Broglie",
-        "Jules Grévy"
-      ],
-      "answer": 0,
-      "explain": "Par une lettre à Jules Simon ; il nomme ensuite le duc de Broglie, minoritaire.",
-      "level": 1
-    },
-    {
-      "q": "Sur quel fondement Mac-Mahon ajourne-t-il les Chambres le 18 mai 1877 ?",
-      "choices": [
-        "Art. 5 de la loi du 25 févr. 1875",
-        "Art. 2 de la loi du 16 juil. 1875",
-        "Art. 8 de la loi du 24 févr. 1875",
-        "Un décret-loi"
-      ],
-      "answer": 1,
-      "explain": "L'art. 2 de la loi du 16 juil. 1875 permet d'ajourner les Chambres (1 mois maximum, 2 fois par session).",
-      "level": 3
-    },
-    {
-      "q": "Que sont les « 363 » ?",
-      "choices": [
-        "Les députés monarchistes soutenant Mac-Mahon",
-        "Les sénateurs ayant approuvé la dissolution",
-        "Les députés républicains ayant voté la défiance en juin 1877",
-        "Les cabinets de la IIIe République"
-      ],
-      "answer": 2,
-      "explain": "Le 19 juin 1877, la Chambre vote la défiance au cabinet de Broglie (manifeste des 363).",
-      "level": 2
-    },
-    {
-      "q": "Qui prononce « il faudra se soumettre ou se démettre » ?",
-      "choices": [
-        "Grévy au Sénat en 1879",
-        "Mac-Mahon dans son message du 14 déc. 1877",
-        "Thiers devant l'Assemblée en 1873",
-        "Gambetta à Lille, le 15 août 1877"
-      ],
-      "answer": 3,
-      "explain": "Gambetta, discours de Lille du 15 août 1877, pendant la campagne électorale.",
-      "level": 1
-    },
-    {
-      "q": "Quelle lecture de la Constitution défend Mac-Mahon en 1877 ?",
-      "choices": [
-        "Dualiste (orléaniste)",
-        "Moniste",
-        "Présidentielle stricte",
-        "Conventionnelle"
-      ],
-      "answer": 0,
-      "explain": "Il revendique une « responsabilité envers la France » et le « droit constitutionnel » de choisir ses ministres.",
-      "level": 2
-    },
-    {
-      "q": "Comment qualifier juridiquement la crise du 16 mai 1877 ?",
-      "choices": [
-        "Un coup d'État",
-        "Un conflit d'interprétation des lois de 1875, dans la légalité",
-        "Une révision constitutionnelle",
-        "Une violation de l'art. 5 par absence d'avis du Sénat"
-      ],
-      "answer": 1,
-      "explain": "Mac-Mahon reste dans la légalité (ajournement, dissolution avec avis conforme du Sénat) : c'est un conflit d'interprétation.",
-      "level": 3
-    },
-    {
-      "q": "Quelle est la nature de la « Constitution Grévy » ?",
-      "choices": [
-        "Une loi constitutionnelle de 1879",
-        "Une révision de l'art. 5",
-        "Une coutume née d'un message présidentiel",
-        "Une décision du Sénat"
-      ],
-      "answer": 2,
-      "explain": "Une pratique issue du message du 6 févr. 1879 ; le texte de 1875 n'est pas modifié.",
-      "level": 2
-    },
-    {
-      "q": "Que promet Grévy dans son message du 6 février 1879 ?",
-      "choices": [
-        "De dissoudre en cas de crise",
-        "De réviser la Constitution",
-        "De présider le conseil des ministres",
-        "De ne jamais entrer en lutte contre la volonté nationale"
-      ],
-      "answer": 3,
-      "explain": "C'est un renoncement implicite à la dissolution.",
-      "level": 1
-    },
-    {
-      "q": "Selon le message de Mac-Mahon du 14 décembre 1877, la dissolution :",
-      "choices": [
-        "ne saurait être érigée en système de gouvernement",
-        "est un droit absolu du Président",
-        "doit être soumise à référendum",
-        "est supprimée"
-      ],
-      "answer": 0,
-      "explain": "« Un mode de consultation suprême auprès d'un juge sans appel, et ne saurait être érigé en système de gouvernement. »",
-      "level": 2
-    },
-    {
-      "q": "Quelle est la conséquence majeure de la « Constitution Grévy » ?",
-      "choices": [
-        "La révision de 1884",
-        "La désuétude de la dissolution et l'effacement du Président",
-        "La création du président du Conseil par une loi",
-        "La fin du bicamérisme"
-      ],
-      "answer": 1,
-      "explain": "Le régime devient moniste : le Président n'utilise plus ses prérogatives.",
-      "level": 2
-    },
-    {
-      "q": "Pourquoi Poincaré parle-t-il de « phrase ironique » en 1920 ?",
-      "choices": [
-        "Parce que le Président n'a aucun pouvoir dans les textes",
-        "Parce que le Sénat peut annuler les actes présidentiels",
-        "Parce que le contreseing neutralise en pratique les vastes pouvoirs du Président",
-        "Parce que la dissolution est interdite par les textes"
-      ],
-      "answer": 2,
-      "explain": "Aucun acte sans ministre, et ce ministre répond devant les Chambres, pas devant le Président.",
-      "level": 3
-    },
-    {
-      "q": "Que reste-t-il au Président, selon Poincaré (1920) ?",
-      "choices": [
-        "Le pouvoir de dissolution",
-        "La direction de la politique étrangère",
-        "Le pouvoir réglementaire autonome",
-        "Une « autorité morale »"
-      ],
-      "answer": 3,
-      "explain": "Poincaré conclut que le Président garde seulement une « autorité morale » (magistrature d'influence).",
-      "level": 2
-    },
-    {
-      "q": "Quel Président est contraint à la démission en 1924 après la victoire du Cartel des gauches ?",
-      "choices": [
-        "Alexandre Millerand",
-        "Raymond Poincaré",
-        "Gaston Doumergue",
-        "Paul Deschanel"
-      ],
-      "answer": 0,
-      "explain": "Millerand, qui s'était impliqué dans la campagne (discours d'Évreux 1923), subit la « grève des ministères ».",
-      "level": 1
-    },
-    {
-      "q": "Qui a théorisé le « parlementarisme absolu » ?",
-      "choices": [
-        "Maurice Hauriou",
-        "Raymond Carré de Malberg",
-        "Léon Duguit",
-        "Adhémar Esmein"
-      ],
-      "answer": 1,
-      "explain": "Carré de Malberg, La loi, expression de la volonté générale (1931).",
-      "level": 3
-    },
-    {
-      "q": "Quelle est la principale arme parlementaire de l'instabilité ministérielle ?",
-      "choices": [
-        "La motion de censure de l'art. 49",
-        "La question écrite",
-        "L'interpellation",
-        "Le référendum"
-      ],
-      "answer": 2,
-      "explain": "L'interpellation se conclut par un ordre du jour motivé pouvant renverser le cabinet. L'art. 49 est de 1958.",
-      "level": 3
-    },
-    {
-      "q": "Quelle était la durée moyenne approximative des cabinets sous la IIIe République ?",
-      "choices": [
-        "Environ 2 ans",
-        "Environ 4 ans",
-        "Environ 1 mois",
-        "Environ 8 mois"
-      ],
-      "answer": 3,
-      "explain": "Une centaine de cabinets entre 1876 et 1940 (Doc. 7, Lascombe).",
-      "level": 3
-    },
-    {
-      "q": "Quel est le fondement des décrets-lois sous la IIIe République ?",
-      "choices": [
-        "Une loi de pleins pouvoirs habilitant le gouvernement",
-        "L'art. 3 de la loi du 25 févr. 1875",
-        "L'art. 38 de la Constitution",
-        "Un pouvoir réglementaire autonome prévu en 1875"
-      ],
-      "answer": 0,
-      "explain": "Les décrets-lois naissent de la pratique, sur habilitation législative ; l'art. 38 (ordonnances) date de 1958.",
-      "level": 3
-    },
-    {
-      "q": "Que décide la révision du 14 août 1884 ?",
-      "choices": [
-        "L'élection du Président au suffrage universel",
-        "La forme républicaine ne peut faire l'objet d'une révision",
-        "La suppression du Sénat",
-        "La création du contrôle de constitutionnalité"
-      ],
-      "answer": 1,
-      "explain": "Elle met aussi fin aux inamovibles et supprime les prières publiques.",
-      "level": 2
-    },
-    {
-      "q": "Que fait la révision du 21 juin 1879 ?",
-      "choices": [
-        "Elle supprime le droit de dissolution",
-        "Elle crée le président du Conseil",
-        "Elle abroge l'art. 9 : le siège des pouvoirs publics quitte Versailles",
-        "Elle réduit le mandat présidentiel"
-      ],
-      "answer": 2,
-      "explain": "Abrogation de l'art. 9 de la loi du 25 févr. 1875 ; retour des pouvoirs publics à Paris.",
-      "level": 3
-    },
-    {
-      "q": "Quel gouvernement n'a PAS été renversé par le Sénat ?",
-      "choices": [
-        "Le cabinet Bourgeois (1896)",
-        "Le cabinet Blum (1937)",
-        "Aucun : le Sénat ne pouvait renverser de cabinet",
-        "Le cabinet Jules Simon (1877)"
-      ],
-      "answer": 3,
-      "explain": "Jules Simon démissionne sur la lettre de Mac-Mahon. Bourgeois (1896) et Blum (1937) sont tombés devant le Sénat.",
-      "level": 3
-    },
-    {
-      "q": "Qu'accorde la loi constitutionnelle du 10 juillet 1940 ?",
-      "choices": [
-        "« Tous pouvoirs » au gouvernement Pétain pour promulguer une nouvelle constitution",
-        "La dissolution de la Chambre",
-        "Une révision de l'art. 5",
-        "Le rétablissement de la monarchie"
-      ],
-      "answer": 0,
-      "explain": "C'est la fin de fait de la IIIe République.",
-      "level": 1
-    },
-    {
-      "q": "Quelle leçon les constituants de 1958 tirent-ils de la IIIe République ?",
-      "choices": [
-        "Le gouvernement d'assemblée",
-        "Le parlementarisme rationalisé",
-        "La suppression du Parlement",
-        "Le régime présidentiel à l'américaine"
-      ],
-      "answer": 1,
-      "explain": "Encadrer la responsabilité gouvernementale et restaurer l'exécutif face à un Parlement omnipotent.",
-      "level": 2
-    }
-  ],
-  "truefalse": [
-    {
-      "s": "La IIIe République repose sur une constitution unique adoptée en 1875.",
-      "answer": false,
-      "explain": "Ce sont trois lois constitutionnelles (24 févr., 25 févr., 16 juil. 1875)."
-    },
-    {
-      "s": "Les lois constitutionnelles de 1875 ne contiennent pas de déclaration des droits.",
-      "answer": true,
-      "explain": "Texte bref et technique, sans préambule ni droits."
-    },
-    {
-      "s": "L'amendement Wallon a été adopté à une voix d'écart.",
-      "answer": true,
-      "explain": "353 voix contre 352, le 30 janvier 1875."
-    },
-    {
-      "s": "L'Assemblée élue en février 1871 était majoritairement républicaine.",
-      "answer": false,
-      "explain": "Elle était monarchiste et attendait une restauration."
-    },
-    {
-      "s": "Sous la loi Rivet, Thiers est responsable devant l'Assemblée.",
-      "answer": true,
-      "explain": "Gouvernement d'assemblée : le président de la République est responsable devant elle."
-    },
-    {
-      "s": "En 1875, le Président peut dissoudre librement la Chambre des députés.",
-      "answer": false,
-      "explain": "Il lui faut l'avis conforme du Sénat (art. 5, loi du 25 févr. 1875)."
-    },
-    {
-      "s": "La dissolution n'a été utilisée qu'une seule fois sous la IIIe République.",
-      "answer": true,
-      "explain": "En 1877 ; elle tombe ensuite en désuétude."
-    },
-    {
-      "s": "La « Constitution Grévy » est une loi constitutionnelle de 1879.",
-      "answer": false,
-      "explain": "C'est une coutume née du message du 6 févr. 1879 ; le texte de 1875 n'est pas modifié."
-    },
-    {
-      "s": "Le président du Conseil est expressément prévu par les lois de 1875.",
-      "answer": false,
-      "explain": "Il s'impose par la pratique ; les lois parlent seulement de « conseil des ministres »."
-    },
-    {
-      "s": "Chaque acte du président de la République doit être contresigné par un ministre.",
-      "answer": true,
-      "explain": "Art. 3, alinéa final, de la loi du 25 févr. 1875."
-    },
-    {
-      "s": "Le Président de la IIIe République n'est responsable qu'en cas de haute trahison.",
-      "answer": true,
-      "explain": "Art. 6 de la loi du 25 févr. 1875."
-    },
-    {
-      "s": "La crise du 16 mai 1877 est un coup d'État de Mac-Mahon.",
-      "answer": false,
-      "explain": "Il reste dans la légalité (ajournement, dissolution avec avis du Sénat) : c'est un conflit d'interprétation."
-    },
-    {
-      "s": "Mac-Mahon défend en 1877 une lecture dualiste du régime parlementaire.",
-      "answer": true,
-      "explain": "Il invoque une « responsabilité envers la France » et le droit de choisir ses ministres."
-    },
-    {
-      "s": "« Se soumettre ou se démettre » est une formule de Jules Grévy.",
-      "answer": false,
-      "explain": "C'est Gambetta, à Lille, le 15 août 1877."
-    },
-    {
-      "s": "Sous la IIIe République, seule la Chambre des députés pouvait renverser un gouvernement.",
-      "answer": false,
-      "explain": "Le Sénat aussi (Bourgeois 1896, Blum 1937) : bicamérisme égalitaire."
-    },
-    {
-      "s": "Les décrets-lois étaient prévus par les lois constitutionnelles de 1875.",
-      "answer": false,
-      "explain": "Ils naissent de la pratique, sur habilitation par des lois de pleins pouvoirs."
-    },
-    {
-      "s": "Depuis la révision de 1884, la forme républicaine du gouvernement ne peut faire l'objet d'une révision.",
-      "answer": true,
-      "explain": "Loi constitutionnelle du 14 août 1884."
-    },
-    {
-      "s": "Le Président de 1875 est élu au suffrage universel direct.",
-      "answer": false,
-      "explain": "Il est élu par les deux Chambres réunies en Assemblée nationale."
-    },
-    {
-      "s": "Millerand a dû démissionner en 1924 après la victoire du Cartel des gauches.",
-      "answer": true,
-      "explain": "Message de démission du 11 juin 1924 ; la majorité refuse de gouverner avec lui."
-    },
-    {
-      "s": "L'expression « parlementarisme absolu » est de Carré de Malberg.",
-      "answer": true,
-      "explain": "La loi, expression de la volonté générale (1931)."
-    },
-    {
-      "s": "Le Sénat de 1875 comprenait des sénateurs inamovibles.",
-      "answer": true,
-      "explain": "75 sur 300, élus par l'Assemblée ; supprimés pour l'avenir en 1884."
-    },
-    {
-      "s": "Pour Poincaré (1920), le contreseing renforce l'autorité réelle du Président.",
-      "answer": false,
-      "explain": "Il parle d'une « phrase ironique » : le contreseing neutralise ses pouvoirs, il ne reste qu'une « autorité morale »."
-    },
-    {
-      "s": "La loi Rivet date du 31 août 1971.",
-      "answer": false,
-      "explain": "Coquille du fascicule : il faut lire 1871."
-    },
-    {
-      "s": "Le 10 juillet 1940, l'Assemblée nationale donne tous pouvoirs au gouvernement Pétain pour promulguer une nouvelle constitution.",
-      "answer": true,
-      "explain": "Fin de fait de la IIIe République."
-    }
-  ],
-  "timeline": [
-    {
-      "year": 1870.67,
-      "label": "4 sept. 1870",
-      "event": "Proclamation de la République après Sedan"
-    },
-    {
-      "year": 1871.13,
-      "label": "17 févr. 1871",
-      "event": "Thiers devient « chef du pouvoir exécutif »"
-    },
-    {
-      "year": 1871.66,
-      "label": "31 août 1871",
-      "event": "Loi Rivet : Thiers président de la République, responsable devant l'Assemblée"
-    },
-    {
-      "year": 1873.2,
-      "label": "13 mars 1873",
-      "event": "Loi de Broglie : le Président communique par messages"
-    },
-    {
-      "year": 1873.88,
-      "label": "20 nov. 1873",
-      "event": "Loi du septennat de Mac-Mahon"
-    },
-    {
-      "year": 1875.08,
-      "label": "30 janv. 1875",
-      "event": "Amendement Wallon (353 voix contre 352)"
-    },
-    {
-      "year": 1875.15,
-      "label": "24-25 févr. et 16 juil. 1875",
-      "event": "Les trois lois constitutionnelles"
-    },
-    {
-      "year": 1877.37,
-      "label": "16 mai 1877",
-      "event": "Lettre de Mac-Mahon à Jules Simon : début de la crise"
-    },
-    {
-      "year": 1877.48,
-      "label": "25 juin 1877",
-      "event": "Dissolution de la Chambre avec l'avis conforme du Sénat"
-    },
-    {
-      "year": 1877.95,
-      "label": "14 déc. 1877",
-      "event": "Message de soumission de Mac-Mahon"
-    },
-    {
-      "year": 1879.08,
-      "label": "30 janv. 1879",
-      "event": "Démission de Mac-Mahon ; élection de Jules Grévy"
-    },
-    {
-      "year": 1879.1,
-      "label": "6 févr. 1879",
-      "event": "Message de Grévy : naissance de la « Constitution Grévy »"
-    },
-    {
-      "year": 1884.62,
-      "label": "14 août 1884",
-      "event": "Révision : forme républicaine intangible, fin des inamovibles"
-    },
-    {
-      "year": 1924.45,
-      "label": "juin 1924",
-      "event": "Démission forcée de Millerand après la victoire du Cartel"
-    },
-    {
-      "year": 1940.52,
-      "label": "10 juil. 1940",
-      "event": "Pleins pouvoirs constituants au gouvernement Pétain"
-    }
-  ],
-  "match": [
-    {
-      "left": "Loi Rivet (1871)",
-      "right": "Thiers président de la République, responsable devant l'Assemblée"
-    },
-    {
-      "left": "Loi de Broglie (1873)",
-      "right": "Président écarté de la tribune : le « cérémonial chinois »"
-    },
-    {
-      "left": "Amendement Wallon",
-      "right": "Présidence élue pour 7 ans, adoptée à une voix d'écart"
-    },
-    {
-      "left": "Art. 5, loi du 25 févr. 1875",
-      "right": "Dissolution sur l'avis conforme du Sénat"
-    },
-    {
-      "left": "Art. 6, loi du 25 févr. 1875",
-      "right": "Ministres solidairement responsables devant les Chambres"
-    },
-    {
-      "left": "Contreseing",
-      "right": "Signature ministérielle de chaque acte du Président"
-    },
-    {
-      "left": "Mac-Mahon",
-      "right": "« J'ai une responsabilité envers la France »"
-    },
-    {
-      "left": "Gambetta",
-      "right": "« Se soumettre ou se démettre »"
-    },
-    {
-      "left": "Jules Grévy",
-      "right": "Ne « jamais entrer en lutte contre la volonté nationale »"
-    },
-    {
-      "left": "Raymond Poincaré",
-      "right": "Le contreseing, « cette phrase ironique »"
-    },
-    {
-      "left": "Alexandre Millerand",
-      "right": "Discours d'Évreux pour un exécutif plus fort (1923)"
-    },
-    {
-      "left": "Carré de Malberg",
-      "right": "Théorie du parlementarisme absolu (1931)"
-    },
-    {
-      "left": "Décrets-lois",
-      "right": "Décrets modifiant des lois sur habilitation de pleins pouvoirs"
-    },
-    {
-      "left": "Régime dualiste",
-      "right": "Gouvernement responsable devant le chef de l'État et les Chambres"
-    }
-  ],
-  "quotes": [
-    {
-      "before": "si je ne suis pas responsable comme vous envers le parlement, j'ai une responsabilité envers ",
-      "answer": "la France",
-      "after": ".",
-      "author": "Mac-Mahon, lettre à Jules Simon (16 mai 1877)",
-      "distractors": [
-        "le Sénat",
-        "le peuple",
-        "la Nation"
-      ]
-    },
-    {
-      "before": "la prépondérance du pouvoir parlementaire, s'exerçant par la ",
-      "answer": "responsabilité ministérielle",
-      "after": ", est la première condition du gouvernement du pays par le pays.",
-      "author": "Ordre du jour présenté par Gambetta (17 mai 1877)",
-      "distractors": [
-        "souveraineté nationale",
-        "volonté présidentielle",
-        "dissolution"
-      ]
-    },
-    {
-      "before": "nous venons vous conjurer de rentrer dans la ",
-      "answer": "vérité constitutionnelle",
-      "after": ".",
-      "author": "Gambetta à la Chambre (17 mai 1877)",
-      "distractors": [
-        "légalité républicaine",
-        "tradition parlementaire",
-        "volonté nationale"
-      ]
-    },
-    {
-      "before": "J'ai donc dû choisir, et c'était mon ",
-      "answer": "droit constitutionnel",
-      "after": ", des conseillers qui pensent comme moi.",
-      "author": "Mac-Mahon, message du 18 mai 1877",
-      "distractors": [
-        "devoir patriotique",
-        "pouvoir souverain",
-        "privilège présidentiel"
-      ]
-    },
-    {
-      "before": "Quand la France aura fait entendre sa voix souveraine, croyez-le bien, Messieurs, il faudra se soumettre ou se ",
-      "answer": "démettre",
-      "after": ".",
-      "author": "Gambetta, discours de Lille (15 août 1877)",
-      "distractors": [
-        "retirer",
-        "résigner",
-        "taire"
-      ]
-    },
-    {
-      "before": "L'exercice du droit de dissolution n'est, en effet, qu'un mode de consultation suprême auprès d'un juge sans appel, et ne saurait être érigé en système de ",
-      "answer": "gouvernement",
-      "after": ".",
-      "author": "Mac-Mahon, message du 14 déc. 1877",
-      "distractors": [
-        "législation",
-        "représentation",
-        "révision"
-      ]
-    },
-    {
-      "before": "Soumis avec sincérité à la grande loi du régime parlementaire, je n'entrerai jamais en lutte contre la ",
-      "answer": "volonté nationale",
-      "after": ", exprimée par ses organes constitutionnels.",
-      "author": "Jules Grévy, message au Sénat (6 févr. 1879)",
-      "distractors": [
-        "souveraineté populaire",
-        "majorité parlementaire",
-        "représentation nationale"
-      ]
-    },
-    {
-      "before": "on n'a pas vu jusqu'ici le char des Etats modernes conduit à la fois par deux ",
-      "answer": "cochers",
-      "after": ".",
-      "author": "Raymond Poincaré, lettre au Temps (1920)",
-      "distractors": [
-        "chevaux",
-        "présidents",
-        "maîtres"
-      ]
-    },
-    {
-      "before": "La Constitution, les lois et les mœurs ont fait au ",
-      "answer": "Parlement",
-      "after": " une part trop large.",
-      "author": "Alexandre Millerand, discours d'Évreux (1923)",
-      "distractors": [
-        "Sénat",
-        "Président",
-        "Gouvernement"
-      ]
-    },
-    {
-      "before": "l'indépendance des ministres est la condition de leur ",
-      "answer": "responsabilité",
-      "after": ".",
-      "author": "Mac-Mahon, message du 14 déc. 1877",
-      "distractors": [
-        "autorité",
-        "stabilité",
-        "légitimité"
-      ]
-    }
-  ],
-  "cases": [
-    {
-      "situation": "En 1877, un étudiant affirme que Mac-Mahon a violé les lois de 1875 en renvoyant Jules Simon puis en dissolvant la Chambre. Qu'en pensez-vous ?",
-      "answer": "L'affirmation est inexacte. Mac-Mahon agit dans la légalité : l'ajournement repose sur l'art. 2 de la loi du 16 juil. 1875 et la dissolution sur l'art. 5 de la loi du 25 févr. 1875, avec l'avis conforme du Sénat. Sa lecture dualiste (gouvernement responsable aussi devant le chef de l'État) est juridiquement défendable. La crise est un conflit d'interprétation, tranché par le suffrage universel au profit de la lecture parlementaire de Gambetta."
-    },
-    {
-      "situation": "Comment un régime conçu pour un Président fort est-il devenu, sans révision de son texte, un régime de souveraineté parlementaire ?",
-      "answer": "Par la coutume. Après la crise du 16 mai et la victoire républicaine, Mac-Mahon se soumet puis se démet. Grévy promet en 1879 de ne « jamais entrer en lutte contre la volonté nationale » : c'est la « Constitution Grévy ». La dissolution, discréditée, tombe en désuétude ; le contreseing transfère le pouvoir réel aux ministres et au président du Conseil. Le texte de 1875 reste intact, mais la pratique devient moniste puis absolue."
-    },
-    {
-      "situation": "Le président Poincaré déclare en 1920 que ses pouvoirs sont « immenses » mais qu'il n'a qu'une « autorité morale ». Expliquez ce paradoxe.",
-      "answer": "Sur le papier, les art. 3 et 5 de la loi du 25 févr. 1875 lui donnent initiative des lois, nominations, force armée, dissolution. Mais chaque acte doit être contresigné par un ministre (« cette phrase ironique »), et ce ministre répond devant les Chambres, non devant le Président, irresponsable. Le pouvoir réel passe au président du Conseil ; le Président garde une magistrature d'influence."
-    },
-    {
-      "situation": "Pourquoi les gouvernements de la IIIe République sont-ils si instables ? Citez les mécanismes en cause.",
-      "answer": "Le Parlement est sans contrepoids : la dissolution n'est plus utilisée après 1877, il n'y a pas de contrôle de constitutionnalité. Les cabinets tombent par interpellations, questions de confiance, devant la Chambre mais aussi devant le Sénat (Bourgeois 1896, Blum 1937). Sans fait majoritaire ni discipline de parti, les majorités de concentration sont fluctuantes : une centaine de cabinets, environ 8 mois en moyenne (Doc. 7)."
-    },
-    {
-      "situation": "En 1924, le président Millerand, qui s'est engagé dans la campagne électorale, doit démissionner. Qu'enseigne cet épisode sur le régime ?",
-      "answer": "Il confirme que le Président ne peut pas s'opposer à la majorité parlementaire. Après le discours d'Évreux (1923) réclamant un exécutif plus fort et une révision, la victoire du Cartel des gauches entraîne une « grève des ministères » : aucun président du Conseil n'accepte de gouverner avec lui, faute de contreseing possible. Il démissionne en juin 1924, consacrant l'effacement présidentiel né en 1877-1879."
-    },
-    {
-      "situation": "Qu'est-ce qu'un décret-loi et que révèle sa généralisation dans l'entre-deux-guerres ?",
-      "answer": "C'est un décret pris sur habilitation par une loi de pleins pouvoirs, qui peut modifier des lois dans un domaine et pour un temps donnés (Poincaré 1924 et 1926, Doumergue 1934, Laval 1935, Daladier 1938). Absent des lois de 1875, il naît de la pratique et contourne l'interdiction de déléguer la loi. Il révèle l'impuissance d'un Parlement trop puissant, qui finit par se démettre le 10 juillet 1940 ; la Ve en fera les ordonnances de l'art. 38."
-    }
-  ]
+ "id": "s8",
+ "num": "8",
+ "title": "La Troisième République (1870/1875-1940)",
+ "theme": "Histoire constitutionnelle : la IIIe République",
+ "essentials": [
+  "Une Assemblée **monarchiste** élue en 1871 organise un **provisoire** (Thiers, loi Rivet, loi de Broglie, septennat) qui devient définitif faute de restauration.",
+  "L'**amendement Wallon** (30 janv. 1875, adopté à **une voix**, 353 contre 352) institue un « président de la République » élu pour 7 ans, rééligible : la République entre dans les textes.",
+  "Il n'y a pas de « Constitution de 1875 » unique mais **trois lois constitutionnelles** (24 févr., 25 févr., 16 juil. 1875), brèves, techniques, **sans déclaration des droits** : un **compromis orléaniste**.",
+  "Sur le papier, le régime est **parlementaire dualiste** : Président fort (initiative, nominations, traités, ajournement, **dissolution sur avis conforme du Sénat**), **bicamérisme égalitaire**.",
+  "Mécanismes parlementaires : **responsabilité solidaire des ministres** devant les Chambres (art. 6), **irresponsabilité** du Président sauf haute trahison et **contreseing** de tous ses actes (art. 3).",
+  "La **crise du 16 mai 1877** oppose la lecture dualiste de **Mac-Mahon** (« responsabilité envers la France ») à la « vérité constitutionnelle » de **Gambetta** (prépondérance parlementaire).",
+  "Après la **dissolution** (25 juin 1877) et la victoire républicaine d'octobre, Mac-Mahon « se soumet » (14 déc. 1877) puis « se démet » (30 janv. 1879).",
+  "La **« Constitution Grévy »** (message du 6 févr. 1879) est une **coutume** : le Président renonce à « entrer en lutte contre la volonté nationale » ; la dissolution tombe en **désuétude**.",
+  "Le régime devient **moniste** puis **parlementarisme absolu** (Carré de Malberg) : le pouvoir passe au **président du Conseil**, absent des lois de 1875.",
+  "Conséquence : **instabilité ministérielle** (une centaine de cabinets, environ 8 mois en moyenne), renversés par la Chambre mais aussi par le **Sénat**.",
+  "Les tentatives de réforme échouent : discours d'**Évreux** de **Millerand** (1923) puis sa **démission forcée** (1924) ; le Parlement recourt aux **décrets-lois**.",
+  "Le **10 juillet 1940**, l'Assemblée nationale donne les pleins pouvoirs constituants à **Pétain** : fin de fait du régime ; 1958 en tirera le **parlementarisme rationalisé**."
+ ],
+ "flashcards": [
+  {
+   "front": "4 septembre 1870",
+   "back": "Proclamation de la République après la défaite de Sedan.",
+   "tag": "date"
+  },
+  {
+   "front": "8 février 1871",
+   "back": "Élection d'une Assemblée nationale à majorité monarchiste.",
+   "tag": "date"
+  },
+  {
+   "front": "Décret du 17 février 1871",
+   "back": "Thiers est nommé « chef du pouvoir exécutif » de la République française.",
+   "tag": "date"
+  },
+  {
+   "front": "Loi Rivet (31 août 1871)",
+   "back": "Thiers prend le titre de président de la République et reste responsable devant l'Assemblée (gouvernement d'assemblée).",
+   "tag": "date"
+  },
+  {
+   "front": "Loi de Broglie (13 mars 1873)",
+   "back": "Le Président communique par messages ; les interpellations ne visent que les ministres. Thiers est écarté de la tribune (« cérémonial chinois »).",
+   "tag": "date"
+  },
+  {
+   "front": "Loi du septennat (20 nov. 1873)",
+   "back": "Mac-Mahon, élu le 24 mai 1873, reçoit le pouvoir exécutif pour 7 ans, pour « garder la place » au roi.",
+   "tag": "date"
+  },
+  {
+   "front": "Amendement Wallon",
+   "back": "30 janv. 1875, adopté à une voix (353 contre 352) : le président de la République est élu par les Chambres réunies pour 7 ans, rééligible. La présidence devient une institution détachée de Mac-Mahon.",
+   "tag": "date"
+  },
+  {
+   "front": "Lois constitutionnelles de 1875",
+   "back": "Trois lois : 24 févr. (Sénat), 25 févr. (organisation des pouvoirs publics), 16 juil. (rapports des pouvoirs publics). Texte bref, sans préambule ni droits.",
+   "tag": "notion"
+  },
+  {
+   "front": "Art. 3, loi du 25 févr. 1875 (alinéa final)",
+   "back": "« Chacun des actes du président de la République doit être contresigné par un ministre. »",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 5, loi du 25 févr. 1875",
+   "back": "Le Président peut dissoudre la Chambre des députés « sur l'avis conforme du Sénat » ; élections dans les 3 mois (2 mois depuis 1884).",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 6, loi du 25 févr. 1875",
+   "back": "Ministres « solidairement responsables devant les chambres » de la politique générale ; le Président n'est responsable que dans le cas de haute trahison.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 2, loi du 25 févr. 1875",
+   "back": "Président élu à la majorité absolue par le Sénat et la Chambre réunis en Assemblée nationale, pour 7 ans, rééligible.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 2, loi du 16 juil. 1875",
+   "back": "Le Président peut ajourner les Chambres (1 mois maximum, 2 fois par session). Base de l'ajournement du 18 mai 1877.",
+   "tag": "article"
+  },
+  {
+   "front": "Sénat de 1875 (loi du 24 févr.)",
+   "back": "300 sénateurs dont 75 inamovibles élus par l'Assemblée ; élection indirecte, à dominante rurale (« Grand conseil des communes de France ») ; légifère à égalité avec la Chambre.",
+   "tag": "régime"
+  },
+  {
+   "front": "Régime parlementaire dualiste (orléaniste)",
+   "back": "Le gouvernement est doublement responsable : devant le chef de l'État et devant les Chambres. Lecture de Mac-Mahon en 1877.",
+   "tag": "régime"
+  },
+  {
+   "front": "Régime parlementaire moniste",
+   "back": "Le gouvernement n'est responsable que devant le Parlement ; le chef de l'État est réduit à un rôle symbolique. Pratique après 1877-1879.",
+   "tag": "régime"
+  },
+  {
+   "front": "Crise du 16 mai 1877",
+   "back": "Mac-Mahon pousse Jules Simon à démissionner, nomme le duc de Broglie, ajourne puis dissout la Chambre. Les républicains gagnent : il se soumet puis se démet.",
+   "tag": "notion"
+  },
+  {
+   "front": "Les « 363 »",
+   "back": "Députés républicains qui votent la défiance au cabinet de Broglie le 19 juin 1877 (manifeste des 363).",
+   "tag": "notion"
+  },
+  {
+   "front": "Gambetta",
+   "back": "Chef républicain : oppose à Mac-Mahon la « vérité constitutionnelle » et la « prépondérance du pouvoir parlementaire » ; à Lille, « se soumettre ou se démettre ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "« Constitution Grévy »",
+   "back": "Coutume née du message de Grévy du 6 févr. 1879 : le Président renonce à dissoudre et à intervenir politiquement. Le texte de 1875 n'est pas modifié.",
+   "tag": "notion"
+  },
+  {
+   "front": "Contreseing",
+   "back": "Signature d'un ministre sur chaque acte du Président ; contrepartie de son irresponsabilité. Il transfère le pouvoir réel aux ministres.",
+   "tag": "notion"
+  },
+  {
+   "front": "Président du Conseil",
+   "back": "Non prévu par les lois de 1875 (seul le « conseil des ministres » y figure) ; il s'impose par la pratique comme véritable chef du gouvernement.",
+   "tag": "notion"
+  },
+  {
+   "front": "Poincaré, lettre au Temps (1920)",
+   "back": "Les pouvoirs du Président sont immenses sur le papier mais neutralisés par le contreseing (« cette phrase ironique ») : il ne lui reste qu'une « autorité morale ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "Millerand, discours d'Évreux (14 oct. 1923)",
+   "back": "Plaide pour un exécutif plus fort et une révision ; après la victoire du Cartel des gauches, il est contraint de démissionner (juin 1924).",
+   "tag": "auteur"
+  },
+  {
+   "front": "Parlementarisme absolu",
+   "back": "Expression de Carré de Malberg (1931) : souveraineté parlementaire sans contrepoids, ni dissolution ni contrôle de constitutionnalité.",
+   "tag": "régime"
+  },
+  {
+   "front": "Interpellation",
+   "back": "Procédure par laquelle un parlementaire met en cause un ministre ; elle se conclut par un ordre du jour motivé et peut renverser le cabinet.",
+   "tag": "notion"
+  },
+  {
+   "front": "Décrets-lois",
+   "back": "Décrets pris sur habilitation par une loi de pleins pouvoirs, pouvant modifier des lois (1924, 1926, 1934, 1935, 1938). Nés de la pratique ; ancêtres des ordonnances de l'art. 38 C. 1958.",
+   "tag": "notion"
+  },
+  {
+   "front": "Révision du 14 août 1884",
+   "back": "La forme républicaine ne peut faire l'objet d'une révision ; fin des sénateurs inamovibles ; suppression des prières publiques.",
+   "tag": "date"
+  },
+  {
+   "front": "Loi constitutionnelle du 10 juillet 1940",
+   "back": "L'Assemblée nationale donne « tous pouvoirs » au gouvernement Pétain pour promulguer une nouvelle constitution : fin de fait de la IIIe République.",
+   "tag": "date"
+  },
+  {
+   "front": "Combien de dissolutions sous la IIIe République ?",
+   "back": "Une seule : celle de 1877 (25 juin), avec l'avis conforme du Sénat.",
+   "tag": "notion"
+  },
+  {
+   "front": "24 mai 1873",
+   "back": "Chute de Thiers, renversé par l'Assemblée monarchiste ; élection du maréchal de Mac-Mahon.",
+   "tag": "date"
+  },
+  {
+   "front": "Pourquoi la restauration monarchique échoue-t-elle en 1873 ?",
+   "back": "Le comte de Chambord refuse le drapeau tricolore : l'Assemblée organise un provisoire (septennat) pour « garder la place » au roi.",
+   "tag": "notion"
+  },
+  {
+   "front": "Art. 1, loi du 25 févr. 1875",
+   "back": "Bicamérisme : le pouvoir législatif s'exerce par la Chambre des députés (élue au suffrage universel) et le Sénat.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 3, loi du 25 févr. 1875 (pouvoirs)",
+   "back": "Le Président a l'initiative des lois avec les Chambres, promulgue, a le droit de grâce, dispose de la force armée, nomme aux emplois civils et militaires.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 8, loi du 25 févr. 1875",
+   "back": "Révision : délibérations séparées des deux Chambres, puis réunion en Assemblée nationale qui statue à la majorité absolue. Depuis 1884, la forme républicaine ne peut être révisée.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 4 et 8, loi du 24 févr. 1875",
+   "back": "Sénateurs élus au suffrage indirect (députés, conseillers généraux et d'arrondissement, délégués municipaux) ; le Sénat légifère à égalité, sauf priorité de la Chambre pour les lois de finances.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 6, loi du 16 juil. 1875",
+   "back": "Le Président communique avec les Chambres par des messages lus à la tribune par un ministre.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 7, loi du 16 juil. 1875",
+   "back": "Promulgation des lois dans le mois ; le Président peut demander, par un message motivé, une nouvelle délibération.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 8-9, loi du 16 juil. 1875",
+   "back": "Le Président négocie et ratifie les traités ; il ne peut déclarer la guerre sans l'assentiment préalable des deux Chambres.",
+   "tag": "article"
+  },
+  {
+   "front": "Art. 12, loi du 16 juil. 1875",
+   "back": "Le Président ne peut être mis en accusation que par la Chambre des députés et jugé que par le Sénat.",
+   "tag": "article"
+  },
+  {
+   "front": "Élections des 14 et 28 octobre 1877",
+   "back": "Après la dissolution, victoire des républicains : Mac-Mahon doit se soumettre (message du 14 déc. 1877).",
+   "tag": "date"
+  },
+  {
+   "front": "Révision du 21 juin 1879",
+   "back": "Abrogation de l'art. 9 de la loi du 25 févr. 1875 : le siège des pouvoirs publics quitte Versailles pour Paris.",
+   "tag": "date"
+  },
+  {
+   "front": "Révision du 10 août 1926",
+   "back": "La caisse autonome d'amortissement (gestion des bons de la défense nationale et amortissement de la dette) reçoit valeur constitutionnelle.",
+   "tag": "date"
+  },
+  {
+   "front": "Doc. 4 : message de Grévy (6 févr. 1879)",
+   "back": "Message au Sénat, lu par Waddington (président du Conseil) conformément à l'art. 6 de la loi du 16 juil. 1875 : « Constitution Grévy ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "« Dualité des présidences » (Poincaré, 1920)",
+   "back": "La distinction chef de l'État / président du Conseil a investi le second d'une partie des prérogatives que la Constitution réservait au premier.",
+   "tag": "notion"
+  },
+  {
+   "front": "Michel Lascombe (Doc. 7)",
+   "back": "Tableau des gouvernements de 1876 à 1940 et des causes de leur chute (questions de confiance, interpellations, refus du Sénat, démissions) ; dernière ligne : Pétain, 10/07/40.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Instabilité ministérielle : pourquoi relative ?",
+   "back": "Majorités de « concentration » fluctuantes, sans fait majoritaire ni discipline de parti ; mais stabilité réelle du personnel politique et de l'administration (« valse des portefeuilles »).",
+   "tag": "régime"
+  },
+  {
+   "front": "Magistrature d'influence",
+   "back": "Ce qui reste au Président après 1879 : une « autorité morale » sans pouvoir propre (cas de Poincaré pendant la guerre).",
+   "tag": "notion"
+  },
+  {
+   "front": "Projet Doumergue (1934)",
+   "back": "Tentative de réforme de l'État pour renforcer l'exécutif après Millerand : échec.",
+   "tag": "date"
+  },
+  {
+   "front": "Compromis orléaniste de 1875",
+   "back": "Accord entre monarchistes et républicains modérés : un Président fort de type « monarque républicain » ; le régime durera 65 ans (record jusqu'à la Ve).",
+   "tag": "régime"
+  }
+ ],
+ "qcm": [
+  {
+   "q": "Combien de lois constitutionnelles composent la « Constitution » de 1875 ?",
+   "choices": [
+    "Trois",
+    "Une seule",
+    "Deux",
+    "Quatre"
+   ],
+   "answer": 0,
+   "explain": "Trois lois : 24 févr., 25 févr. et 16 juil. 1875. Il n'existe pas de texte unique.",
+   "level": 1
+  },
+  {
+   "q": "Quelle était la majorité de l'Assemblée nationale élue le 8 février 1871 ?",
+   "choices": [
+    "Républicaine radicale",
+    "Monarchiste",
+    "Bonapartiste",
+    "Socialiste"
+   ],
+   "answer": 1,
+   "explain": "L'Assemblée était monarchiste et attendait une restauration, d'où l'organisation d'un provisoire.",
+   "level": 1
+  },
+  {
+   "q": "Quel titre reçoit Thiers par le décret du 17 février 1871 ?",
+   "choices": [
+    "Président de la République",
+    "Président du Conseil",
+    "Chef du pouvoir exécutif",
+    "Lieutenant général du royaume"
+   ],
+   "answer": 2,
+   "explain": "Il devient « chef du pouvoir exécutif » ; le titre de président de la République vient avec la loi Rivet.",
+   "level": 2
+  },
+  {
+   "q": "Quelle loi donne à Thiers le titre de président de la République ?",
+   "choices": [
+    "La loi de Broglie",
+    "La loi du septennat",
+    "L'amendement Wallon",
+    "La loi Rivet"
+   ],
+   "answer": 3,
+   "explain": "La loi Rivet du 31 août 1871 ; Thiers reste responsable devant l'Assemblée.",
+   "level": 1
+  },
+  {
+   "q": "Que prévoit la loi de Broglie du 13 mars 1873 ?",
+   "choices": [
+    "Le Président communique par messages et les interpellations ne visent que les ministres",
+    "L'élection du Président pour 7 ans",
+    "La création du Sénat",
+    "La responsabilité du Président devant le Sénat"
+   ],
+   "answer": 0,
+   "explain": "Elle écarte Thiers de la tribune par un « cérémonial chinois ».",
+   "level": 2
+  },
+  {
+   "q": "À quelle majorité l'amendement Wallon a-t-il été adopté ?",
+   "choices": [
+    "À l'unanimité",
+    "À une voix d'écart",
+    "À la majorité des deux tiers",
+    "À une large majorité"
+   ],
+   "answer": 1,
+   "explain": "353 voix contre 352, le 30 janvier 1875.",
+   "level": 1
+  },
+  {
+   "q": "Pourquoi l'amendement Wallon est-il décisif ?",
+   "choices": [
+    "Il crée le Sénat",
+    "Il supprime la dissolution",
+    "Il institutionnalise la présidence de la République, détachée de la personne de Mac-Mahon",
+    "Il instaure le suffrage universel"
+   ],
+   "answer": 2,
+   "explain": "Le « président de la République » devient une institution permanente : la République entre dans les textes.",
+   "level": 2
+  },
+  {
+   "q": "Pour combien de temps le Président est-il élu en 1875 ?",
+   "choices": [
+    "4 ans",
+    "5 ans",
+    "10 ans",
+    "7 ans"
+   ],
+   "answer": 3,
+   "explain": "Septennat, rééligible (art. 2 de la loi du 25 févr. 1875).",
+   "level": 1
+  },
+  {
+   "q": "Qui élit le président de la République sous la IIIe République ?",
+   "choices": [
+    "Les deux Chambres réunies en Assemblée nationale",
+    "Le peuple au suffrage universel direct",
+    "La Chambre des députés seule",
+    "Le Sénat seul"
+   ],
+   "answer": 0,
+   "explain": "Majorité absolue des suffrages du Sénat et de la Chambre réunis en Assemblée nationale.",
+   "level": 1
+  },
+  {
+   "q": "Quelle condition encadre la dissolution de la Chambre en 1875 ?",
+   "choices": [
+    "Un référendum",
+    "L'avis conforme du Sénat",
+    "Le contreseing du président de la Chambre",
+    "Un délai d'un an après les élections"
+   ],
+   "answer": 1,
+   "explain": "Art. 5 de la loi du 25 févr. 1875 : dissolution « sur l'avis conforme du Sénat ».",
+   "level": 1
+  },
+  {
+   "q": "Combien de fois la dissolution a-t-elle été utilisée sous la IIIe République ?",
+   "choices": [
+    "Jamais",
+    "Trois fois",
+    "Une fois",
+    "Une dizaine de fois"
+   ],
+   "answer": 2,
+   "explain": "Une seule fois, le 25 juin 1877, puis elle tombe en désuétude.",
+   "level": 1
+  },
+  {
+   "q": "Que dispose l'art. 3 (alinéa final) de la loi du 25 février 1875 ?",
+   "choices": [
+    "Le Président est responsable devant les Chambres",
+    "Le Président préside le conseil des ministres",
+    "Le Président peut déclarer la guerre seul",
+    "Chacun des actes du Président doit être contresigné par un ministre"
+   ],
+   "answer": 3,
+   "explain": "C'est le contreseing, que Poincaré qualifiera de « phrase ironique ».",
+   "level": 2
+  },
+  {
+   "q": "Dans quel cas le Président est-il responsable selon l'art. 6 de la loi du 25 février 1875 ?",
+   "choices": [
+    "En cas de haute trahison",
+    "En cas de défiance de la Chambre",
+    "En cas de refus du Sénat",
+    "Jamais, en aucun cas"
+   ],
+   "answer": 0,
+   "explain": "Il n'est responsable « que dans le cas de haute trahison » ; les ministres, eux, sont solidairement responsables.",
+   "level": 2
+  },
+  {
+   "q": "Quel acteur n'est PAS prévu par les lois constitutionnelles de 1875 ?",
+   "choices": [
+    "Le Sénat",
+    "Le président du Conseil",
+    "Le président de la République",
+    "Les ministres"
+   ],
+   "answer": 1,
+   "explain": "Le président du Conseil s'impose par la pratique ; les lois parlent seulement de « conseil des ministres ».",
+   "level": 2
+  },
+  {
+   "q": "Combien de sénateurs inamovibles prévoyait la loi du 24 février 1875 ?",
+   "choices": [
+    "25",
+    "50",
+    "75",
+    "100"
+   ],
+   "answer": 2,
+   "explain": "75 inamovibles sur 300 sénateurs, élus par l'Assemblée ; supprimés pour l'avenir en 1884.",
+   "level": 2
+  },
+  {
+   "q": "Comment qualifier le bicamérisme de 1875 ?",
+   "choices": [
+    "Inégalitaire au profit de la Chambre",
+    "Purement consultatif pour le Sénat",
+    "Monocaméral de fait",
+    "Égalitaire, le Sénat pouvant renverser les cabinets"
+   ],
+   "answer": 3,
+   "explain": "Le Sénat légifère à égalité (sauf priorité financière de la Chambre) et renverse des cabinets (Bourgeois 1896, Blum 1937).",
+   "level": 2
+  },
+  {
+   "q": "Qui Mac-Mahon pousse-t-il à la démission le 16 mai 1877 ?",
+   "choices": [
+    "Jules Simon",
+    "Léon Gambetta",
+    "Le duc de Broglie",
+    "Jules Grévy"
+   ],
+   "answer": 0,
+   "explain": "Par une lettre à Jules Simon ; il nomme ensuite le duc de Broglie, minoritaire.",
+   "level": 1
+  },
+  {
+   "q": "Sur quel fondement Mac-Mahon ajourne-t-il les Chambres le 18 mai 1877 ?",
+   "choices": [
+    "Art. 5 de la loi du 25 févr. 1875",
+    "Art. 2 de la loi du 16 juil. 1875",
+    "Art. 8 de la loi du 24 févr. 1875",
+    "Un décret-loi"
+   ],
+   "answer": 1,
+   "explain": "L'art. 2 de la loi du 16 juil. 1875 permet d'ajourner les Chambres (1 mois maximum, 2 fois par session).",
+   "level": 3
+  },
+  {
+   "q": "Que sont les « 363 » ?",
+   "choices": [
+    "Les députés monarchistes soutenant Mac-Mahon",
+    "Les sénateurs ayant approuvé la dissolution",
+    "Les députés républicains ayant voté la défiance en juin 1877",
+    "Les cabinets de la IIIe République"
+   ],
+   "answer": 2,
+   "explain": "Le 19 juin 1877, la Chambre vote la défiance au cabinet de Broglie (manifeste des 363).",
+   "level": 2
+  },
+  {
+   "q": "Qui prononce « il faudra se soumettre ou se démettre » ?",
+   "choices": [
+    "Grévy au Sénat en 1879",
+    "Mac-Mahon dans son message du 14 déc. 1877",
+    "Thiers devant l'Assemblée en 1873",
+    "Gambetta à Lille, le 15 août 1877"
+   ],
+   "answer": 3,
+   "explain": "Gambetta, discours de Lille du 15 août 1877, pendant la campagne électorale.",
+   "level": 1
+  },
+  {
+   "q": "Quelle lecture de la Constitution défend Mac-Mahon en 1877 ?",
+   "choices": [
+    "Dualiste (orléaniste)",
+    "Moniste",
+    "Présidentielle stricte",
+    "Conventionnelle"
+   ],
+   "answer": 0,
+   "explain": "Il revendique une « responsabilité envers la France » et le « droit constitutionnel » de choisir ses ministres.",
+   "level": 2
+  },
+  {
+   "q": "Comment qualifier juridiquement la crise du 16 mai 1877 ?",
+   "choices": [
+    "Un coup d'État",
+    "Un conflit d'interprétation des lois de 1875, dans la légalité",
+    "Une révision constitutionnelle",
+    "Une violation de l'art. 5 par absence d'avis du Sénat"
+   ],
+   "answer": 1,
+   "explain": "Mac-Mahon reste dans la légalité (ajournement, dissolution avec avis conforme du Sénat) : c'est un conflit d'interprétation.",
+   "level": 3
+  },
+  {
+   "q": "Quelle est la nature de la « Constitution Grévy » ?",
+   "choices": [
+    "Une loi constitutionnelle de 1879",
+    "Une révision de l'art. 5",
+    "Une coutume née d'un message présidentiel",
+    "Une décision du Sénat"
+   ],
+   "answer": 2,
+   "explain": "Une pratique issue du message du 6 févr. 1879 ; le texte de 1875 n'est pas modifié.",
+   "level": 2
+  },
+  {
+   "q": "Que promet Grévy dans son message du 6 février 1879 ?",
+   "choices": [
+    "De dissoudre en cas de crise",
+    "De réviser la Constitution",
+    "De présider le conseil des ministres",
+    "De ne jamais entrer en lutte contre la volonté nationale"
+   ],
+   "answer": 3,
+   "explain": "C'est un renoncement implicite à la dissolution.",
+   "level": 1
+  },
+  {
+   "q": "Selon le message de Mac-Mahon du 14 décembre 1877, la dissolution :",
+   "choices": [
+    "ne saurait être érigée en système de gouvernement",
+    "est un droit absolu du Président",
+    "doit être soumise à référendum",
+    "est supprimée"
+   ],
+   "answer": 0,
+   "explain": "« Un mode de consultation suprême auprès d'un juge sans appel, et ne saurait être érigé en système de gouvernement. »",
+   "level": 2
+  },
+  {
+   "q": "Quelle est la conséquence majeure de la « Constitution Grévy » ?",
+   "choices": [
+    "La révision de 1884",
+    "La désuétude de la dissolution et l'effacement du Président",
+    "La création du président du Conseil par une loi",
+    "La fin du bicamérisme"
+   ],
+   "answer": 1,
+   "explain": "Le régime devient moniste : le Président n'utilise plus ses prérogatives.",
+   "level": 2
+  },
+  {
+   "q": "Pourquoi Poincaré parle-t-il de « phrase ironique » en 1920 ?",
+   "choices": [
+    "Parce que le Président n'a aucun pouvoir dans les textes",
+    "Parce que le Sénat peut annuler les actes présidentiels",
+    "Parce que le contreseing neutralise en pratique les vastes pouvoirs du Président",
+    "Parce que la dissolution est interdite par les textes"
+   ],
+   "answer": 2,
+   "explain": "Aucun acte sans ministre, et ce ministre répond devant les Chambres, pas devant le Président.",
+   "level": 3
+  },
+  {
+   "q": "Que reste-t-il au Président, selon Poincaré (1920) ?",
+   "choices": [
+    "Le pouvoir de dissolution",
+    "La direction de la politique étrangère",
+    "Le pouvoir réglementaire autonome",
+    "Une « autorité morale »"
+   ],
+   "answer": 3,
+   "explain": "Poincaré conclut que le Président garde seulement une « autorité morale » (magistrature d'influence).",
+   "level": 2
+  },
+  {
+   "q": "Quel Président est contraint à la démission en 1924 après la victoire du Cartel des gauches ?",
+   "choices": [
+    "Alexandre Millerand",
+    "Raymond Poincaré",
+    "Gaston Doumergue",
+    "Paul Deschanel"
+   ],
+   "answer": 0,
+   "explain": "Millerand, qui s'était impliqué dans la campagne (discours d'Évreux 1923), subit la « grève des ministères ».",
+   "level": 1
+  },
+  {
+   "q": "Qui a théorisé le « parlementarisme absolu » ?",
+   "choices": [
+    "Maurice Hauriou",
+    "Raymond Carré de Malberg",
+    "Léon Duguit",
+    "Adhémar Esmein"
+   ],
+   "answer": 1,
+   "explain": "Carré de Malberg, La loi, expression de la volonté générale (1931).",
+   "level": 3
+  },
+  {
+   "q": "Quelle est la principale arme parlementaire de l'instabilité ministérielle ?",
+   "choices": [
+    "La motion de censure de l'art. 49",
+    "La question écrite",
+    "L'interpellation",
+    "Le référendum"
+   ],
+   "answer": 2,
+   "explain": "L'interpellation se conclut par un ordre du jour motivé pouvant renverser le cabinet. L'art. 49 est de 1958.",
+   "level": 3
+  },
+  {
+   "q": "Quelle était la durée moyenne approximative des cabinets sous la IIIe République ?",
+   "choices": [
+    "Environ 2 ans",
+    "Environ 4 ans",
+    "Environ 1 mois",
+    "Environ 8 mois"
+   ],
+   "answer": 3,
+   "explain": "Une centaine de cabinets entre 1876 et 1940 (Doc. 7, Lascombe).",
+   "level": 3
+  },
+  {
+   "q": "Quel est le fondement des décrets-lois sous la IIIe République ?",
+   "choices": [
+    "Une loi de pleins pouvoirs habilitant le gouvernement",
+    "L'art. 3 de la loi du 25 févr. 1875",
+    "L'art. 38 de la Constitution",
+    "Un pouvoir réglementaire autonome prévu en 1875"
+   ],
+   "answer": 0,
+   "explain": "Les décrets-lois naissent de la pratique, sur habilitation législative ; l'art. 38 (ordonnances) date de 1958.",
+   "level": 3
+  },
+  {
+   "q": "Que décide la révision du 14 août 1884 ?",
+   "choices": [
+    "L'élection du Président au suffrage universel",
+    "La forme républicaine ne peut faire l'objet d'une révision",
+    "La suppression du Sénat",
+    "La création du contrôle de constitutionnalité"
+   ],
+   "answer": 1,
+   "explain": "Elle met aussi fin aux inamovibles et supprime les prières publiques.",
+   "level": 2
+  },
+  {
+   "q": "Que fait la révision du 21 juin 1879 ?",
+   "choices": [
+    "Elle supprime le droit de dissolution",
+    "Elle crée le président du Conseil",
+    "Elle abroge l'art. 9 : le siège des pouvoirs publics quitte Versailles",
+    "Elle réduit le mandat présidentiel"
+   ],
+   "answer": 2,
+   "explain": "Abrogation de l'art. 9 de la loi du 25 févr. 1875 ; retour des pouvoirs publics à Paris.",
+   "level": 3
+  },
+  {
+   "q": "Quel gouvernement n'a PAS été renversé par le Sénat ?",
+   "choices": [
+    "Le cabinet Bourgeois (1896)",
+    "Le cabinet Blum (1937)",
+    "Aucun : le Sénat ne pouvait renverser de cabinet",
+    "Le cabinet Jules Simon (1877)"
+   ],
+   "answer": 3,
+   "explain": "Jules Simon démissionne sur la lettre de Mac-Mahon. Bourgeois (1896) et Blum (1937) sont tombés devant le Sénat.",
+   "level": 3
+  },
+  {
+   "q": "Qu'accorde la loi constitutionnelle du 10 juillet 1940 ?",
+   "choices": [
+    "« Tous pouvoirs » au gouvernement Pétain pour promulguer une nouvelle constitution",
+    "La dissolution de la Chambre",
+    "Une révision de l'art. 5",
+    "Le rétablissement de la monarchie"
+   ],
+   "answer": 0,
+   "explain": "C'est la fin de fait de la IIIe République.",
+   "level": 1
+  },
+  {
+   "q": "Quelle leçon les constituants de 1958 tirent-ils de la IIIe République ?",
+   "choices": [
+    "Le gouvernement d'assemblée",
+    "Le parlementarisme rationalisé",
+    "La suppression du Parlement",
+    "Le régime présidentiel à l'américaine"
+   ],
+   "answer": 1,
+   "explain": "Encadrer la responsabilité gouvernementale et restaurer l'exécutif face à un Parlement omnipotent.",
+   "level": 2
+  },
+  {
+   "q": "Quel événement a lieu le 24 mai 1873 ?",
+   "choices": [
+    "La chute de Thiers et l'élection de Mac-Mahon",
+    "Le vote du septennat",
+    "L'adoption de la loi de Broglie",
+    "L'amendement Wallon"
+   ],
+   "answer": 0,
+   "explain": "Thiers est renversé par l'Assemblée ; Mac-Mahon est élu. Le septennat suit le 20 nov. 1873.",
+   "level": 2
+  },
+  {
+   "q": "Pourquoi la restauration monarchique échoue-t-elle en 1873 ?",
+   "choices": [
+    "Le Sénat s'y oppose",
+    "Le comte de Chambord refuse le drapeau tricolore",
+    "Le suffrage universel la rejette par référendum",
+    "Thiers dissout l'Assemblée"
+   ],
+   "answer": 1,
+   "explain": "Chambord refuse le drapeau tricolore : l'Assemblée organise un provisoire pour « garder la place » au roi.",
+   "level": 2
+  },
+  {
+   "q": "Selon l'art. 8 de la loi du 25 févr. 1875, la révision constitutionnelle est adoptée :",
+   "choices": [
+    "par référendum",
+    "par le Sénat seul",
+    "par l'Assemblée nationale (Chambres réunies) à la majorité absolue, après délibérations séparées",
+    "par la Chambre à la majorité des trois cinquièmes"
+   ],
+   "answer": 2,
+   "explain": "Chaque Chambre délibère séparément, puis l'Assemblée nationale statue à la majorité absolue.",
+   "level": 3
+  },
+  {
+   "q": "Comment le Président communique-t-il avec les Chambres (art. 6, loi du 16 juil. 1875) ?",
+   "choices": [
+    "Il prend la parole à la tribune",
+    "Par voie de presse",
+    "Par le président du Sénat",
+    "Par des messages lus à la tribune par un ministre"
+   ],
+   "answer": 3,
+   "explain": "D'où le message de Grévy du 6 févr. 1879 lu par Waddington.",
+   "level": 2
+  },
+  {
+   "q": "Selon l'art. 12 de la loi du 16 juil. 1875, le Président peut être :",
+   "choices": [
+    "mis en accusation par la Chambre et jugé par le Sénat",
+    "renversé par une motion de censure",
+    "révoqué par référendum",
+    "jugé par la Cour de cassation"
+   ],
+   "answer": 0,
+   "explain": "Mise en accusation par la Chambre des députés, jugement par le Sénat (haute trahison).",
+   "level": 3
+  },
+  {
+   "q": "Que peut faire le Président face à une loi votée (art. 7, loi du 16 juil. 1875) ?",
+   "choices": [
+    "Y opposer un veto absolu",
+    "Demander, par un message motivé, une nouvelle délibération",
+    "La soumettre au Conseil constitutionnel",
+    "La soumettre à référendum"
+   ],
+   "answer": 1,
+   "explain": "Il promulgue dans le mois et peut demander une nouvelle délibération ; pas de veto.",
+   "level": 2
+  },
+  {
+   "q": "Pour déclarer la guerre, le Président de 1875 doit :",
+   "choices": [
+    "consulter le Conseil d'État",
+    "obtenir l'avis conforme du Sénat seul",
+    "obtenir l'assentiment préalable des deux Chambres",
+    "décider seul, en chef des armées"
+   ],
+   "answer": 2,
+   "explain": "Art. 9 de la loi du 16 juil. 1875 ; il négocie et ratifie seul les traités (art. 8), sous réserves.",
+   "level": 2
+  },
+  {
+   "q": "Comment sont élus les sénateurs non inamovibles en 1875 ?",
+   "choices": [
+    "Au suffrage universel direct",
+    "Par tirage au sort",
+    "Par le Président",
+    "Au suffrage indirect (députés, conseillers généraux et d'arrondissement, délégués municipaux)"
+   ],
+   "answer": 3,
+   "explain": "Art. 4 de la loi du 24 févr. 1875 : un « Grand conseil des communes de France » à dominante rurale.",
+   "level": 2
+  },
+  {
+   "q": "Quand les républicains remportent-ils les élections après la dissolution de 1877 ?",
+   "choices": [
+    "Les 14 et 28 octobre 1877",
+    "Le 19 juin 1877",
+    "Le 14 décembre 1877",
+    "Le 30 janvier 1879"
+   ],
+   "answer": 0,
+   "explain": "Le 19 juin est le vote des 363 ; le 14 déc. le message de soumission ; le 30 janv. 1879 la démission.",
+   "level": 2
+  },
+  {
+   "q": "Que décide la révision du 10 août 1926 ?",
+   "choices": [
+    "Elle supprime les inamovibles",
+    "Elle donne valeur constitutionnelle à la caisse d'amortissement",
+    "Elle crée les décrets-lois",
+    "Elle rétablit la dissolution libre"
+   ],
+   "answer": 1,
+   "explain": "Contexte de crise financière (Poincaré) : la caisse autonome d'amortissement est constitutionnalisée.",
+   "level": 3
+  },
+  {
+   "q": "Par qui le message de Grévy du 6 février 1879 est-il lu au Sénat ?",
+   "choices": [
+    "Par Grévy lui-même",
+    "Par Gambetta",
+    "Par Waddington, président du Conseil",
+    "Par Jules Simon"
+   ],
+   "answer": 2,
+   "explain": "Le Président ne paraît pas à la tribune : ses messages sont lus par un ministre.",
+   "level": 3
+  },
+  {
+   "q": "Quelle image Poincaré emploie-t-il pour refuser deux chefs de l'exécutif ?",
+   "choices": [
+    "Le navire et ses deux capitaines",
+    "La maison à deux maîtres",
+    "L'horloge à deux aiguilles",
+    "Le char conduit par deux cochers"
+   ],
+   "answer": 3,
+   "explain": "« on n'a pas vu jusqu'ici le char des Etats modernes conduit à la fois par deux cochers ».",
+   "level": 2
+  },
+  {
+   "q": "Que désigne la « dualité des présidences » chez Poincaré (1920) ?",
+   "choices": [
+    "La distinction chef de l'État / président du Conseil, au profit du second",
+    "Le partage entre président de la Chambre et du Sénat",
+    "La coexistence de deux Présidents en 1879",
+    "La double élection du Président"
+   ],
+   "answer": 0,
+   "explain": "Elle a investi le président du Conseil d'une partie des prérogatives réservées au chef de l'État.",
+   "level": 3
+  },
+  {
+   "q": "Quel document du dossier dresse le tableau des gouvernements et des causes de leur chute ?",
+   "choices": [
+    "La lettre de Poincaré au Temps",
+    "Le tableau de Michel Lascombe",
+    "Le discours d'Évreux",
+    "Le message de Grévy"
+   ],
+   "answer": 1,
+   "explain": "Doc. 7 : M. Lascombe, Droit constitutionnel de la Ve République (2009).",
+   "level": 2
+  },
+  {
+   "q": "Quel couple président du Conseil / année correspond à des décrets-lois ?",
+   "choices": [
+    "Gambetta, 1881",
+    "Jules Simon, 1877",
+    "Daladier, 1938",
+    "Waddington, 1879"
+   ],
+   "answer": 2,
+   "explain": "Décrets-lois : 1924 et 1926 (Poincaré), 1934 (Doumergue), 1935 (Laval), 1938 (Daladier).",
+   "level": 3
+  },
+  {
+   "q": "Qu'entend-on par « valse des portefeuilles » ?",
+   "choices": [
+    "Les cabinets tombent mais les mêmes hommes reviennent : stabilité réelle du personnel",
+    "La suppression régulière de ministères",
+    "La nomination de ministres par le Président seul",
+    "La rotation obligatoire des ministres prévue en 1875"
+   ],
+   "answer": 0,
+   "explain": "L'instabilité des cabinets cache une continuité du personnel politique et de l'administration.",
+   "level": 3
+  },
+  {
+   "q": "Qu'advient-il du projet de réforme de l'État de Doumergue en 1934 ?",
+   "choices": [
+    "Il est adopté par l'Assemblée nationale",
+    "Il échoue",
+    "Il crée la Ve République",
+    "Il rétablit la dissolution libre"
+   ],
+   "answer": 1,
+   "explain": "Comme Millerand avant lui, Doumergue échoue à renforcer l'exécutif.",
+   "level": 2
+  },
+  {
+   "q": "Que décide la révision du 14 août 1884 concernant les art. 1 à 7 de la loi du 24 févr. 1875 ?",
+   "choices": [
+    "Ils sont abrogés et le Sénat supprimé",
+    "Ils sont renforcés",
+    "Ils sont déconstitutionnalisés",
+    "Ils deviennent intangibles"
+   ],
+   "answer": 2,
+   "explain": "Ils perdent leur caractère constitutionnel ; les inamovibles disparaissent pour l'avenir.",
+   "level": 3
+  },
+  {
+   "q": "Que fait Millerand dans son message du 11 juin 1924 ?",
+   "choices": [
+    "Il dissout la Chambre",
+    "Il nomme Herriot",
+    "Il propose une révision",
+    "Il annonce sa démission"
+   ],
+   "answer": 3,
+   "explain": "Message de démission lu le 21 juin 1924, après la victoire du Cartel des gauches.",
+   "level": 2
+  }
+ ],
+ "truefalse": [
+  {
+   "s": "La IIIe République repose sur une constitution unique adoptée en 1875.",
+   "answer": false,
+   "explain": "Ce sont trois lois constitutionnelles (24 févr., 25 févr., 16 juil. 1875)."
+  },
+  {
+   "s": "Les lois constitutionnelles de 1875 ne contiennent pas de déclaration des droits.",
+   "answer": true,
+   "explain": "Texte bref et technique, sans préambule ni droits."
+  },
+  {
+   "s": "L'amendement Wallon a été adopté à une voix d'écart.",
+   "answer": true,
+   "explain": "353 voix contre 352, le 30 janvier 1875."
+  },
+  {
+   "s": "L'Assemblée élue en février 1871 était majoritairement républicaine.",
+   "answer": false,
+   "explain": "Elle était monarchiste et attendait une restauration."
+  },
+  {
+   "s": "Sous la loi Rivet, Thiers est responsable devant l'Assemblée.",
+   "answer": true,
+   "explain": "Gouvernement d'assemblée : le président de la République est responsable devant elle."
+  },
+  {
+   "s": "En 1875, le Président peut dissoudre librement la Chambre des députés.",
+   "answer": false,
+   "explain": "Il lui faut l'avis conforme du Sénat (art. 5, loi du 25 févr. 1875)."
+  },
+  {
+   "s": "La dissolution n'a été utilisée qu'une seule fois sous la IIIe République.",
+   "answer": true,
+   "explain": "En 1877 ; elle tombe ensuite en désuétude."
+  },
+  {
+   "s": "La « Constitution Grévy » est une loi constitutionnelle de 1879.",
+   "answer": false,
+   "explain": "C'est une coutume née du message du 6 févr. 1879 ; le texte de 1875 n'est pas modifié."
+  },
+  {
+   "s": "Le président du Conseil est expressément prévu par les lois de 1875.",
+   "answer": false,
+   "explain": "Il s'impose par la pratique ; les lois parlent seulement de « conseil des ministres »."
+  },
+  {
+   "s": "Chaque acte du président de la République doit être contresigné par un ministre.",
+   "answer": true,
+   "explain": "Art. 3, alinéa final, de la loi du 25 févr. 1875."
+  },
+  {
+   "s": "Le Président de la IIIe République n'est responsable qu'en cas de haute trahison.",
+   "answer": true,
+   "explain": "Art. 6 de la loi du 25 févr. 1875."
+  },
+  {
+   "s": "La crise du 16 mai 1877 est un coup d'État de Mac-Mahon.",
+   "answer": false,
+   "explain": "Il reste dans la légalité (ajournement, dissolution avec avis du Sénat) : c'est un conflit d'interprétation."
+  },
+  {
+   "s": "Mac-Mahon défend en 1877 une lecture dualiste du régime parlementaire.",
+   "answer": true,
+   "explain": "Il invoque une « responsabilité envers la France » et le droit de choisir ses ministres."
+  },
+  {
+   "s": "« Se soumettre ou se démettre » est une formule de Jules Grévy.",
+   "answer": false,
+   "explain": "C'est Gambetta, à Lille, le 15 août 1877."
+  },
+  {
+   "s": "Sous la IIIe République, seule la Chambre des députés pouvait renverser un gouvernement.",
+   "answer": false,
+   "explain": "Le Sénat aussi (Bourgeois 1896, Blum 1937) : bicamérisme égalitaire."
+  },
+  {
+   "s": "Les décrets-lois étaient prévus par les lois constitutionnelles de 1875.",
+   "answer": false,
+   "explain": "Ils naissent de la pratique, sur habilitation par des lois de pleins pouvoirs."
+  },
+  {
+   "s": "Depuis la révision de 1884, la forme républicaine du gouvernement ne peut faire l'objet d'une révision.",
+   "answer": true,
+   "explain": "Loi constitutionnelle du 14 août 1884."
+  },
+  {
+   "s": "Le Président de 1875 est élu au suffrage universel direct.",
+   "answer": false,
+   "explain": "Il est élu par les deux Chambres réunies en Assemblée nationale."
+  },
+  {
+   "s": "Millerand a dû démissionner en 1924 après la victoire du Cartel des gauches.",
+   "answer": true,
+   "explain": "Message de démission du 11 juin 1924 ; la majorité refuse de gouverner avec lui."
+  },
+  {
+   "s": "L'expression « parlementarisme absolu » est de Carré de Malberg.",
+   "answer": true,
+   "explain": "La loi, expression de la volonté générale (1931)."
+  },
+  {
+   "s": "Le Sénat de 1875 comprenait des sénateurs inamovibles.",
+   "answer": true,
+   "explain": "75 sur 300, élus par l'Assemblée ; supprimés pour l'avenir en 1884."
+  },
+  {
+   "s": "Pour Poincaré (1920), le contreseing renforce l'autorité réelle du Président.",
+   "answer": false,
+   "explain": "Il parle d'une « phrase ironique » : le contreseing neutralise ses pouvoirs, il ne reste qu'une « autorité morale »."
+  },
+  {
+   "s": "La loi Rivet date du 31 août 1971.",
+   "answer": false,
+   "explain": "Coquille du fascicule : il faut lire 1871."
+  },
+  {
+   "s": "Le 10 juillet 1940, l'Assemblée nationale donne tous pouvoirs au gouvernement Pétain pour promulguer une nouvelle constitution.",
+   "answer": true,
+   "explain": "Fin de fait de la IIIe République."
+  },
+  {
+   "s": "Le Président de 1875 peut déclarer la guerre sans l'accord des Chambres.",
+   "answer": false,
+   "explain": "Il lui faut l'assentiment préalable des deux Chambres (art. 9, loi du 16 juil. 1875)."
+  },
+  {
+   "s": "Le Président de 1875 prend lui-même la parole devant les Chambres.",
+   "answer": false,
+   "explain": "Il communique par messages lus à la tribune par un ministre (art. 6, loi du 16 juil. 1875)."
+  },
+  {
+   "s": "Le Président de 1875 peut demander aux Chambres une nouvelle délibération d'une loi.",
+   "answer": true,
+   "explain": "Art. 7 de la loi du 16 juil. 1875, par un message motivé."
+  },
+  {
+   "s": "Les républicains remportent les élections d'octobre 1877.",
+   "answer": true,
+   "explain": "Élections des 14 et 28 oct. 1877 ; Mac-Mahon se soumet le 14 déc."
+  },
+  {
+   "s": "La révision de 1926 donne valeur constitutionnelle à la caisse d'amortissement.",
+   "answer": true,
+   "explain": "Loi constitutionnelle du 10 août 1926."
+  },
+  {
+   "s": "Le régime de la IIIe République a duré environ 65 ans, un record jusqu'à la Ve.",
+   "answer": true,
+   "explain": "1875-1940."
+  },
+  {
+   "s": "L'instabilité ministérielle s'accompagne d'un renouvellement complet du personnel politique à chaque crise.",
+   "answer": false,
+   "explain": "Les mêmes hommes reviennent (« valse des portefeuilles ») : stabilité réelle du personnel et de l'administration."
+  },
+  {
+   "s": "Le projet de réforme de Doumergue (1934) a abouti.",
+   "answer": false,
+   "explain": "Il échoue, comme la tentative de Millerand."
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1870.67,
+   "label": "4 sept. 1870",
+   "event": "Proclamation de la République après Sedan"
+  },
+  {
+   "year": 1871.11,
+   "label": "8 févr. 1871",
+   "event": "Élection d'une Assemblée nationale à majorité monarchiste"
+  },
+  {
+   "year": 1871.13,
+   "label": "17 févr. 1871",
+   "event": "Thiers devient « chef du pouvoir exécutif »"
+  },
+  {
+   "year": 1871.66,
+   "label": "31 août 1871",
+   "event": "Loi Rivet : Thiers président de la République, responsable devant l'Assemblée"
+  },
+  {
+   "year": 1873.2,
+   "label": "13 mars 1873",
+   "event": "Loi de Broglie : le Président communique par messages"
+  },
+  {
+   "year": 1873.39,
+   "label": "24 mai 1873",
+   "event": "Chute de Thiers ; élection de Mac-Mahon"
+  },
+  {
+   "year": 1873.88,
+   "label": "20 nov. 1873",
+   "event": "Loi du septennat de Mac-Mahon"
+  },
+  {
+   "year": 1875.08,
+   "label": "30 janv. 1875",
+   "event": "Amendement Wallon (353 voix contre 352)"
+  },
+  {
+   "year": 1875.15,
+   "label": "24-25 févr. et 16 juil. 1875",
+   "event": "Les trois lois constitutionnelles"
+  },
+  {
+   "year": 1877.37,
+   "label": "16 mai 1877",
+   "event": "Lettre de Mac-Mahon à Jules Simon : début de la crise"
+  },
+  {
+   "year": 1877.48,
+   "label": "25 juin 1877",
+   "event": "Dissolution de la Chambre avec l'avis conforme du Sénat"
+  },
+  {
+   "year": 1877.79,
+   "label": "14 et 28 oct. 1877",
+   "event": "Victoire républicaine aux élections après la dissolution"
+  },
+  {
+   "year": 1877.95,
+   "label": "14 déc. 1877",
+   "event": "Message de soumission de Mac-Mahon"
+  },
+  {
+   "year": 1879.08,
+   "label": "30 janv. 1879",
+   "event": "Démission de Mac-Mahon ; élection de Jules Grévy"
+  },
+  {
+   "year": 1879.1,
+   "label": "6 févr. 1879",
+   "event": "Message de Grévy : naissance de la « Constitution Grévy »"
+  },
+  {
+   "year": 1879.47,
+   "label": "21 juin 1879",
+   "event": "Abrogation de l'art. 9 : les pouvoirs publics quittent Versailles"
+  },
+  {
+   "year": 1884.62,
+   "label": "14 août 1884",
+   "event": "Révision : forme républicaine intangible, fin des inamovibles"
+  },
+  {
+   "year": 1920.6,
+   "label": "9 août 1920",
+   "event": "Lettre de Poincaré au Temps (« phrase ironique »)"
+  },
+  {
+   "year": 1923.79,
+   "label": "14 oct. 1923",
+   "event": "Discours d'Évreux de Millerand"
+  },
+  {
+   "year": 1924.45,
+   "label": "juin 1924",
+   "event": "Démission forcée de Millerand après la victoire du Cartel"
+  },
+  {
+   "year": 1926.61,
+   "label": "10 août 1926",
+   "event": "Révision : caisse d'amortissement constitutionnalisée"
+  },
+  {
+   "year": 1940.52,
+   "label": "10 juil. 1940",
+   "event": "Pleins pouvoirs constituants au gouvernement Pétain"
+  }
+ ],
+ "match": [
+  {
+   "left": "Loi Rivet (1871)",
+   "right": "Thiers président de la République, responsable devant l'Assemblée"
+  },
+  {
+   "left": "Loi de Broglie (1873)",
+   "right": "Président écarté de la tribune : le « cérémonial chinois »"
+  },
+  {
+   "left": "Amendement Wallon",
+   "right": "Présidence élue pour 7 ans, adoptée à une voix d'écart"
+  },
+  {
+   "left": "Art. 5, loi du 25 févr. 1875",
+   "right": "Dissolution sur l'avis conforme du Sénat"
+  },
+  {
+   "left": "Art. 6, loi du 25 févr. 1875",
+   "right": "Ministres solidairement responsables devant les Chambres"
+  },
+  {
+   "left": "Contreseing",
+   "right": "Signature ministérielle de chaque acte du Président"
+  },
+  {
+   "left": "Mac-Mahon",
+   "right": "« J'ai une responsabilité envers la France »"
+  },
+  {
+   "left": "Gambetta",
+   "right": "« Se soumettre ou se démettre »"
+  },
+  {
+   "left": "Jules Grévy",
+   "right": "Ne « jamais entrer en lutte contre la volonté nationale »"
+  },
+  {
+   "left": "Raymond Poincaré",
+   "right": "Le contreseing, « cette phrase ironique »"
+  },
+  {
+   "left": "Alexandre Millerand",
+   "right": "Discours d'Évreux pour un exécutif plus fort (1923)"
+  },
+  {
+   "left": "Carré de Malberg",
+   "right": "Théorie du parlementarisme absolu (1931)"
+  },
+  {
+   "left": "Décrets-lois",
+   "right": "Décrets modifiant des lois sur habilitation de pleins pouvoirs"
+  },
+  {
+   "left": "Régime dualiste",
+   "right": "Gouvernement responsable devant le chef de l'État et les Chambres"
+  },
+  {
+   "left": "Michel Lascombe",
+   "right": "Tableau des gouvernements de 1876 à 1940 et causes de leur chute"
+  },
+  {
+   "left": "Art. 12, loi du 16 juil. 1875",
+   "right": "Président mis en accusation par la Chambre, jugé par le Sénat"
+  },
+  {
+   "left": "Révision du 10 août 1926",
+   "right": "Caisse d'amortissement à valeur constitutionnelle"
+  }
+ ],
+ "quotes": [
+  {
+   "before": "si je ne suis pas responsable comme vous envers le parlement, j'ai une responsabilité envers ",
+   "answer": "la France",
+   "after": ".",
+   "author": "Mac-Mahon, lettre à Jules Simon (16 mai 1877)",
+   "distractors": [
+    "le Sénat",
+    "le peuple",
+    "la Nation"
+   ]
+  },
+  {
+   "before": "la prépondérance du pouvoir parlementaire, s'exerçant par la ",
+   "answer": "responsabilité ministérielle",
+   "after": ", est la première condition du gouvernement du pays par le pays.",
+   "author": "Ordre du jour présenté par Gambetta (17 mai 1877)",
+   "distractors": [
+    "souveraineté nationale",
+    "volonté présidentielle",
+    "dissolution"
+   ]
+  },
+  {
+   "before": "nous venons vous conjurer de rentrer dans la ",
+   "answer": "vérité constitutionnelle",
+   "after": ".",
+   "author": "Gambetta à la Chambre (17 mai 1877)",
+   "distractors": [
+    "légalité républicaine",
+    "tradition parlementaire",
+    "volonté nationale"
+   ]
+  },
+  {
+   "before": "J'ai donc dû choisir, et c'était mon ",
+   "answer": "droit constitutionnel",
+   "after": ", des conseillers qui pensent comme moi.",
+   "author": "Mac-Mahon, message du 18 mai 1877",
+   "distractors": [
+    "devoir patriotique",
+    "pouvoir souverain",
+    "privilège présidentiel"
+   ]
+  },
+  {
+   "before": "Quand la France aura fait entendre sa voix souveraine, croyez-le bien, Messieurs, il faudra se soumettre ou se ",
+   "answer": "démettre",
+   "after": ".",
+   "author": "Gambetta, discours de Lille (15 août 1877)",
+   "distractors": [
+    "retirer",
+    "résigner",
+    "taire"
+   ]
+  },
+  {
+   "before": "L'exercice du droit de dissolution n'est, en effet, qu'un mode de consultation suprême auprès d'un juge sans appel, et ne saurait être érigé en système de ",
+   "answer": "gouvernement",
+   "after": ".",
+   "author": "Mac-Mahon, message du 14 déc. 1877",
+   "distractors": [
+    "législation",
+    "représentation",
+    "révision"
+   ]
+  },
+  {
+   "before": "Soumis avec sincérité à la grande loi du régime parlementaire, je n'entrerai jamais en lutte contre la ",
+   "answer": "volonté nationale",
+   "after": ", exprimée par ses organes constitutionnels.",
+   "author": "Jules Grévy, message au Sénat (6 févr. 1879)",
+   "distractors": [
+    "souveraineté populaire",
+    "majorité parlementaire",
+    "représentation nationale"
+   ]
+  },
+  {
+   "before": "on n'a pas vu jusqu'ici le char des Etats modernes conduit à la fois par deux ",
+   "answer": "cochers",
+   "after": ".",
+   "author": "Raymond Poincaré, lettre au Temps (1920)",
+   "distractors": [
+    "chevaux",
+    "présidents",
+    "maîtres"
+   ]
+  },
+  {
+   "before": "La Constitution, les lois et les mœurs ont fait au ",
+   "answer": "Parlement",
+   "after": " une part trop large.",
+   "author": "Alexandre Millerand, discours d'Évreux (1923)",
+   "distractors": [
+    "Sénat",
+    "Président",
+    "Gouvernement"
+   ]
+  },
+  {
+   "before": "l'indépendance des ministres est la condition de leur ",
+   "answer": "responsabilité",
+   "after": ".",
+   "author": "Mac-Mahon, message du 14 déc. 1877",
+   "distractors": [
+    "autorité",
+    "stabilité",
+    "légitimité"
+   ]
+  },
+  {
+   "before": "donner au gouvernement plus de ",
+   "answer": "stabilité",
+   "after": ".",
+   "author": "Alexandre Millerand, discours d'Évreux (1923)",
+   "distractors": [
+    "légitimité",
+    "liberté",
+    "majorité"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "situation": "En 1877, un étudiant affirme que Mac-Mahon a violé les lois de 1875 en renvoyant Jules Simon puis en dissolvant la Chambre. Qu'en pensez-vous ?",
+   "answer": "L'affirmation est inexacte. Mac-Mahon agit dans la légalité : l'ajournement repose sur l'art. 2 de la loi du 16 juil. 1875 et la dissolution sur l'art. 5 de la loi du 25 févr. 1875, avec l'avis conforme du Sénat. Sa lecture dualiste (gouvernement responsable aussi devant le chef de l'État) est juridiquement défendable. La crise est un conflit d'interprétation, tranché par le suffrage universel au profit de la lecture parlementaire de Gambetta."
+  },
+  {
+   "situation": "Comment un régime conçu pour un Président fort est-il devenu, sans révision de son texte, un régime de souveraineté parlementaire ?",
+   "answer": "Par la coutume. Après la crise du 16 mai et la victoire républicaine, Mac-Mahon se soumet puis se démet. Grévy promet en 1879 de ne « jamais entrer en lutte contre la volonté nationale » : c'est la « Constitution Grévy ». La dissolution, discréditée, tombe en désuétude ; le contreseing transfère le pouvoir réel aux ministres et au président du Conseil. Le texte de 1875 reste intact, mais la pratique devient moniste puis absolue."
+  },
+  {
+   "situation": "Le président Poincaré déclare en 1920 que ses pouvoirs sont « immenses » mais qu'il n'a qu'une « autorité morale ». Expliquez ce paradoxe.",
+   "answer": "Sur le papier, les art. 3 et 5 de la loi du 25 févr. 1875 lui donnent initiative des lois, nominations, force armée, dissolution. Mais chaque acte doit être contresigné par un ministre (« cette phrase ironique »), et ce ministre répond devant les Chambres, non devant le Président, irresponsable. Le pouvoir réel passe au président du Conseil ; le Président garde une magistrature d'influence."
+  },
+  {
+   "situation": "Pourquoi les gouvernements de la IIIe République sont-ils si instables ? Citez les mécanismes en cause.",
+   "answer": "Le Parlement est sans contrepoids : la dissolution n'est plus utilisée après 1877, il n'y a pas de contrôle de constitutionnalité. Les cabinets tombent par interpellations, questions de confiance, devant la Chambre mais aussi devant le Sénat (Bourgeois 1896, Blum 1937). Sans fait majoritaire ni discipline de parti, les majorités de concentration sont fluctuantes : une centaine de cabinets, environ 8 mois en moyenne (Doc. 7)."
+  },
+  {
+   "situation": "En 1924, le président Millerand, qui s'est engagé dans la campagne électorale, doit démissionner. Qu'enseigne cet épisode sur le régime ?",
+   "answer": "Il confirme que le Président ne peut pas s'opposer à la majorité parlementaire. Après le discours d'Évreux (1923) réclamant un exécutif plus fort et une révision, la victoire du Cartel des gauches entraîne une « grève des ministères » : aucun président du Conseil n'accepte de gouverner avec lui, faute de contreseing possible. Il démissionne en juin 1924, consacrant l'effacement présidentiel né en 1877-1879."
+  },
+  {
+   "situation": "Qu'est-ce qu'un décret-loi et que révèle sa généralisation dans l'entre-deux-guerres ?",
+   "answer": "C'est un décret pris sur habilitation par une loi de pleins pouvoirs, qui peut modifier des lois dans un domaine et pour un temps donnés (Poincaré 1924 et 1926, Doumergue 1934, Laval 1935, Daladier 1938). Absent des lois de 1875, il naît de la pratique et contourne l'interdiction de déléguer la loi. Il révèle l'impuissance d'un Parlement trop puissant, qui finit par se démettre le 10 juillet 1940 ; la Ve en fera les ordonnances de l'art. 38."
+  },
+  {
+   "situation": "Dissertation : « La IIIe République, du parlementarisme dualiste au parlementarisme absolu ». Proposez une problématique et un plan.",
+   "answer": "Problématique : comment un régime conçu pour un chef de l'État fort est-il devenu, sans révision de son texte, un régime de souveraineté parlementaire ? I. Une constitution orléaniste : A. un compromis provisoire (1871-1875) ; B. un Président doté de prérogatives réelles. II. Une pratique moniste puis absolue : A. le 16 mai et la Constitution Grévy, rupture coutumière ; B. omnipotence des Chambres, instabilité et décrets-lois."
+  },
+  {
+   "situation": "Commentaire de la lettre de Poincaré au Temps (1920) : le président de la IIIe République est-il un souverain ou un prisonnier de la Constitution ? Proposez un plan.",
+   "answer": "I. Des pouvoirs immenses en apparence : énumération des art. 3 et 5 (initiative, nominations, force armée, traités, dissolution), un Président qui semble « tenir tous les fils ». II. Une autorité réduite à l'influence : contreseing (« cette phrase ironique ») et irresponsabilité, dualité des présidences au profit du président du Conseil (« deux cochers »), il ne reste qu'une « autorité morale »."
+  }
+ ]
 }

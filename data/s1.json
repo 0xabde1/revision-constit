@@ -1,173 +1,1502 @@
 {
-  "id": "s1",
-  "num": "1",
-  "title": "L'État et la séparation des pouvoirs",
-  "theme": "Thème 1 du cours",
-  "essentials": [
-    "**Montesquieu**, *De l'esprit des lois* (**1748**), Livre XI, chap. 6 « De la Constitution d'Angleterre » : trois puissances, **législative**, **exécutrice** et **de juger**.",
-    "Le but de Montesquieu n'est pas une classification juridique mais la **liberté politique** : la réunion des puissances fait craindre « des **lois tyranniques** pour les exécuter tyranniquement ».",
-    "Le modèle n'est pas égalitaire : la puissance de juger est « en quelque façon, **nulle** », le législatif est **bicaméral** (nobles / représentants du peuple), l'exécutif est confié à **un monarque**.",
-    "**Faculté de statuer** = ordonner ou corriger soi-même ; **faculté d'empêcher** = rendre nulle la résolution d'un autre (≈ **veto**). Le monarque ne participe à la législation que par la faculté d'empêcher.",
-    "**Duguit** (1928) : Montesquieu n'emploie **jamais** l'expression « séparation des pouvoirs » et décrit une **collaboration** ; la Constituante de 1789 en a fait à tort une théorie de la **souveraineté divisée**.",
-    "**Mouton** (2019) : la séparation est une **ingénierie** de **collaboration et de contrôle** (système de freins) qui rend le pouvoir **plus efficace** pour la liberté ; la France, attachée à l'**unité de la souveraineté**, ne l'a jamais bien saisie.",
-    "**Art. 16 DDHC** (26 août 1789) : pas de Constitution sans **garantie des droits** ET **séparation des pouvoirs** déterminée (deux conditions cumulatives).",
-    "**Séparation rigide** (indépendance des organes, ni responsabilité ni dissolution) → **régime présidentiel** ; **séparation souple** (collaboration + moyens d'action réciproques) → **régime parlementaire**.",
-    "**Esmein** (Doc. 4) : gouvernement parlementaire = ministres issus de la **majorité**, **Cabinet homogène** dirigé par un chef, **responsabilité politique et solidaire** devant les Chambres. Contrepoids : la **dissolution**.",
-    "**Türk** (Doc. 5) : régime **moniste** = une seule confiance (Parlement), chef de l'État « **magistrature morale** » ; régime **dualiste / orléaniste** = double responsabilité (Parlement + chef de l'État actif).",
-    "La **confusion des pouvoirs** caractérise les régimes autoritaires et totalitaires ; une assemblée qui concentre tout donne un **régime d'assemblée** (Convention, 1793).",
-    "Pièges : **dualiste ≠ bicaméral** ; **régime présidentiel ≠ présidentialisme** ; le Doc. 4 annoncé comme Capitant (1933) est en réalité un extrait d'**Esmein**."
-  ],
-  "flashcards": [
-    {"front": "État", "back": "Personne morale de droit public réunissant un territoire, une population et un gouvernement organisé (puissance publique souveraine).", "tag": "notion"},
-    {"front": "Constitution au sens matériel", "back": "Ensemble des règles relatives à l'organisation et au fonctionnement des pouvoirs publics, quelle que soit leur forme.", "tag": "notion"},
-    {"front": "Constitution au sens formel", "back": "Texte adopté et révisé selon une procédure supérieure à celle de la loi ordinaire.", "tag": "notion"},
-    {"front": "Fonction / organe", "back": "La fonction est une activité de l'État (légiférer, exécuter, juger) ; l'organe est l'institution qui l'exerce (Parlement, Gouvernement, juges).", "tag": "notion"},
-    {"front": "Les trois puissances selon Montesquieu", "back": "Législative ; exécutrice des choses qui dépendent du droit des gens ; exécutrice des choses qui dépendent du droit civil, appelée puissance de juger.", "tag": "auteur"},
-    {"front": "Contenu de la puissance exécutrice (Montesquieu)", "back": "Faire la paix ou la guerre, envoyer ou recevoir des ambassades, établir la sûreté, prévenir les invasions : elle recouvre les relations extérieures.", "tag": "notion"},
-    {"front": "Liberté politique (Montesquieu)", "back": "« Cette tranquillité d'esprit qui provient de l'opinion que chacun a de sa sûreté. »", "tag": "auteur"},
-    {"front": "Faculté de statuer", "back": "Le droit d'ordonner soi-même, ou de corriger ce qui a été ordonné par un autre.", "tag": "notion"},
-    {"front": "Faculté d'empêcher", "back": "Le droit de rendre nulle une résolution prise par quelque autre (≈ veto) ; « la puissance des tribuns de Rome ».", "tag": "notion"},
-    {"front": "Séparation souple", "back": "Collaboration des pouvoirs et moyens d'action réciproques (responsabilité / dissolution) : caractérise le régime parlementaire.", "tag": "régime"},
-    {"front": "Séparation rigide (stricte)", "back": "Indépendance organique, pas de révocation mutuelle (ni responsabilité politique, ni dissolution) : caractérise le régime présidentiel.", "tag": "régime"},
-    {"front": "Checks and balances", "back": "Freins et contrepoids : mécanismes par lesquels chaque organe peut limiter l'autre (veto, impeachment, contrôle…).", "tag": "notion"},
-    {"front": "Responsabilité politique du Gouvernement", "back": "Obligation de démissionner s'il perd la confiance du Parlement (motion de censure, question de confiance). Solidaire quand elle engage tout le Cabinet.", "tag": "notion"},
-    {"front": "Droit de dissolution", "back": "Pouvoir de l'exécutif de mettre fin au mandat de la chambre basse ; contrepoids de la responsabilité ministérielle.", "tag": "notion"},
-    {"front": "Régime parlementaire moniste", "back": "Gouvernement responsable devant le seul Parlement ; chef de l'État = « magistrature morale ». Ex. : IIIe République après 1877, Royaume-Uni.", "tag": "régime"},
-    {"front": "Régime parlementaire dualiste (orléaniste)", "back": "Gouvernement responsable devant le Parlement ET devant un chef de l'État actif. Ex. : Monarchie de Juillet (1830-1848).", "tag": "régime"},
-    {"front": "Constitutionnalisme", "back": "Mouvement visant à limiter le pouvoir par une constitution écrite garantissant les droits et la séparation des pouvoirs (art. 16 DDHC).", "tag": "notion"},
-    {"front": "Les 3 conditions du gouvernement parlementaire (Esmein)", "back": "1° ministres pris dans la majorité de la chambre populaire ; 2° Cabinet homogène dirigé par un chef ; 3° responsabilité politique et solidaire devant les Chambres.", "tag": "auteur"},
-    {"front": "Critique de Duguit envers l'Assemblée de 1789", "back": "Elle a fait d'un « procédé d'art politique » d'équilibre une théorie de la souveraineté divisée, sans voir l'action réciproque décrite par Montesquieu.", "tag": "auteur"},
-    {"front": "Thèse de Mouton sur la séparation", "back": "Une ingénierie de collaboration et de contrôle entre organes ; loin d'affaiblir le pouvoir, elle le rend plus efficace pour réaliser la liberté politique.", "tag": "auteur"},
-    {"front": "John Locke (1690)", "back": "Second traité du gouvernement civil : distinction législatif / exécutif / fédératif (relations extérieures). Précurseur de Montesquieu.", "tag": "auteur"},
-    {"front": "1748", "back": "Montesquieu publie De l'esprit des lois.", "tag": "date"},
-    {"front": "Article 16 DDHC", "back": "« Toute société dans laquelle la garantie des droits n'est pas assurée, ni la séparation des pouvoirs déterminée, n'a point de Constitution. »", "tag": "article"},
-    {"front": "26 août 1789", "back": "Adoption de la Déclaration des droits de l'homme et du citoyen (art. 16 : séparation des pouvoirs).", "tag": "date"},
-    {"front": "1787", "back": "Constitution des États-Unis : séparation rigide + checks and balances (régime présidentiel).", "tag": "date"},
-    {"front": "16 mai 1877", "back": "Crise qui fait passer la IIIe République du dualisme (Mac Mahon) au monisme.", "tag": "date"},
-    {"front": "« Le roi règne mais ne gouverne pas »", "back": "Thiers : formule du monisme, le chef de l'État n'exerce pas le pouvoir gouvernemental.", "tag": "auteur"},
-    {"front": "« Le trône n'est pas un fauteuil vide »", "back": "Guizot : formule du dualisme orléaniste, le roi gouverne activement.", "tag": "auteur"},
-    {"front": "Bagehot, The English Constitution (1867)", "back": "Le Cabinet est « une commission du Corps législatif choisie pour être le corps exécutif » (cité par Esmein).", "tag": "auteur"},
-    {"front": "Régime présidentiel vs présidentialisme", "back": "Le régime présidentiel repose sur une séparation rigide ; le présidentialisme désigne un régime où le Président domine les autres pouvoirs.", "tag": "régime"},
-    {"front": "Régime d'assemblée", "back": "Confusion des pouvoirs au profit d'une assemblée qui concentre toutes les fonctions (ex. Convention, 1793).", "tag": "régime"},
-    {"front": "Exécutif bicéphale", "back": "Propre au régime parlementaire : un chef de l'État irresponsable et un Gouvernement responsable (avec contreseing).", "tag": "régime"},
-    {"front": "Constitution du 4 octobre 1958 (selon Mouton)", "back": "Parlementarisme rationalisé : passage du « tout pouvoir » des assemblées au « tout pouvoir » gouvernemental.", "tag": "date"}
-  ],
-  "qcm": [
-    {"q": "Dans quel ouvrage Montesquieu expose-t-il les trois puissances ?", "choices": ["Du contrat social", "De l'esprit des lois", "Second traité du gouvernement civil", "Lettres persanes"], "answer": 1, "explain": "Livre XI, chapitre 6 de De l'esprit des lois (1748).", "level": 1},
-    {"q": "En quelle année paraît De l'esprit des lois ?", "choices": ["1690", "1762", "1748", "1789"], "answer": 2, "explain": "1748. 1690 = Locke ; 1762 = Rousseau, Du contrat social.", "level": 1},
-    {"q": "Quel chapitre du Livre XI de De l'esprit des lois est reproduit au Doc. 1 ?", "choices": ["« De la Constitution d'Angleterre »", "« De la liberté politique »", "« Du principe de la démocratie »", "« De la République romaine »"], "answer": 0, "explain": "Le chapitre 6 s'intitule « De la Constitution d'Angleterre ».", "level": 2},
-    {"q": "Quelles sont les trois puissances selon Montesquieu ?", "choices": ["Législative, gouvernementale, administrative", "Constituante, législative, exécutive", "Législative, exécutrice, de juger", "Exécutive, fédérative, judiciaire"], "answer": 2, "explain": "Puissance législative, exécutrice (droit des gens) et de juger (exécutrice du droit civil).", "level": 1},
-    {"q": "Comment Montesquieu définit-il la liberté politique ?", "choices": ["Le droit de faire tout ce que les lois permettent", "La participation de tous à la volonté générale", "L'absence totale de contrainte", "La tranquillité d'esprit qui provient de l'opinion que chacun a de sa sûreté"], "answer": 3, "explain": "Définition du Doc. 1 : la liberté politique est une sûreté ressentie.", "level": 2},
-    {"q": "Selon Montesquieu, la puissance de juger est :", "choices": ["en quelque façon, nulle", "la plus importante des trois", "confiée au monarque", "exercée par le corps des nobles"], "answer": 0, "explain": "« Des trois puissances dont nous avons parlé, celle de juger est, en quelque façon, nulle. »", "level": 1},
-    {"q": "À qui Montesquieu confie-t-il la puissance exécutrice ?", "choices": ["À un conseil tiré du Corps législatif", "Au corps des nobles", "À un monarque", "Au peuple en corps"], "answer": 2, "explain": "Elle « doit être dans les mains d'un monarque » car elle exige une action momentanée, mieux menée par un seul.", "level": 1},
-    {"q": "Qu'est-ce que la « faculté d'empêcher » ?", "choices": ["Le droit d'ordonner soi-même", "Le droit de rendre nulle une résolution prise par quelque autre", "Le droit de dissoudre la chambre basse", "Le droit de corriger ce qui a été ordonné par un autre"], "answer": 1, "explain": "C'est l'équivalent d'un veto. Ordonner ou corriger relève de la faculté de statuer.", "level": 2},
-    {"q": "Par quelle faculté le monarque participe-t-il à la législation chez Montesquieu ?", "choices": ["La faculté de statuer", "Les deux facultés", "Aucune : il en est exclu", "La faculté d'empêcher"], "answer": 3, "explain": "« Si le monarque prenait part à la législation par la faculté de statuer, il n'y aurait plus de liberté. »", "level": 2},
-    {"q": "À quoi Montesquieu compare-t-il la faculté d'empêcher ?", "choices": ["À la puissance des tribuns de Rome", "Au pouvoir des consuls", "Au Sénat de Venise", "Aux éphores de Sparte"], "answer": 0, "explain": "« Ce qui était la puissance des tribuns de Rome. »", "level": 3},
-    {"q": "Comment est composé le Corps législatif chez Montesquieu ?", "choices": ["D'une assemblée unique élue", "Du corps des nobles et du corps des représentants du peuple", "Du roi et de ses ministres", "Des juges et des représentants"], "answer": 1, "explain": "Bicamérisme : nobles (héréditaires) et représentants du peuple, avec assemblées séparées.", "level": 1},
-    {"q": "Selon Montesquieu, le corps des nobles doit être :", "choices": ["élu par le peuple", "nommé par le monarque", "héréditaire", "tiré au sort"], "answer": 2, "explain": "« Le corps des nobles doit rester héréditaire. »", "level": 2},
-    {"q": "Quelle conséquence Montesquieu attache-t-il à la réunion de la puissance de juger à la puissance législative ?", "choices": ["Le juge pourrait avoir la force d'un oppresseur", "Le monarque deviendrait despote", "Le peuple perdrait la représentation", "Le juge serait législateur"], "answer": 3, "explain": "Jointe au législatif, « le juge serait législateur » ; jointe à l'exécutif, il « pourrait avoir la force d'un oppresseur ».", "level": 3},
-    {"q": "Selon Duguit, Montesquieu a employé l'expression « séparation des pouvoirs » :", "choices": ["pas une seule fois", "une seule fois, au Livre XI", "à de nombreuses reprises", "uniquement dans le titre du chapitre 6"], "answer": 0, "explain": "« L'expression “séparation des pouvoirs” n'est pas employée une seule fois par Montesquieu. »", "level": 1},
-    {"q": "Que reproche Duguit à l'Assemblée de 1789 ?", "choices": ["D'avoir ignoré Montesquieu", "D'avoir fait de la séparation une théorie de la souveraineté divisée", "D'avoir instauré un régime présidentiel", "D'avoir supprimé la puissance de juger"], "answer": 1, "explain": "Elle a transformé un « procédé d'art politique » en théorie de la souveraineté et de sa représentation divisée.", "level": 2},
-    {"q": "Selon Duguit, Montesquieu prône :", "choices": ["une séparation absolue des organes", "la confusion des pouvoirs au profit du roi", "une action continuelle des deux pouvoirs l'un sur l'autre, une véritable collaboration", "la suprématie du pouvoir judiciaire"], "answer": 2, "explain": "C'est la lecture souple de Montesquieu défendue au Doc. 2.", "level": 1},
-    {"q": "Pour Mouton, la mécanique de la séparation des pouvoirs vise à :", "choices": ["affaiblir la puissance de l'État", "conférer au pouvoir une plus grande efficacité pour réaliser la liberté politique", "assurer la suprématie du Parlement", "supprimer tout contrôle du juge"], "answer": 1, "explain": "« Loin d'affaiblir la puissance », elle insère le pouvoir dans un système de freins qui le rend plus efficace pour la liberté.", "level": 2},
-    {"q": "Selon Mouton, pourquoi la France n'a-t-elle jamais bien saisi la séparation des pouvoirs ?", "choices": ["À cause de sa tradition d'unité et d'indivisibilité de la souveraineté", "Parce qu'elle a toujours adopté un régime présidentiel", "Parce qu'elle n'a jamais eu de Constitution écrite", "À cause de l'absence de juges"], "answer": 0, "explain": "La culture de l'unité de la souveraineté empêche une vraie mécanique de freins.", "level": 3},
-    {"q": "Selon Mouton, la Constitution de 1958 marque le passage :", "choices": ["du régime présidentiel au régime parlementaire", "du monisme au dualisme strict", "de la monarchie à la République", "du « tout pouvoir » des assemblées au « tout pouvoir » gouvernemental"], "answer": 3, "explain": "1958 rompt avec la toute-puissance parlementaire des IIIe et IVe Républiques pour renforcer l'exécutif.", "level": 2},
-    {"q": "Que prévoit l'article 16 de la DDHC ?", "choices": ["La souveraineté réside essentiellement dans la Nation", "La loi est l'expression de la volonté générale", "Pas de Constitution sans garantie des droits et séparation des pouvoirs déterminée", "La propriété est un droit inviolable et sacré"], "answer": 2, "explain": "Art. 16 : deux conditions cumulatives. Les autres propositions sont les art. 3, 6 et 17.", "level": 1},
-    {"q": "Quel type de séparation caractérise le régime présidentiel ?", "choices": ["Une séparation rigide", "Une séparation souple", "Une confusion des pouvoirs", "Une séparation verticale uniquement"], "answer": 0, "explain": "Indépendance des organes : ni responsabilité politique, ni dissolution. Piège classique : ne pas inverser avec le parlementaire.", "level": 1},
-    {"q": "Dans un régime présidentiel de type américain :", "choices": ["le Président peut dissoudre le Congrès", "le Congrès peut renverser le Gouvernement par une motion de censure", "il n'existe aucun frein entre les pouvoirs", "il n'y a ni responsabilité politique devant le Congrès ni dissolution, mais des freins comme le veto"], "answer": 3, "explain": "Séparation rigide tempérée par des checks and balances (veto, impeachment, ratification par le Sénat).", "level": 2},
-    {"q": "Quel mécanisme est le contrepoids de la responsabilité politique du Gouvernement en régime parlementaire ?", "choices": ["L'impeachment", "Le droit de dissolution", "Le veto suspensif", "Le référendum"], "answer": 1, "explain": "Le Parlement peut renverser le Gouvernement, l'exécutif peut dissoudre la chambre basse.", "level": 1},
-    {"q": "Laquelle n'est PAS une condition du gouvernement parlementaire selon Esmein ?", "choices": ["Ministres pris dans la majorité de la chambre populaire", "Cabinet homogène dirigé par un chef", "Élection du chef de l'État au suffrage universel direct", "Responsabilité politique et solidaire devant les Chambres"], "answer": 2, "explain": "Esmein pose trois conditions ; le mode de désignation du chef de l'État n'en fait pas partie.", "level": 2},
-    {"q": "Qui est réellement l'auteur du texte reproduit au Doc. 4 ?", "choices": ["René Capitant", "Léon Duguit", "Walter Bagehot", "Adhémar Esmein"], "answer": 3, "explain": "Le sommaire annonce Capitant (1933), mais les pages reproduites sont d'Esmein, Éléments de droit constitutionnel.", "level": 3},
-    {"q": "Quel autre nom Esmein donne-t-il au gouvernement parlementaire ?", "choices": ["Gouvernement de cabinet", "Gouvernement d'assemblée", "Gouvernement directorial", "Gouvernement mixte"], "answer": 0, "explain": "Le Doc. 4 traite de « la logique du gouvernement de cabinet et son développement en Angleterre ».", "level": 2},
-    {"q": "Qui définit le Cabinet comme « une commission du Corps législatif choisie pour être le corps exécutif » ?", "choices": ["Dicey", "Bagehot", "Locke", "Guizot"], "answer": 1, "explain": "Bagehot, The English Constitution (1867), cité par Esmein.", "level": 3},
-    {"q": "Un régime parlementaire dualiste se caractérise par :", "choices": ["l'existence de deux chambres", "un exécutif élu au suffrage direct", "la double responsabilité du Gouvernement devant le Parlement et le chef de l'État", "la coexistence de deux constitutions"], "answer": 2, "explain": "Piège : dualiste ≠ bicaméral. Le dualisme renvoie à la double confiance.", "level": 2},
-    {"q": "Dans le régime moniste, le chef de l'État est décrit par Türk comme :", "choices": ["un chef de Gouvernement actif", "une « magistrature morale »", "le titulaire de la faculté de statuer", "le chef de la majorité parlementaire"], "answer": 1, "explain": "Il n'a pas de rôle politique actif : symbole de continuité.", "level": 2},
-    {"q": "Quelle formule exprime la logique du monisme ?", "choices": ["« Le roi règne mais ne gouverne pas »", "« Le trône n'est pas un fauteuil vide »", "« Le pouvoir arrête le pouvoir »", "« L'État, c'est moi »"], "answer": 0, "explain": "Formule de Thiers ; celle de Guizot exprime au contraire le dualisme orléaniste.", "level": 3},
-    {"q": "Quel événement fait basculer la IIIe République du dualisme au monisme ?", "choices": ["La loi Tréveneuc de 1872", "L'affaire Dreyfus", "Le vote des pleins pouvoirs de 1940", "La crise du 16 mai 1877"], "answer": 3, "explain": "Après la crise du 16 mai 1877, Mac Mahon se soumet puis se démet : le Gouvernement ne dépend plus que de la Chambre.", "level": 3},
-    {"q": "La Ve République en période de cohabitation fonctionne selon une logique :", "choices": ["dualiste", "présidentielle", "moniste", "d'assemblée"], "answer": 2, "explain": "Le Gouvernement ne dépend alors que de la majorité parlementaire ; en concordance des majorités, pratique dualiste.", "level": 3},
-    {"q": "Quel régime historique est l'exemple type du parlementarisme orléaniste ?", "choices": ["La Monarchie de Juillet (1830-1848)", "La Restauration (1814-1830)", "Le Second Empire", "La IVe République"], "answer": 0, "explain": "Sous Louis-Philippe, le Gouvernement est responsable devant les Chambres et devant le roi.", "level": 2},
-    {"q": "Quelle distinction Locke opère-t-il (1690) ?", "choices": ["Législatif, exécutif, judiciaire", "Constituant, législatif, juridictionnel", "Démocratie, aristocratie, monarchie", "Législatif, exécutif, fédératif"], "answer": 3, "explain": "Le pouvoir fédératif de Locke vise les relations extérieures ; il n'isole pas le pouvoir judiciaire.", "level": 3},
-    {"q": "Un régime où une assemblée concentre toutes les fonctions est :", "choices": ["un régime présidentiel", "un régime d'assemblée", "un régime parlementaire moniste", "un régime de séparation souple"], "answer": 1, "explain": "Confusion des pouvoirs au profit d'une assemblée, ex. Convention (1793).", "level": 2},
-    {"q": "Montesquieu tire son modèle de l'observation :", "choices": ["de la République romaine", "de la Constitution américaine", "de la Constitution d'Angleterre", "de la monarchie française"], "answer": 2, "explain": "Observation idéalisée de l'Angleterre après la Glorieuse Révolution (1688-1689). La Constitution américaine est postérieure (1787).", "level": 1},
-    {"q": "Selon Montesquieu, pourquoi l'exécutif ne doit-il pas être confié à des personnes tirées du Corps législatif ?", "choices": ["Parce que les deux puissances seraient unies et il n'y aurait plus de liberté", "Parce que les législateurs sont incompétents", "Parce que le peuple n'est pas propre à discuter les affaires", "Parce que les nobles s'y opposeraient"], "answer": 0, "explain": "« Il n'y aurait plus de liberté ; parce que les deux puissances seront unies. »", "level": 3},
-    {"q": "Que se passe-t-il, selon Montesquieu, si les trois puissances forment « un repos ou une inaction » ?", "choices": ["Le monarque dissout le Corps législatif", "Le régime devient despotique", "Le peuple reprend la souveraineté", "Contraintes d'aller par le mouvement nécessaire des choses, elles seront forcées d'aller de concert"], "answer": 3, "explain": "Fin du Doc. 1 : l'équilibre conduit à une action concertée, base de la lecture souple.", "level": 3}
-  ],
-  "truefalse": [
-    {"s": "Montesquieu emploie l'expression « séparation des pouvoirs » dans De l'esprit des lois.", "answer": false, "explain": "Duguit souligne qu'elle n'est « pas employée une seule fois par Montesquieu »."},
-    {"s": "Pour Montesquieu, la réunion des puissances législative et exécutrice dans les mêmes mains supprime la liberté.", "answer": true, "explain": "« Il n'y a point de liberté » : on peut craindre des lois tyranniques exécutées tyranniquement."},
-    {"s": "La séparation rigide des pouvoirs caractérise le régime parlementaire.", "answer": false, "explain": "Inverse : séparation rigide = régime présidentiel ; séparation souple = régime parlementaire."},
-    {"s": "Un régime parlementaire dualiste est un régime doté de deux chambres.", "answer": false, "explain": "Dualiste renvoie à la double responsabilité du Gouvernement (Parlement + chef de l'État), pas au bicamérisme."},
-    {"s": "L'article 16 DDHC exige à la fois la garantie des droits et la séparation des pouvoirs déterminée.", "answer": true, "explain": "Ce sont deux conditions cumulatives de l'existence d'une Constitution."},
-    {"s": "Chez Montesquieu, le monarque participe à la législation par la faculté de statuer.", "answer": false, "explain": "Seulement par la faculté d'empêcher ; avec la faculté de statuer, « il n'y aurait plus de liberté »."},
-    {"s": "Pour Montesquieu, la puissance de juger est « en quelque façon, nulle ».", "answer": true, "explain": "Citation exacte du Doc. 1 ; le juge n'est que la bouche de la loi."},
-    {"s": "Dans le régime présidentiel, le Président peut dissoudre le Congrès.", "answer": false, "explain": "Séparation rigide : ni dissolution, ni responsabilité politique devant le Congrès."},
-    {"s": "Selon Duguit, l'Assemblée de 1789 a transformé la pensée de Montesquieu en théorie de la souveraineté divisée.", "answer": true, "explain": "Elle n'a vu que les formules générales et non l'action réciproque de la couronne et du Parlement."},
-    {"s": "Pour Mouton, la séparation des pouvoirs a pour but d'affaiblir le pouvoir politique.", "answer": false, "explain": "« Loin d'affaiblir la puissance », elle vise à lui conférer une plus grande efficacité pour réaliser la liberté."},
-    {"s": "Le Doc. 4 reproduit en réalité un extrait d'Esmein, et non de Capitant.", "answer": true, "explain": "Le sommaire annonce Capitant (1933), mais les pages sont tirées des Éléments de droit constitutionnel d'Esmein."},
-    {"s": "Selon Esmein, les ministres sont politiquement et solidairement responsables devant les Chambres.", "answer": true, "explain": "C'est la troisième condition du gouvernement parlementaire."},
-    {"s": "« Le roi règne mais ne gouverne pas » est une formule de Guizot exprimant le dualisme.", "answer": false, "explain": "Formule de Thiers, expression du monisme. Guizot : « le trône n'est pas un fauteuil vide »."},
-    {"s": "Dans le régime moniste, le Gouvernement est responsable devant le seul Parlement.", "answer": true, "explain": "Une seule relation de confiance ; le chef de l'État est une « magistrature morale »."},
-    {"s": "Le régime présidentiel désigne un régime où le Président domine tous les autres pouvoirs.", "answer": false, "explain": "Cela, c'est le présidentialisme. Le régime présidentiel repose sur une séparation rigide et équilibrée."},
-    {"s": "La puissance exécutrice décrite par Montesquieu recouvre les relations extérieures (paix, guerre, ambassades).", "answer": true, "explain": "C'est la puissance « exécutrice des choses qui dépendent du droit des gens »."},
-    {"s": "Pour Montesquieu, le Corps législatif doit être composé d'une assemblée unique représentant le peuple.", "answer": false, "explain": "Il est bicaméral : corps des nobles héréditaire + corps des représentants du peuple."},
-    {"s": "La crise du 16 mai 1877 marque le passage du dualisme au monisme sous la IIIe République.", "answer": true, "explain": "Mac Mahon s'incline devant la Chambre : le Gouvernement ne dépend plus que du Parlement."},
-    {"s": "Locke distinguait déjà les pouvoirs législatif, exécutif et judiciaire.", "answer": false, "explain": "Locke distingue législatif, exécutif et fédératif (relations extérieures)."},
-    {"s": "Selon Mouton, la Constitution de 1958 instaure le « tout pouvoir » gouvernemental.", "answer": true, "explain": "En rupture avec le « tout pouvoir » des assemblées parlementaires."},
-    {"s": "Le droit de dissolution est le contrepoids de la responsabilité politique du Gouvernement.", "answer": true, "explain": "Moyen d'action réciproque typique de la séparation souple."},
-    {"s": "La Ve République en cohabitation fonctionne selon une logique dualiste.", "answer": false, "explain": "En cohabitation, logique moniste ; la pratique est dualiste en période de concordance des majorités."},
-    {"s": "La confusion des pouvoirs au profit d'une assemblée définit le régime parlementaire.", "answer": false, "explain": "C'est le régime d'assemblée (ex. Convention, 1793), forme de confusion des pouvoirs."}
-  ],
-  "timeline": [
-    {"year": 1690, "label": "1690", "event": "Locke, *Second traité du gouvernement civil* : législatif / exécutif / fédératif"},
-    {"year": 1748, "label": "1748", "event": "Montesquieu publie *De l'esprit des lois* (XI, 6 « De la Constitution d'Angleterre »)"},
-    {"year": 1787, "label": "1787", "event": "Constitution des États-Unis : séparation rigide et checks and balances"},
-    {"year": 1789, "label": "26 août 1789", "event": "DDHC, art. 16 : pas de Constitution sans garantie des droits ni séparation des pouvoirs"},
-    {"year": 1791, "label": "3 septembre 1791", "event": "Constitution de 1791 : application rigide de la séparation, monarchie constitutionnelle"},
-    {"year": 1793, "label": "1793", "event": "La Convention : exemple de régime d'assemblée (confusion des pouvoirs)"},
-    {"year": 1830, "label": "1830-1848", "event": "Monarchie de Juillet (Louis-Philippe) : parlementarisme dualiste / orléaniste"},
-    {"year": 1867, "label": "1867", "event": "Bagehot, *The English Constitution* : le Cabinet, « commission du Corps législatif »"},
-    {"year": 1877, "label": "16 mai 1877", "event": "Crise du 16 mai : la IIIe République passe du dualisme au monisme"},
-    {"year": 1885, "label": "1885", "event": "Dicey, *Law of the Constitution*"},
-    {"year": 1896, "label": "1896", "event": "Esmein, *Éléments de droit constitutionnel* (1re éd.) : définition du gouvernement parlementaire"},
-    {"year": 1928, "label": "1928", "event": "Duguit, *Traité de droit constitutionnel* : Montesquieu = collaboration des pouvoirs"},
-    {"year": 1933, "label": "1933", "event": "Capitant, « Régimes parlementaires », *Mélanges Carré de Malberg*"},
-    {"year": 1958, "label": "4 octobre 1958", "event": "Constitution de la Ve République : parlementarisme rationalisé"},
-    {"year": 2019, "label": "2019", "event": "Mouton, *La séparation des pouvoirs ? Du concept politique aux concrétisations juridiques*"}
-  ],
-  "match": [
-    {"left": "Montesquieu", "right": "« Le pouvoir arrête le pouvoir »"},
-    {"left": "Duguit", "right": "Montesquieu prône une collaboration, pas une séparation absolue"},
-    {"left": "Mouton", "right": "La séparation, système de freins rendant le pouvoir plus efficace"},
-    {"left": "Esmein", "right": "Trois conditions du gouvernement parlementaire (gouvernement de cabinet)"},
-    {"left": "Türk", "right": "Tableau des régimes parlementaires moniste et dualiste"},
-    {"left": "Locke", "right": "Législatif, exécutif et fédératif (1690)"},
-    {"left": "Thiers", "right": "« Le roi règne mais ne gouverne pas »"},
-    {"left": "Guizot", "right": "« Le trône n'est pas un fauteuil vide »"},
-    {"left": "Faculté d'empêcher", "right": "Droit de rendre nulle une résolution prise par un autre"},
-    {"left": "Faculté de statuer", "right": "Droit d'ordonner soi-même ou de corriger ce qu'un autre a ordonné"},
-    {"left": "Séparation rigide", "right": "Régime présidentiel"},
-    {"left": "Séparation souple", "right": "Régime parlementaire"},
-    {"left": "Régime dualiste", "right": "Gouvernement responsable devant le Parlement et le chef de l'État"},
-    {"left": "Art. 16 DDHC", "right": "26 août 1789"}
-  ],
-  "quotes": [
-    {"before": "Il faut que, par la disposition des choses, le ", "answer": "pouvoir", "after": " arrête le pouvoir.", "author": "Montesquieu, De l'esprit des lois (1748)", "distractors": ["peuple", "juge", "roi"]},
-    {"before": "La liberté politique dans un citoyen est cette ", "answer": "tranquillité d'esprit", "after": " qui provient de l'opinion que chacun a de sa sûreté.", "author": "Montesquieu, De l'esprit des lois, XI, 6 (1748)", "distractors": ["indépendance absolue", "volonté générale", "égalité devant la loi"]},
-    {"before": "Lorsque dans la même personne ou dans le même corps de magistrature, la puissance législative est réunie à la puissance exécutrice, il n'y a point de ", "answer": "liberté", "after": ".", "author": "Montesquieu, De l'esprit des lois, XI, 6 (1748)", "distractors": ["Constitution", "justice", "souveraineté"]},
-    {"before": "Si elle était jointe à la puissance législative, le pouvoir sur la vie et la liberté des citoyens serait arbitraire : car le juge serait ", "answer": "législateur", "after": ".", "author": "Montesquieu, De l'esprit des lois, XI, 6 (1748)", "distractors": ["oppresseur", "monarque", "souverain"]},
-    {"before": "Des trois puissances dont nous avons parlé, celle de juger est, en quelque façon, ", "answer": "nulle", "after": ".", "author": "Montesquieu, De l'esprit des lois, XI, 6 (1748)", "distractors": ["souveraine", "indépendante", "supérieure"]},
-    {"before": "Mais comme, par le mouvement nécessaire des choses, elles sont contraintes d'aller, elles seront forcées d'aller ", "answer": "de concert", "after": ".", "author": "Montesquieu, De l'esprit des lois, XI, 6 (1748)", "distractors": ["séparément", "en sens contraire", "à leur perte"]},
-    {"before": "L'expression “séparation des pouvoirs” n'est pas employée ", "answer": "une seule fois", "after": " par Montesquieu.", "author": "Léon Duguit, Traité de droit constitutionnel (1928)", "distractors": ["à bon escient", "dans son sens moderne", "avant le Livre XI"]},
-    {"before": "Loin d'affaiblir la puissance, toute la mécanique de la séparation cherche à insérer l'exercice concret du pouvoir politique dans un système de ", "answer": "freins", "after": " qui doit lui conférer une plus grande efficacité pour réaliser la liberté politique.", "author": "Stéphane Mouton, La séparation des pouvoirs ? (2019)", "distractors": ["contraintes", "garanties", "règles"]},
-    {"before": "Les ministres sont politiquement et ", "answer": "solidairement", "after": " responsables de la politique du gouvernement devant les Chambres, qui les contrôlent et les interrogent au besoin.", "author": "Adhémar Esmein, Éléments de droit constitutionnel (Doc. 4)", "distractors": ["individuellement", "pénalement", "collectivement"]},
-    {"before": "Toute société dans laquelle la garantie des droits n'est pas assurée, ni la ", "answer": "séparation des pouvoirs", "after": " déterminée, n'a point de Constitution.", "author": "DDHC, art. 16 (26 août 1789)", "distractors": ["souveraineté nationale", "volonté générale", "égalité des citoyens"]}
-  ],
-  "cases": [
-    {"situation": "Un étudiant affirme en copie : « Montesquieu a théorisé une séparation stricte des pouvoirs, où chaque organe est totalement indépendant des autres. » Que lui répondez-vous ?", "answer": "L'affirmation est contestable. Montesquieu n'emploie jamais l'expression « séparation des pouvoirs » (Duguit). Il décrit des puissances liées entre elles : le monarque participe à la législation par sa faculté d'empêcher, les deux chambres s'enchaînent mutuellement, et les puissances sont « forcées d'aller de concert ». Duguit et Mouton y voient une collaboration et un système de freins, non une séparation absolue ; la lecture rigide est celle des révolutionnaires de 1789-1791."},
-    {"situation": "Dans un État imaginaire, le Président élu ne peut pas être renversé par le Parlement, ne peut pas le dissoudre, mais dispose d'un veto sur les lois ; le Sénat ratifie les traités. Quel régime ?", "answer": "Il s'agit d'un régime présidentiel, fondé sur une séparation rigide : indépendance organique, ni responsabilité politique devant le Parlement ni droit de dissolution. Les freins (veto, ratification des traités par le Sénat) relèvent des checks and balances du modèle américain de 1787. Ce n'est pas pour autant du présidentialisme, qui suppose une domination du Président."},
-    {"situation": "Dans un régime, le Gouvernement est issu de la majorité parlementaire et doit démissionner s'il perd la confiance de la Chambre ; le chef de l'État peut lui aussi révoquer le Premier ministre et intervient activement. Qualifiez ce régime.", "answer": "C'est un régime parlementaire (séparation souple, responsabilité politique du Gouvernement) de type dualiste ou orléaniste : le Gouvernement dépend d'une double confiance, celle du Parlement et celle d'un chef de l'État actif (Türk, Doc. 5). Exemples : Monarchie de Juillet (1830-1848), Mac Mahon avant 1877, Ve République en période de concordance des majorités. Attention : dualiste ne signifie pas bicaméral."},
-    {"situation": "Un pays adopte un texte intitulé « Constitution » qui organise précisément le Parlement et le Gouvernement, mais ne garantit aucun droit fondamental. Au regard de l'art. 16 DDHC, ce pays a-t-il une Constitution ?", "answer": "Au sens de l'art. 16 DDHC, non : « Toute société dans laquelle la garantie des droits n'est pas assurée, ni la séparation des pouvoirs déterminée, n'a point de Constitution. » Les deux conditions sont cumulatives. Le texte reste une constitution au sens matériel (organisation des pouvoirs publics), mais pas une Constitution au sens du constitutionnalisme libéral."},
-    {"situation": "Expliquez la différence entre faculté de statuer et faculté d'empêcher, et pourquoi Montesquieu ne réserve au monarque que la seconde.", "answer": "La faculté de statuer est le droit d'ordonner soi-même ou de corriger ce qu'un autre a ordonné ; la faculté d'empêcher est le droit de rendre nulle une résolution prise par un autre (un veto, comme les tribuns de Rome). Le monarque doit participer à la législation pour se défendre et ne pas être dépouillé de ses prérogatives, mais s'il pouvait statuer, législatif et exécutif seraient réunis et « il n'y aurait plus de liberté »."},
-    {"situation": "Selon Mouton, la France « n'a jamais bien saisi » la séparation des pouvoirs. Développez cette idée en vous appuyant sur l'histoire constitutionnelle.", "answer": "La culture française de l'unité et de l'indivisibilité de la souveraineté s'accommode mal d'une mécanique de freins et de collaboration. On est passé d'un excès à l'autre : le « tout pouvoir » des assemblées sous les IIIe et IVe Républiques, puis le « tout pouvoir » gouvernemental instauré en 1958. Pour Mouton, le juge constitutionnel pourrait jouer le rôle de véritable contre-pouvoir."}
-  ]
+ "id": "s1",
+ "num": "1",
+ "title": "L'État et la séparation des pouvoirs",
+ "theme": "Thème 1 du cours",
+ "essentials": [
+  "**Montesquieu**, *De l'esprit des lois* (**1748**), Livre XI, chap. 6 « De la Constitution d'Angleterre » : trois puissances, **législative**, **exécutrice** et **de juger**.",
+  "Le but de Montesquieu n'est pas une classification juridique mais la **liberté politique** : la réunion des puissances fait craindre « des **lois tyranniques** pour les exécuter tyranniquement ».",
+  "Le modèle n'est pas égalitaire : la puissance de juger est « en quelque façon, **nulle** », le législatif est **bicaméral** (nobles / représentants du peuple), l'exécutif est confié à **un monarque**.",
+  "**Faculté de statuer** = ordonner ou corriger soi-même ; **faculté d'empêcher** = rendre nulle la résolution d'un autre (≈ **veto**). Le monarque ne participe à la législation que par la faculté d'empêcher.",
+  "**Duguit** (1928) : Montesquieu n'emploie **jamais** l'expression « séparation des pouvoirs » et décrit une **collaboration** ; la Constituante de 1789 en a fait à tort une théorie de la **souveraineté divisée**.",
+  "**Mouton** (2019) : la séparation est une **ingénierie** de **collaboration et de contrôle** (système de freins) qui rend le pouvoir **plus efficace** pour la liberté ; la France, attachée à l'**unité de la souveraineté**, ne l'a jamais bien saisie.",
+  "**Art. 16 DDHC** (26 août 1789) : pas de Constitution sans **garantie des droits** ET **séparation des pouvoirs** déterminée (deux conditions cumulatives).",
+  "**Séparation rigide** (indépendance des organes, ni responsabilité ni dissolution) → **régime présidentiel** ; **séparation souple** (collaboration + moyens d'action réciproques) → **régime parlementaire**.",
+  "**Esmein** (Doc. 4) : gouvernement parlementaire = ministres issus de la **majorité**, **Cabinet homogène** dirigé par un chef, **responsabilité politique et solidaire** devant les Chambres. Contrepoids : la **dissolution**.",
+  "**Türk** (Doc. 5) : régime **moniste** = une seule confiance (Parlement), chef de l'État « **magistrature morale** » ; régime **dualiste / orléaniste** = double responsabilité (Parlement + chef de l'État actif).",
+  "La **confusion des pouvoirs** caractérise les régimes autoritaires et totalitaires ; une assemblée qui concentre tout donne un **régime d'assemblée** (Convention, 1793).",
+  "Pièges : **dualiste ≠ bicaméral** ; **régime présidentiel ≠ présidentialisme** ; le Doc. 4 annoncé comme Capitant (1933) est en réalité un extrait d'**Esmein**.",
+  "Racines : idée ancienne (**Aristote** : délibération, magistratures, justice), formulée par **Locke** (1690 : législatif / exécutif / **fédératif**) puis Montesquieu, qui idéalise l'Angleterre de la **Glorieuse Révolution** (1688-1689).",
+  "**Régime présidentiel** : exécutif **monocéphale élu**, freins (veto, **impeachment**, ratification par le Sénat) ; **régime parlementaire** : exécutif **bicéphale** (chef de l'État irresponsable + Gouvernement responsable, **contreseing**). Pour Mouton, le **juge constitutionnel** pourrait être le vrai contre-pouvoir."
+ ],
+ "flashcards": [
+  {
+   "front": "État",
+   "back": "Personne morale de droit public réunissant un territoire, une population et un gouvernement organisé (puissance publique souveraine).",
+   "tag": "notion"
+  },
+  {
+   "front": "Constitution au sens matériel",
+   "back": "Ensemble des règles relatives à l'organisation et au fonctionnement des pouvoirs publics, quelle que soit leur forme.",
+   "tag": "notion"
+  },
+  {
+   "front": "Constitution au sens formel",
+   "back": "Texte adopté et révisé selon une procédure supérieure à celle de la loi ordinaire.",
+   "tag": "notion"
+  },
+  {
+   "front": "Fonction / organe",
+   "back": "La fonction est une activité de l'État (légiférer, exécuter, juger) ; l'organe est l'institution qui l'exerce (Parlement, Gouvernement, juges).",
+   "tag": "notion"
+  },
+  {
+   "front": "Les trois puissances selon Montesquieu",
+   "back": "Législative ; exécutrice des choses qui dépendent du droit des gens ; exécutrice des choses qui dépendent du droit civil, appelée puissance de juger.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Contenu de la puissance exécutrice (Montesquieu)",
+   "back": "Faire la paix ou la guerre, envoyer ou recevoir des ambassades, établir la sûreté, prévenir les invasions : elle recouvre les relations extérieures.",
+   "tag": "notion"
+  },
+  {
+   "front": "Liberté politique (Montesquieu)",
+   "back": "« Cette tranquillité d'esprit qui provient de l'opinion que chacun a de sa sûreté. »",
+   "tag": "auteur"
+  },
+  {
+   "front": "Faculté de statuer",
+   "back": "Le droit d'ordonner soi-même, ou de corriger ce qui a été ordonné par un autre.",
+   "tag": "notion"
+  },
+  {
+   "front": "Faculté d'empêcher",
+   "back": "Le droit de rendre nulle une résolution prise par quelque autre (≈ veto) ; « la puissance des tribuns de Rome ».",
+   "tag": "notion"
+  },
+  {
+   "front": "Séparation souple",
+   "back": "Collaboration des pouvoirs et moyens d'action réciproques (responsabilité / dissolution) : caractérise le régime parlementaire.",
+   "tag": "régime"
+  },
+  {
+   "front": "Séparation rigide (stricte)",
+   "back": "Indépendance organique, pas de révocation mutuelle (ni responsabilité politique, ni dissolution) : caractérise le régime présidentiel.",
+   "tag": "régime"
+  },
+  {
+   "front": "Checks and balances",
+   "back": "Freins et contrepoids : mécanismes par lesquels chaque organe peut limiter l'autre (veto, impeachment, contrôle…).",
+   "tag": "notion"
+  },
+  {
+   "front": "Responsabilité politique du Gouvernement",
+   "back": "Obligation de démissionner s'il perd la confiance du Parlement (motion de censure, question de confiance). Solidaire quand elle engage tout le Cabinet.",
+   "tag": "notion"
+  },
+  {
+   "front": "Droit de dissolution",
+   "back": "Pouvoir de l'exécutif de mettre fin au mandat de la chambre basse ; contrepoids de la responsabilité ministérielle.",
+   "tag": "notion"
+  },
+  {
+   "front": "Régime parlementaire moniste",
+   "back": "Gouvernement responsable devant le seul Parlement ; chef de l'État = « magistrature morale ». Ex. : IIIe République après 1877, Royaume-Uni.",
+   "tag": "régime"
+  },
+  {
+   "front": "Régime parlementaire dualiste (orléaniste)",
+   "back": "Gouvernement responsable devant le Parlement ET devant un chef de l'État actif. Ex. : Monarchie de Juillet (1830-1848).",
+   "tag": "régime"
+  },
+  {
+   "front": "Constitutionnalisme",
+   "back": "Mouvement visant à limiter le pouvoir par une constitution écrite garantissant les droits et la séparation des pouvoirs (art. 16 DDHC).",
+   "tag": "notion"
+  },
+  {
+   "front": "Les 3 conditions du gouvernement parlementaire (Esmein)",
+   "back": "1° ministres pris dans la majorité de la chambre populaire ; 2° Cabinet homogène dirigé par un chef ; 3° responsabilité politique et solidaire devant les Chambres.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Critique de Duguit envers l'Assemblée de 1789",
+   "back": "Elle a fait d'un « procédé d'art politique » d'équilibre une théorie de la souveraineté divisée, sans voir l'action réciproque décrite par Montesquieu.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Thèse de Mouton sur la séparation",
+   "back": "Une ingénierie de collaboration et de contrôle entre organes ; loin d'affaiblir le pouvoir, elle le rend plus efficace pour réaliser la liberté politique.",
+   "tag": "auteur"
+  },
+  {
+   "front": "John Locke (1690)",
+   "back": "Second traité du gouvernement civil : distinction législatif / exécutif / fédératif (relations extérieures). Précurseur de Montesquieu.",
+   "tag": "auteur"
+  },
+  {
+   "front": "1748",
+   "back": "Montesquieu publie De l'esprit des lois.",
+   "tag": "date"
+  },
+  {
+   "front": "Article 16 DDHC",
+   "back": "« Toute société dans laquelle la garantie des droits n'est pas assurée, ni la séparation des pouvoirs déterminée, n'a point de Constitution. »",
+   "tag": "article"
+  },
+  {
+   "front": "26 août 1789",
+   "back": "Adoption de la Déclaration des droits de l'homme et du citoyen (art. 16 : séparation des pouvoirs).",
+   "tag": "date"
+  },
+  {
+   "front": "1787",
+   "back": "Constitution des États-Unis : séparation rigide + checks and balances (régime présidentiel).",
+   "tag": "date"
+  },
+  {
+   "front": "16 mai 1877",
+   "back": "Crise qui fait passer la IIIe République du dualisme (Mac Mahon) au monisme.",
+   "tag": "date"
+  },
+  {
+   "front": "« Le roi règne mais ne gouverne pas »",
+   "back": "Thiers : formule du monisme, le chef de l'État n'exerce pas le pouvoir gouvernemental.",
+   "tag": "auteur"
+  },
+  {
+   "front": "« Le trône n'est pas un fauteuil vide »",
+   "back": "Guizot : formule du dualisme orléaniste, le roi gouverne activement.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Bagehot, The English Constitution (1867)",
+   "back": "Le Cabinet est « une commission du Corps législatif choisie pour être le corps exécutif » (cité par Esmein).",
+   "tag": "auteur"
+  },
+  {
+   "front": "Régime présidentiel vs présidentialisme",
+   "back": "Le régime présidentiel repose sur une séparation rigide ; le présidentialisme désigne un régime où le Président domine les autres pouvoirs.",
+   "tag": "régime"
+  },
+  {
+   "front": "Régime d'assemblée",
+   "back": "Confusion des pouvoirs au profit d'une assemblée qui concentre toutes les fonctions (ex. Convention, 1793).",
+   "tag": "régime"
+  },
+  {
+   "front": "Exécutif bicéphale",
+   "back": "Propre au régime parlementaire : un chef de l'État irresponsable et un Gouvernement responsable (avec contreseing).",
+   "tag": "régime"
+  },
+  {
+   "front": "Constitution du 4 octobre 1958 (selon Mouton)",
+   "back": "Parlementarisme rationalisé : passage du « tout pouvoir » des assemblées au « tout pouvoir » gouvernemental.",
+   "tag": "date"
+  },
+  {
+   "front": "Puissance législative (Montesquieu)",
+   "back": "Par elle, « le prince ou le magistrat fait des lois pour un temps ou pour toujours, et corrige ou abroge celles qui sont faites ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "Puissance de juger (Montesquieu)",
+   "back": "Par elle, le magistrat « punit les crimes, ou juge les différends des particuliers ». D'abord nommée « puissance exécutrice des choses qui dépendent du droit civil ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "Aristote et la séparation des pouvoirs",
+   "back": "Idée ancienne : Aristote distingue déjà délibération, magistratures et justice. La formulation moderne vient de Locke (1690) puis Montesquieu (1748).",
+   "tag": "auteur"
+  },
+  {
+   "front": "Glorieuse Révolution (1688-1689)",
+   "back": "Montesquieu tire son modèle d'une observation (idéalisée) de la Constitution d'Angleterre issue de la Glorieuse Révolution.",
+   "tag": "date"
+  },
+  {
+   "front": "Le juge, « bouche de la loi »",
+   "back": "Pour Montesquieu, le juge ne fait qu'appliquer la loi : d'où une puissance de juger « en quelque façon, nulle ».",
+   "tag": "auteur"
+  },
+  {
+   "front": "Le juge constitutionnel selon Mouton",
+   "back": "Il pourrait devenir le vrai tiers pouvoir, un véritable contre-pouvoir dans la concrétisation française de la séparation des pouvoirs.",
+   "tag": "auteur"
+  },
+  {
+   "front": "Dicey, Law of the Constitution (1885)",
+   "back": "La majorité aux Communes a droit à voir ses leaders au gouvernement (cité par Esmein).",
+   "tag": "auteur"
+  },
+  {
+   "front": "Lecture rigide de la séparation des pouvoirs",
+   "back": "Celle des révolutionnaires de 1789-1791 et des constituants américains de 1787 : spécialisation des fonctions et indépendance des organes.",
+   "tag": "notion"
+  },
+  {
+   "front": "Régime présidentiel : traits essentiels",
+   "back": "Exécutif monocéphale élu ; ni responsabilité politique devant le Congrès, ni dissolution ; freins : veto, impeachment, ratification des traités et nominations par le Sénat.",
+   "tag": "régime"
+  },
+  {
+   "front": "Confusion des pouvoirs",
+   "back": "Un seul homme, parti ou assemblée exerce toutes les fonctions : caractéristique des régimes autoritaires et totalitaires (pas de liberté au sens de Montesquieu).",
+   "tag": "notion"
+  },
+  {
+   "front": "Constitution de 1791",
+   "back": "Application rigide de la séparation des pouvoirs dans le cadre d'une monarchie constitutionnelle.",
+   "tag": "date"
+  },
+  {
+   "front": "« Le pouvoir arrête le pouvoir » : référence",
+   "back": "Montesquieu, De l'esprit des lois, Livre XI, chap. 4 (et non chap. 6, reproduit au Doc. 1).",
+   "tag": "auteur"
+  },
+  {
+   "front": "Exemples de régimes parlementaires moniste / dualiste (Türk)",
+   "back": "Moniste : IIIe République après 1877, Ve en cohabitation, Royaume-Uni, Allemagne, Espagne. Dualiste : Monarchie de Juillet, Mac Mahon avant 1877, Ve en concordance, Portugal.",
+   "tag": "régime"
+  }
+ ],
+ "qcm": [
+  {
+   "q": "Dans quel ouvrage Montesquieu expose-t-il les trois puissances ?",
+   "choices": [
+    "Du contrat social",
+    "De l'esprit des lois",
+    "Second traité du gouvernement civil",
+    "Lettres persanes"
+   ],
+   "answer": 1,
+   "explain": "Livre XI, chapitre 6 de De l'esprit des lois (1748).",
+   "level": 1
+  },
+  {
+   "q": "En quelle année paraît De l'esprit des lois ?",
+   "choices": [
+    "1690",
+    "1762",
+    "1748",
+    "1789"
+   ],
+   "answer": 2,
+   "explain": "1748. 1690 = Locke ; 1762 = Rousseau, Du contrat social.",
+   "level": 1
+  },
+  {
+   "q": "Quel chapitre du Livre XI de De l'esprit des lois est reproduit au Doc. 1 ?",
+   "choices": [
+    "« De la Constitution d'Angleterre »",
+    "« De la liberté politique »",
+    "« Du principe de la démocratie »",
+    "« De la République romaine »"
+   ],
+   "answer": 0,
+   "explain": "Le chapitre 6 s'intitule « De la Constitution d'Angleterre ».",
+   "level": 2
+  },
+  {
+   "q": "Quelles sont les trois puissances selon Montesquieu ?",
+   "choices": [
+    "Législative, gouvernementale, administrative",
+    "Constituante, législative, exécutive",
+    "Législative, exécutrice, de juger",
+    "Exécutive, fédérative, judiciaire"
+   ],
+   "answer": 2,
+   "explain": "Puissance législative, exécutrice (droit des gens) et de juger (exécutrice du droit civil).",
+   "level": 1
+  },
+  {
+   "q": "Comment Montesquieu définit-il la liberté politique ?",
+   "choices": [
+    "Le droit de faire tout ce que les lois permettent",
+    "La participation de tous à la volonté générale",
+    "L'absence totale de contrainte",
+    "La tranquillité d'esprit qui provient de l'opinion que chacun a de sa sûreté"
+   ],
+   "answer": 3,
+   "explain": "Définition du Doc. 1 : la liberté politique est une sûreté ressentie.",
+   "level": 2
+  },
+  {
+   "q": "Selon Montesquieu, la puissance de juger est :",
+   "choices": [
+    "en quelque façon, nulle",
+    "la plus importante des trois",
+    "confiée au monarque",
+    "exercée par le corps des nobles"
+   ],
+   "answer": 0,
+   "explain": "« Des trois puissances dont nous avons parlé, celle de juger est, en quelque façon, nulle. »",
+   "level": 1
+  },
+  {
+   "q": "À qui Montesquieu confie-t-il la puissance exécutrice ?",
+   "choices": [
+    "À un conseil tiré du Corps législatif",
+    "Au corps des nobles",
+    "À un monarque",
+    "Au peuple en corps"
+   ],
+   "answer": 2,
+   "explain": "Elle « doit être dans les mains d'un monarque » car elle exige une action momentanée, mieux menée par un seul.",
+   "level": 1
+  },
+  {
+   "q": "Qu'est-ce que la « faculté d'empêcher » ?",
+   "choices": [
+    "Le droit d'ordonner soi-même",
+    "Le droit de rendre nulle une résolution prise par quelque autre",
+    "Le droit de dissoudre la chambre basse",
+    "Le droit de corriger ce qui a été ordonné par un autre"
+   ],
+   "answer": 1,
+   "explain": "C'est l'équivalent d'un veto. Ordonner ou corriger relève de la faculté de statuer.",
+   "level": 2
+  },
+  {
+   "q": "Par quelle faculté le monarque participe-t-il à la législation chez Montesquieu ?",
+   "choices": [
+    "La faculté de statuer",
+    "Les deux facultés",
+    "Aucune : il en est exclu",
+    "La faculté d'empêcher"
+   ],
+   "answer": 3,
+   "explain": "« Si le monarque prenait part à la législation par la faculté de statuer, il n'y aurait plus de liberté. »",
+   "level": 2
+  },
+  {
+   "q": "À quoi Montesquieu compare-t-il la faculté d'empêcher ?",
+   "choices": [
+    "À la puissance des tribuns de Rome",
+    "Au pouvoir des consuls",
+    "Au Sénat de Venise",
+    "Aux éphores de Sparte"
+   ],
+   "answer": 0,
+   "explain": "« Ce qui était la puissance des tribuns de Rome. »",
+   "level": 3
+  },
+  {
+   "q": "Comment est composé le Corps législatif chez Montesquieu ?",
+   "choices": [
+    "D'une assemblée unique élue",
+    "Du corps des nobles et du corps des représentants du peuple",
+    "Du roi et de ses ministres",
+    "Des juges et des représentants"
+   ],
+   "answer": 1,
+   "explain": "Bicamérisme : nobles (héréditaires) et représentants du peuple, avec assemblées séparées.",
+   "level": 1
+  },
+  {
+   "q": "Selon Montesquieu, le corps des nobles doit être :",
+   "choices": [
+    "élu par le peuple",
+    "nommé par le monarque",
+    "héréditaire",
+    "tiré au sort"
+   ],
+   "answer": 2,
+   "explain": "« Le corps des nobles doit rester héréditaire. »",
+   "level": 2
+  },
+  {
+   "q": "Quelle conséquence Montesquieu attache-t-il à la réunion de la puissance de juger à la puissance législative ?",
+   "choices": [
+    "Le juge pourrait avoir la force d'un oppresseur",
+    "Le monarque deviendrait despote",
+    "Le peuple perdrait la représentation",
+    "Le juge serait législateur"
+   ],
+   "answer": 3,
+   "explain": "Jointe au législatif, « le juge serait législateur » ; jointe à l'exécutif, il « pourrait avoir la force d'un oppresseur ».",
+   "level": 3
+  },
+  {
+   "q": "Selon Duguit, Montesquieu a employé l'expression « séparation des pouvoirs » :",
+   "choices": [
+    "pas une seule fois",
+    "une seule fois, au Livre XI",
+    "à de nombreuses reprises",
+    "uniquement dans le titre du chapitre 6"
+   ],
+   "answer": 0,
+   "explain": "« L'expression “séparation des pouvoirs” n'est pas employée une seule fois par Montesquieu. »",
+   "level": 1
+  },
+  {
+   "q": "Que reproche Duguit à l'Assemblée de 1789 ?",
+   "choices": [
+    "D'avoir ignoré Montesquieu",
+    "D'avoir fait de la séparation une théorie de la souveraineté divisée",
+    "D'avoir instauré un régime présidentiel",
+    "D'avoir supprimé la puissance de juger"
+   ],
+   "answer": 1,
+   "explain": "Elle a transformé un « procédé d'art politique » en théorie de la souveraineté et de sa représentation divisée.",
+   "level": 2
+  },
+  {
+   "q": "Selon Duguit, Montesquieu prône :",
+   "choices": [
+    "une séparation absolue des organes",
+    "la confusion des pouvoirs au profit du roi",
+    "une action continuelle des deux pouvoirs l'un sur l'autre, une véritable collaboration",
+    "la suprématie du pouvoir judiciaire"
+   ],
+   "answer": 2,
+   "explain": "C'est la lecture souple de Montesquieu défendue au Doc. 2.",
+   "level": 1
+  },
+  {
+   "q": "Pour Mouton, la mécanique de la séparation des pouvoirs vise à :",
+   "choices": [
+    "affaiblir la puissance de l'État",
+    "conférer au pouvoir une plus grande efficacité pour réaliser la liberté politique",
+    "assurer la suprématie du Parlement",
+    "supprimer tout contrôle du juge"
+   ],
+   "answer": 1,
+   "explain": "« Loin d'affaiblir la puissance », elle insère le pouvoir dans un système de freins qui le rend plus efficace pour la liberté.",
+   "level": 2
+  },
+  {
+   "q": "Selon Mouton, pourquoi la France n'a-t-elle jamais bien saisi la séparation des pouvoirs ?",
+   "choices": [
+    "À cause de sa tradition d'unité et d'indivisibilité de la souveraineté",
+    "Parce qu'elle a toujours adopté un régime présidentiel",
+    "Parce qu'elle n'a jamais eu de Constitution écrite",
+    "À cause de l'absence de juges"
+   ],
+   "answer": 0,
+   "explain": "La culture de l'unité de la souveraineté empêche une vraie mécanique de freins.",
+   "level": 3
+  },
+  {
+   "q": "Selon Mouton, la Constitution de 1958 marque le passage :",
+   "choices": [
+    "du régime présidentiel au régime parlementaire",
+    "du monisme au dualisme strict",
+    "de la monarchie à la République",
+    "du « tout pouvoir » des assemblées au « tout pouvoir » gouvernemental"
+   ],
+   "answer": 3,
+   "explain": "1958 rompt avec la toute-puissance parlementaire des IIIe et IVe Républiques pour renforcer l'exécutif.",
+   "level": 2
+  },
+  {
+   "q": "Que prévoit l'article 16 de la DDHC ?",
+   "choices": [
+    "La souveraineté réside essentiellement dans la Nation",
+    "La loi est l'expression de la volonté générale",
+    "Pas de Constitution sans garantie des droits et séparation des pouvoirs déterminée",
+    "La propriété est un droit inviolable et sacré"
+   ],
+   "answer": 2,
+   "explain": "Art. 16 : deux conditions cumulatives. Les autres propositions sont les art. 3, 6 et 17.",
+   "level": 1
+  },
+  {
+   "q": "Quel type de séparation caractérise le régime présidentiel ?",
+   "choices": [
+    "Une séparation rigide",
+    "Une séparation souple",
+    "Une confusion des pouvoirs",
+    "Une séparation verticale uniquement"
+   ],
+   "answer": 0,
+   "explain": "Indépendance des organes : ni responsabilité politique, ni dissolution. Piège classique : ne pas inverser avec le parlementaire.",
+   "level": 1
+  },
+  {
+   "q": "Dans un régime présidentiel de type américain :",
+   "choices": [
+    "le Président peut dissoudre le Congrès",
+    "le Congrès peut renverser le Gouvernement par une motion de censure",
+    "il n'existe aucun frein entre les pouvoirs",
+    "il n'y a ni responsabilité politique devant le Congrès ni dissolution, mais des freins comme le veto"
+   ],
+   "answer": 3,
+   "explain": "Séparation rigide tempérée par des checks and balances (veto, impeachment, ratification par le Sénat).",
+   "level": 2
+  },
+  {
+   "q": "Quel mécanisme est le contrepoids de la responsabilité politique du Gouvernement en régime parlementaire ?",
+   "choices": [
+    "L'impeachment",
+    "Le droit de dissolution",
+    "Le veto suspensif",
+    "Le référendum"
+   ],
+   "answer": 1,
+   "explain": "Le Parlement peut renverser le Gouvernement, l'exécutif peut dissoudre la chambre basse.",
+   "level": 1
+  },
+  {
+   "q": "Laquelle n'est PAS une condition du gouvernement parlementaire selon Esmein ?",
+   "choices": [
+    "Ministres pris dans la majorité de la chambre populaire",
+    "Cabinet homogène dirigé par un chef",
+    "Élection du chef de l'État au suffrage universel direct",
+    "Responsabilité politique et solidaire devant les Chambres"
+   ],
+   "answer": 2,
+   "explain": "Esmein pose trois conditions ; le mode de désignation du chef de l'État n'en fait pas partie.",
+   "level": 2
+  },
+  {
+   "q": "Qui est réellement l'auteur du texte reproduit au Doc. 4 ?",
+   "choices": [
+    "René Capitant",
+    "Léon Duguit",
+    "Walter Bagehot",
+    "Adhémar Esmein"
+   ],
+   "answer": 3,
+   "explain": "Le sommaire annonce Capitant (1933), mais les pages reproduites sont d'Esmein, Éléments de droit constitutionnel.",
+   "level": 3
+  },
+  {
+   "q": "Quel autre nom Esmein donne-t-il au gouvernement parlementaire ?",
+   "choices": [
+    "Gouvernement de cabinet",
+    "Gouvernement d'assemblée",
+    "Gouvernement directorial",
+    "Gouvernement mixte"
+   ],
+   "answer": 0,
+   "explain": "Le Doc. 4 traite de « la logique du gouvernement de cabinet et son développement en Angleterre ».",
+   "level": 2
+  },
+  {
+   "q": "Qui définit le Cabinet comme « une commission du Corps législatif choisie pour être le corps exécutif » ?",
+   "choices": [
+    "Dicey",
+    "Bagehot",
+    "Locke",
+    "Guizot"
+   ],
+   "answer": 1,
+   "explain": "Bagehot, The English Constitution (1867), cité par Esmein.",
+   "level": 3
+  },
+  {
+   "q": "Un régime parlementaire dualiste se caractérise par :",
+   "choices": [
+    "l'existence de deux chambres",
+    "un exécutif élu au suffrage direct",
+    "la double responsabilité du Gouvernement devant le Parlement et le chef de l'État",
+    "la coexistence de deux constitutions"
+   ],
+   "answer": 2,
+   "explain": "Piège : dualiste ≠ bicaméral. Le dualisme renvoie à la double confiance.",
+   "level": 2
+  },
+  {
+   "q": "Dans le régime moniste, le chef de l'État est décrit par Türk comme :",
+   "choices": [
+    "un chef de Gouvernement actif",
+    "une « magistrature morale »",
+    "le titulaire de la faculté de statuer",
+    "le chef de la majorité parlementaire"
+   ],
+   "answer": 1,
+   "explain": "Il n'a pas de rôle politique actif : symbole de continuité.",
+   "level": 2
+  },
+  {
+   "q": "Quelle formule exprime la logique du monisme ?",
+   "choices": [
+    "« Le roi règne mais ne gouverne pas »",
+    "« Le trône n'est pas un fauteuil vide »",
+    "« Le pouvoir arrête le pouvoir »",
+    "« L'État, c'est moi »"
+   ],
+   "answer": 0,
+   "explain": "Formule de Thiers ; celle de Guizot exprime au contraire le dualisme orléaniste.",
+   "level": 3
+  },
+  {
+   "q": "Quel événement fait basculer la IIIe République du dualisme au monisme ?",
+   "choices": [
+    "La loi Tréveneuc de 1872",
+    "L'affaire Dreyfus",
+    "Le vote des pleins pouvoirs de 1940",
+    "La crise du 16 mai 1877"
+   ],
+   "answer": 3,
+   "explain": "Après la crise du 16 mai 1877, Mac Mahon se soumet puis se démet : le Gouvernement ne dépend plus que de la Chambre.",
+   "level": 3
+  },
+  {
+   "q": "La Ve République en période de cohabitation fonctionne selon une logique :",
+   "choices": [
+    "dualiste",
+    "présidentielle",
+    "moniste",
+    "d'assemblée"
+   ],
+   "answer": 2,
+   "explain": "Le Gouvernement ne dépend alors que de la majorité parlementaire ; en concordance des majorités, pratique dualiste.",
+   "level": 3
+  },
+  {
+   "q": "Quel régime historique est l'exemple type du parlementarisme orléaniste ?",
+   "choices": [
+    "La Monarchie de Juillet (1830-1848)",
+    "La Restauration (1814-1830)",
+    "Le Second Empire",
+    "La IVe République"
+   ],
+   "answer": 0,
+   "explain": "Sous Louis-Philippe, le Gouvernement est responsable devant les Chambres et devant le roi.",
+   "level": 2
+  },
+  {
+   "q": "Quelle distinction Locke opère-t-il (1690) ?",
+   "choices": [
+    "Législatif, exécutif, judiciaire",
+    "Constituant, législatif, juridictionnel",
+    "Démocratie, aristocratie, monarchie",
+    "Législatif, exécutif, fédératif"
+   ],
+   "answer": 3,
+   "explain": "Le pouvoir fédératif de Locke vise les relations extérieures ; il n'isole pas le pouvoir judiciaire.",
+   "level": 3
+  },
+  {
+   "q": "Un régime où une assemblée concentre toutes les fonctions est :",
+   "choices": [
+    "un régime présidentiel",
+    "un régime d'assemblée",
+    "un régime parlementaire moniste",
+    "un régime de séparation souple"
+   ],
+   "answer": 1,
+   "explain": "Confusion des pouvoirs au profit d'une assemblée, ex. Convention (1793).",
+   "level": 2
+  },
+  {
+   "q": "Montesquieu tire son modèle de l'observation :",
+   "choices": [
+    "de la République romaine",
+    "de la Constitution américaine",
+    "de la Constitution d'Angleterre",
+    "de la monarchie française"
+   ],
+   "answer": 2,
+   "explain": "Observation idéalisée de l'Angleterre après la Glorieuse Révolution (1688-1689). La Constitution américaine est postérieure (1787).",
+   "level": 1
+  },
+  {
+   "q": "Selon Montesquieu, pourquoi l'exécutif ne doit-il pas être confié à des personnes tirées du Corps législatif ?",
+   "choices": [
+    "Parce que les deux puissances seraient unies et il n'y aurait plus de liberté",
+    "Parce que les législateurs sont incompétents",
+    "Parce que le peuple n'est pas propre à discuter les affaires",
+    "Parce que les nobles s'y opposeraient"
+   ],
+   "answer": 0,
+   "explain": "« Il n'y aurait plus de liberté ; parce que les deux puissances seront unies. »",
+   "level": 3
+  },
+  {
+   "q": "Que se passe-t-il, selon Montesquieu, si les trois puissances forment « un repos ou une inaction » ?",
+   "choices": [
+    "Le monarque dissout le Corps législatif",
+    "Le régime devient despotique",
+    "Le peuple reprend la souveraineté",
+    "Contraintes d'aller par le mouvement nécessaire des choses, elles seront forcées d'aller de concert"
+   ],
+   "answer": 3,
+   "explain": "Fin du Doc. 1 : l'équilibre conduit à une action concertée, base de la lecture souple.",
+   "level": 3
+  },
+  {
+   "q": "Selon Montesquieu, par la puissance législative, le prince ou le magistrat :",
+   "choices": [
+    "fait la paix ou la guerre, envoie ou reçoit des ambassades",
+    "fait des lois pour un temps ou pour toujours, et corrige ou abroge celles qui sont faites",
+    "punit les crimes ou juge les différends des particuliers",
+    "exécute les résolutions publiques"
+   ],
+   "answer": 1,
+   "explain": "Définition du Doc. 1 ; la paix et la guerre relèvent de la puissance exécutrice, les crimes de la puissance de juger.",
+   "level": 2
+  },
+  {
+   "q": "Par la puissance de juger, selon Montesquieu, le magistrat :",
+   "choices": [
+    "corrige ou abroge les lois",
+    "établit la sûreté et prévient les invasions",
+    "contrôle la constitutionnalité des lois",
+    "punit les crimes ou juge les différends des particuliers"
+   ],
+   "answer": 3,
+   "explain": "Puissance « exécutrice des choses qui dépendent du droit civil », appelée puissance de juger.",
+   "level": 1
+  },
+  {
+   "q": "Quel penseur antique distinguait déjà délibération, magistratures et justice ?",
+   "choices": [
+    "Aristote",
+    "Platon",
+    "Cicéron",
+    "Polybe"
+   ],
+   "answer": 0,
+   "explain": "L'idée est ancienne (Aristote) ; sa formulation moderne vient de Locke puis Montesquieu.",
+   "level": 2
+  },
+  {
+   "q": "Quel événement est à l'origine de la Constitution d'Angleterre observée par Montesquieu ?",
+   "choices": [
+    "La Grande Charte (1215)",
+    "La Glorieuse Révolution (1688-1689)",
+    "La Révolution française (1789)",
+    "L'indépendance américaine (1776)"
+   ],
+   "answer": 1,
+   "explain": "Montesquieu idéalise l'Angleterre issue de la Glorieuse Révolution.",
+   "level": 2
+  },
+  {
+   "q": "Pour Mouton, qui pourrait devenir le « vrai tiers pouvoir », véritable contre-pouvoir ?",
+   "choices": [
+    "Le Président de la République",
+    "Le Sénat",
+    "Le juge constitutionnel",
+    "Le peuple par référendum"
+   ],
+   "answer": 2,
+   "explain": "Doc. 3 : le juge constitutionnel comme vrai contre-pouvoir face au « tout pouvoir » gouvernemental.",
+   "level": 2
+  },
+  {
+   "q": "Complétez : « Tout serait perdu si le même homme, ou le même corps des principaux ou des nobles, ou du peuple, … »",
+   "choices": [
+    "faisaient seuls les lois",
+    "dissolvaient le Corps législatif",
+    "rendaient la justice sans appel",
+    "exerçaient ces trois pouvoirs"
+   ],
+   "answer": 3,
+   "explain": "Les trois pouvoirs : faire des lois, exécuter les résolutions publiques, juger les crimes ou les différends des particuliers.",
+   "level": 2
+  },
+  {
+   "q": "Dans le régime présidentiel, l'exécutif est :",
+   "choices": [
+    "monocéphale et élu",
+    "bicéphale (chef de l'État + Gouvernement)",
+    "collégial, sur le modèle du Directoire",
+    "issu de la majorité parlementaire et responsable devant elle"
+   ],
+   "answer": 0,
+   "explain": "Exécutif monocéphale élu ; l'exécutif bicéphale est propre au régime parlementaire.",
+   "level": 2
+  },
+  {
+   "q": "Lequel n'est PAS un frein (check) du régime présidentiel américain ?",
+   "choices": [
+    "Le veto présidentiel",
+    "La motion de censure contre le Gouvernement",
+    "L'impeachment",
+    "La ratification des traités et des nominations par le Sénat"
+   ],
+   "answer": 1,
+   "explain": "Pas de responsabilité politique de l'exécutif devant le Congrès en régime présidentiel.",
+   "level": 2
+  },
+  {
+   "q": "Selon Dicey, cité par Esmein :",
+   "choices": [
+    "le roi règne mais ne gouverne pas",
+    "le Cabinet est une commission du Corps législatif",
+    "la majorité aux Communes a droit à voir ses leaders au gouvernement",
+    "le pouvoir arrête le pouvoir"
+   ],
+   "answer": 2,
+   "explain": "Dicey, Law of the Constitution (1885). La commission du Corps législatif est la formule de Bagehot.",
+   "level": 3
+  },
+  {
+   "q": "Qui porte la lecture rigide de la séparation des pouvoirs ?",
+   "choices": [
+    "Duguit et Mouton",
+    "Esmein et Bagehot",
+    "Thiers et les républicains de 1877",
+    "Les révolutionnaires de 1789-1791 et les constituants américains de 1787"
+   ],
+   "answer": 3,
+   "explain": "Duguit et Mouton défendent au contraire une lecture souple (collaboration, freins).",
+   "level": 3
+  },
+  {
+   "q": "Lequel est cité par Türk comme exemple de régime parlementaire moniste ?",
+   "choices": [
+    "L'Allemagne",
+    "Le Portugal",
+    "La Monarchie de Juillet",
+    "La IIIe République sous Mac Mahon avant 1877"
+   ],
+   "answer": 0,
+   "explain": "Monistes : Royaume-Uni, Allemagne, Espagne, IIIe après 1877. Les trois autres sont dualistes.",
+   "level": 3
+  },
+  {
+   "q": "La confusion des pouvoirs caractérise :",
+   "choices": [
+    "le régime parlementaire moniste",
+    "les régimes autoritaires et totalitaires",
+    "le régime présidentiel",
+    "le régime parlementaire dualiste"
+   ],
+   "answer": 1,
+   "explain": "Un seul homme, parti ou assemblée exerce toutes les fonctions : pas de liberté au sens de Montesquieu.",
+   "level": 1
+  },
+  {
+   "q": "La Constitution au sens formel désigne :",
+   "choices": [
+    "l'ensemble des règles relatives à l'organisation des pouvoirs publics, quelle que soit leur forme",
+    "les coutumes relatives au fonctionnement des institutions",
+    "un texte adopté et révisé selon une procédure supérieure à celle de la loi ordinaire",
+    "toute déclaration des droits"
+   ],
+   "answer": 2,
+   "explain": "La deuxième proposition est le sens matériel.",
+   "level": 2
+  },
+  {
+   "q": "Dans la distinction fonction / organe, le Parlement est :",
+   "choices": [
+    "une fonction",
+    "une puissance au sens de la fonction de légiférer",
+    "un pouvoir constituant",
+    "un organe"
+   ],
+   "answer": 3,
+   "explain": "La fonction est une activité (légiférer) ; l'organe est l'institution qui l'exerce (Parlement).",
+   "level": 1
+  },
+  {
+   "q": "Quels sont les trois éléments constitutifs de l'État ?",
+   "choices": [
+    "Un territoire, une population, un gouvernement organisé",
+    "Une Constitution, un Parlement, un juge",
+    "Une nation, une langue, une religion",
+    "Un chef, une armée, une monnaie"
+   ],
+   "answer": 0,
+   "explain": "L'État est une personne morale de droit public (notion approfondie au Thème 2).",
+   "level": 1
+  },
+  {
+   "q": "La Constitution de 1791 se caractérise par :",
+   "choices": [
+    "un régime d'assemblée",
+    "une application rigide de la séparation dans une monarchie constitutionnelle",
+    "un régime parlementaire moniste",
+    "une séparation souple inspirée du gouvernement de cabinet"
+   ],
+   "answer": 1,
+   "explain": "Lecture rigide des révolutionnaires de 1789-1791.",
+   "level": 2
+  },
+  {
+   "q": "En régime parlementaire, l'exécutif est :",
+   "choices": [
+    "monocéphale et élu",
+    "confié à une assemblée",
+    "bicéphale : chef de l'État irresponsable et Gouvernement responsable",
+    "responsable devant le seul chef de l'État"
+   ],
+   "answer": 2,
+   "explain": "Le contreseing ministériel couvre les actes du chef de l'État irresponsable.",
+   "level": 2
+  },
+  {
+   "q": "Dans quel chapitre de De l'esprit des lois figure l'idée que « le pouvoir arrête le pouvoir » ?",
+   "choices": [
+    "Livre XI, chap. 6",
+    "Livre I, chap. 1",
+    "Livre XIX, chap. 27",
+    "Livre XI, chap. 4"
+   ],
+   "answer": 3,
+   "explain": "XI, 4 ; le chap. 6 (« De la Constitution d'Angleterre ») est celui du Doc. 1.",
+   "level": 3
+  },
+  {
+   "q": "Les « checks and balances » désignent :",
+   "choices": [
+    "les freins et contrepoids par lesquels chaque organe peut limiter l'autre",
+    "la responsabilité solidaire des ministres",
+    "le contrôle budgétaire du Parlement uniquement",
+    "la confusion des pouvoirs au profit du Congrès"
+   ],
+   "answer": 0,
+   "explain": "Ex. : veto, impeachment, contrôle.",
+   "level": 1
+  }
+ ],
+ "truefalse": [
+  {
+   "s": "Montesquieu emploie l'expression « séparation des pouvoirs » dans De l'esprit des lois.",
+   "answer": false,
+   "explain": "Duguit souligne qu'elle n'est « pas employée une seule fois par Montesquieu »."
+  },
+  {
+   "s": "Pour Montesquieu, la réunion des puissances législative et exécutrice dans les mêmes mains supprime la liberté.",
+   "answer": true,
+   "explain": "« Il n'y a point de liberté » : on peut craindre des lois tyranniques exécutées tyranniquement."
+  },
+  {
+   "s": "La séparation rigide des pouvoirs caractérise le régime parlementaire.",
+   "answer": false,
+   "explain": "Inverse : séparation rigide = régime présidentiel ; séparation souple = régime parlementaire."
+  },
+  {
+   "s": "Un régime parlementaire dualiste est un régime doté de deux chambres.",
+   "answer": false,
+   "explain": "Dualiste renvoie à la double responsabilité du Gouvernement (Parlement + chef de l'État), pas au bicamérisme."
+  },
+  {
+   "s": "L'article 16 DDHC exige à la fois la garantie des droits et la séparation des pouvoirs déterminée.",
+   "answer": true,
+   "explain": "Ce sont deux conditions cumulatives de l'existence d'une Constitution."
+  },
+  {
+   "s": "Chez Montesquieu, le monarque participe à la législation par la faculté de statuer.",
+   "answer": false,
+   "explain": "Seulement par la faculté d'empêcher ; avec la faculté de statuer, « il n'y aurait plus de liberté »."
+  },
+  {
+   "s": "Pour Montesquieu, la puissance de juger est « en quelque façon, nulle ».",
+   "answer": true,
+   "explain": "Citation exacte du Doc. 1 ; le juge n'est que la bouche de la loi."
+  },
+  {
+   "s": "Dans le régime présidentiel, le Président peut dissoudre le Congrès.",
+   "answer": false,
+   "explain": "Séparation rigide : ni dissolution, ni responsabilité politique devant le Congrès."
+  },
+  {
+   "s": "Selon Duguit, l'Assemblée de 1789 a transformé la pensée de Montesquieu en théorie de la souveraineté divisée.",
+   "answer": true,
+   "explain": "Elle n'a vu que les formules générales et non l'action réciproque de la couronne et du Parlement."
+  },
+  {
+   "s": "Pour Mouton, la séparation des pouvoirs a pour but d'affaiblir le pouvoir politique.",
+   "answer": false,
+   "explain": "« Loin d'affaiblir la puissance », elle vise à lui conférer une plus grande efficacité pour réaliser la liberté."
+  },
+  {
+   "s": "Le Doc. 4 reproduit en réalité un extrait d'Esmein, et non de Capitant.",
+   "answer": true,
+   "explain": "Le sommaire annonce Capitant (1933), mais les pages sont tirées des Éléments de droit constitutionnel d'Esmein."
+  },
+  {
+   "s": "Selon Esmein, les ministres sont politiquement et solidairement responsables devant les Chambres.",
+   "answer": true,
+   "explain": "C'est la troisième condition du gouvernement parlementaire."
+  },
+  {
+   "s": "« Le roi règne mais ne gouverne pas » est une formule de Guizot exprimant le dualisme.",
+   "answer": false,
+   "explain": "Formule de Thiers, expression du monisme. Guizot : « le trône n'est pas un fauteuil vide »."
+  },
+  {
+   "s": "Dans le régime moniste, le Gouvernement est responsable devant le seul Parlement.",
+   "answer": true,
+   "explain": "Une seule relation de confiance ; le chef de l'État est une « magistrature morale »."
+  },
+  {
+   "s": "Le régime présidentiel désigne un régime où le Président domine tous les autres pouvoirs.",
+   "answer": false,
+   "explain": "Cela, c'est le présidentialisme. Le régime présidentiel repose sur une séparation rigide et équilibrée."
+  },
+  {
+   "s": "La puissance exécutrice décrite par Montesquieu recouvre les relations extérieures (paix, guerre, ambassades).",
+   "answer": true,
+   "explain": "C'est la puissance « exécutrice des choses qui dépendent du droit des gens »."
+  },
+  {
+   "s": "Pour Montesquieu, le Corps législatif doit être composé d'une assemblée unique représentant le peuple.",
+   "answer": false,
+   "explain": "Il est bicaméral : corps des nobles héréditaire + corps des représentants du peuple."
+  },
+  {
+   "s": "La crise du 16 mai 1877 marque le passage du dualisme au monisme sous la IIIe République.",
+   "answer": true,
+   "explain": "Mac Mahon s'incline devant la Chambre : le Gouvernement ne dépend plus que du Parlement."
+  },
+  {
+   "s": "Locke distinguait déjà les pouvoirs législatif, exécutif et judiciaire.",
+   "answer": false,
+   "explain": "Locke distingue législatif, exécutif et fédératif (relations extérieures)."
+  },
+  {
+   "s": "Selon Mouton, la Constitution de 1958 instaure le « tout pouvoir » gouvernemental.",
+   "answer": true,
+   "explain": "En rupture avec le « tout pouvoir » des assemblées parlementaires."
+  },
+  {
+   "s": "Le droit de dissolution est le contrepoids de la responsabilité politique du Gouvernement.",
+   "answer": true,
+   "explain": "Moyen d'action réciproque typique de la séparation souple."
+  },
+  {
+   "s": "La Ve République en cohabitation fonctionne selon une logique dualiste.",
+   "answer": false,
+   "explain": "En cohabitation, logique moniste ; la pratique est dualiste en période de concordance des majorités."
+  },
+  {
+   "s": "La confusion des pouvoirs au profit d'une assemblée définit le régime parlementaire.",
+   "answer": false,
+   "explain": "C'est le régime d'assemblée (ex. Convention, 1793), forme de confusion des pouvoirs."
+  },
+  {
+   "s": "Montesquieu nomme d'abord la troisième puissance « puissance exécutrice des choses qui dépendent du droit civil », puis « puissance de juger ».",
+   "answer": true,
+   "explain": "Piège du Doc. 1 : la « puissance exécutrice » simple désigne la deuxième (droit des gens)."
+  },
+  {
+   "s": "Selon Montesquieu, c'est par la puissance législative que l'on fait la paix ou la guerre.",
+   "answer": false,
+   "explain": "Paix, guerre, ambassades, sûreté relèvent de la puissance exécutrice ; la législative fait, corrige ou abroge les lois."
+  },
+  {
+   "s": "Aristote distinguait déjà délibération, magistratures et justice.",
+   "answer": true,
+   "explain": "L'idée est ancienne ; la formulation moderne vient de Locke (1690) puis Montesquieu (1748)."
+  },
+  {
+   "s": "Montesquieu construit son modèle à partir de la Constitution américaine.",
+   "answer": false,
+   "explain": "Il observe l'Angleterre de la Glorieuse Révolution (1688-1689) ; la Constitution américaine date de 1787."
+  },
+  {
+   "s": "Pour Mouton, le juge constitutionnel pourrait devenir un vrai contre-pouvoir.",
+   "answer": true,
+   "explain": "Il pourrait être le « vrai tiers pouvoir » face au « tout pouvoir » gouvernemental."
+  },
+  {
+   "s": "Le Portugal est cité comme exemple de régime parlementaire dualiste.",
+   "answer": true,
+   "explain": "Türk (Doc. 5) : double confiance, Parlement + chef de l'État actif."
+  },
+  {
+   "s": "L'Allemagne et l'Espagne sont des exemples de régimes parlementaires dualistes.",
+   "answer": false,
+   "explain": "Ce sont des régimes monistes, comme le Royaume-Uni."
+  },
+  {
+   "s": "Le régime présidentiel se caractérise par un exécutif bicéphale.",
+   "answer": false,
+   "explain": "Exécutif monocéphale élu ; l'exécutif bicéphale (chef de l'État + Gouvernement) est propre au régime parlementaire."
+  },
+  {
+   "s": "Le Parlement est une fonction de l'État.",
+   "answer": false,
+   "explain": "C'est un organe ; légiférer est la fonction qu'il exerce."
+  },
+  {
+   "s": "La Constitution au sens matériel suppose une procédure de révision supérieure à celle de la loi ordinaire.",
+   "answer": false,
+   "explain": "Ce critère procédural définit le sens formel ; le sens matériel vise le contenu (organisation des pouvoirs publics)."
+  },
+  {
+   "s": "La Constitution de 1791 applique une séparation souple des pouvoirs.",
+   "answer": false,
+   "explain": "Elle en fait une application rigide, dans une monarchie constitutionnelle."
+  },
+  {
+   "s": "La séparation des pouvoirs est une condition du régime libéral et démocratique.",
+   "answer": true,
+   "explain": "C'est l'idée du constitutionnalisme (art. 16 DDHC) ; la confusion des pouvoirs caractérise les régimes autoritaires."
+  },
+  {
+   "s": "Selon Dicey, cité par Esmein, la majorité aux Communes a droit à voir ses leaders au gouvernement.",
+   "answer": true,
+   "explain": "Dicey, Law of the Constitution (1885) : fondement de la 1re condition d'Esmein."
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1688,
+   "label": "1688-1689",
+   "event": "Glorieuse Révolution : naissance de la Constitution d'Angleterre observée par Montesquieu"
+  },
+  {
+   "year": 1690,
+   "label": "1690",
+   "event": "Locke, *Second traité du gouvernement civil* : législatif / exécutif / fédératif"
+  },
+  {
+   "year": 1748,
+   "label": "1748",
+   "event": "Montesquieu publie *De l'esprit des lois* (XI, 6 « De la Constitution d'Angleterre »)"
+  },
+  {
+   "year": 1787,
+   "label": "1787",
+   "event": "Constitution des États-Unis : séparation rigide et checks and balances"
+  },
+  {
+   "year": 1789,
+   "label": "26 août 1789",
+   "event": "DDHC, art. 16 : pas de Constitution sans garantie des droits ni séparation des pouvoirs"
+  },
+  {
+   "year": 1791,
+   "label": "3 septembre 1791",
+   "event": "Constitution de 1791 : application rigide de la séparation, monarchie constitutionnelle"
+  },
+  {
+   "year": 1793,
+   "label": "1793",
+   "event": "La Convention : exemple de régime d'assemblée (confusion des pouvoirs)"
+  },
+  {
+   "year": 1830,
+   "label": "1830-1848",
+   "event": "Monarchie de Juillet (Louis-Philippe) : parlementarisme dualiste / orléaniste"
+  },
+  {
+   "year": 1867,
+   "label": "1867",
+   "event": "Bagehot, *The English Constitution* : le Cabinet, « commission du Corps législatif »"
+  },
+  {
+   "year": 1877,
+   "label": "16 mai 1877",
+   "event": "Crise du 16 mai : la IIIe République passe du dualisme au monisme"
+  },
+  {
+   "year": 1885,
+   "label": "1885",
+   "event": "Dicey, *Law of the Constitution* : la majorité aux Communes a droit à voir ses leaders au gouvernement"
+  },
+  {
+   "year": 1896,
+   "label": "1896",
+   "event": "Esmein, *Éléments de droit constitutionnel* (1re éd.) : définition du gouvernement parlementaire"
+  },
+  {
+   "year": 1928,
+   "label": "1928",
+   "event": "Duguit, *Traité de droit constitutionnel* : Montesquieu = collaboration des pouvoirs"
+  },
+  {
+   "year": 1933,
+   "label": "1933",
+   "event": "Capitant, « Régimes parlementaires », *Mélanges Carré de Malberg*"
+  },
+  {
+   "year": 1958,
+   "label": "4 octobre 1958",
+   "event": "Constitution de la Ve République : parlementarisme rationalisé"
+  },
+  {
+   "year": 2019,
+   "label": "2019",
+   "event": "Mouton, *La séparation des pouvoirs ? Du concept politique aux concrétisations juridiques*"
+  }
+ ],
+ "match": [
+  {
+   "left": "Montesquieu",
+   "right": "« Le pouvoir arrête le pouvoir »"
+  },
+  {
+   "left": "Duguit",
+   "right": "Montesquieu prône une collaboration, pas une séparation absolue"
+  },
+  {
+   "left": "Mouton",
+   "right": "La séparation, système de freins rendant le pouvoir plus efficace"
+  },
+  {
+   "left": "Esmein",
+   "right": "Trois conditions du gouvernement parlementaire (gouvernement de cabinet)"
+  },
+  {
+   "left": "Türk",
+   "right": "Tableau des régimes parlementaires moniste et dualiste"
+  },
+  {
+   "left": "Locke",
+   "right": "Législatif, exécutif et fédératif (1690)"
+  },
+  {
+   "left": "Thiers",
+   "right": "« Le roi règne mais ne gouverne pas »"
+  },
+  {
+   "left": "Guizot",
+   "right": "« Le trône n'est pas un fauteuil vide »"
+  },
+  {
+   "left": "Faculté d'empêcher",
+   "right": "Droit de rendre nulle une résolution prise par un autre"
+  },
+  {
+   "left": "Faculté de statuer",
+   "right": "Droit d'ordonner soi-même ou de corriger ce qu'un autre a ordonné"
+  },
+  {
+   "left": "Séparation rigide",
+   "right": "Régime présidentiel"
+  },
+  {
+   "left": "Séparation souple",
+   "right": "Régime parlementaire"
+  },
+  {
+   "left": "Régime dualiste",
+   "right": "Gouvernement responsable devant le Parlement et le chef de l'État"
+  },
+  {
+   "left": "Art. 16 DDHC",
+   "right": "26 août 1789"
+  },
+  {
+   "left": "Bagehot",
+   "right": "Le Cabinet, « commission du Corps législatif »"
+  },
+  {
+   "left": "Dicey",
+   "right": "La majorité aux Communes a droit à voir ses leaders au gouvernement"
+  },
+  {
+   "left": "Aristote",
+   "right": "Délibération, magistratures et justice"
+  },
+  {
+   "left": "Capitant",
+   "right": "« Régimes parlementaires », Mélanges Carré de Malberg (1933)"
+  },
+  {
+   "left": "Régime moniste",
+   "right": "Gouvernement responsable devant le seul Parlement"
+  },
+  {
+   "left": "Puissance de juger",
+   "right": "Punir les crimes, juger les différends des particuliers"
+  },
+  {
+   "left": "Juge constitutionnel (Mouton)",
+   "right": "Pourrait devenir un vrai tiers pouvoir, un contre-pouvoir"
+  },
+  {
+   "left": "Régime d'assemblée",
+   "right": "La Convention (1793)"
+  }
+ ],
+ "quotes": [
+  {
+   "before": "Il faut que, par la disposition des choses, le ",
+   "answer": "pouvoir",
+   "after": " arrête le pouvoir.",
+   "author": "Montesquieu, De l'esprit des lois (1748)",
+   "distractors": [
+    "peuple",
+    "juge",
+    "roi"
+   ]
+  },
+  {
+   "before": "La liberté politique dans un citoyen est cette ",
+   "answer": "tranquillité d'esprit",
+   "after": " qui provient de l'opinion que chacun a de sa sûreté.",
+   "author": "Montesquieu, De l'esprit des lois, XI, 6 (1748)",
+   "distractors": [
+    "indépendance absolue",
+    "volonté générale",
+    "égalité devant la loi"
+   ]
+  },
+  {
+   "before": "Lorsque dans la même personne ou dans le même corps de magistrature, la puissance législative est réunie à la puissance exécutrice, il n'y a point de ",
+   "answer": "liberté",
+   "after": ".",
+   "author": "Montesquieu, De l'esprit des lois, XI, 6 (1748)",
+   "distractors": [
+    "Constitution",
+    "justice",
+    "souveraineté"
+   ]
+  },
+  {
+   "before": "Si elle était jointe à la puissance législative, le pouvoir sur la vie et la liberté des citoyens serait arbitraire : car le juge serait ",
+   "answer": "législateur",
+   "after": ".",
+   "author": "Montesquieu, De l'esprit des lois, XI, 6 (1748)",
+   "distractors": [
+    "oppresseur",
+    "monarque",
+    "souverain"
+   ]
+  },
+  {
+   "before": "Des trois puissances dont nous avons parlé, celle de juger est, en quelque façon, ",
+   "answer": "nulle",
+   "after": ".",
+   "author": "Montesquieu, De l'esprit des lois, XI, 6 (1748)",
+   "distractors": [
+    "souveraine",
+    "indépendante",
+    "supérieure"
+   ]
+  },
+  {
+   "before": "Mais comme, par le mouvement nécessaire des choses, elles sont contraintes d'aller, elles seront forcées d'aller ",
+   "answer": "de concert",
+   "after": ".",
+   "author": "Montesquieu, De l'esprit des lois, XI, 6 (1748)",
+   "distractors": [
+    "séparément",
+    "en sens contraire",
+    "à leur perte"
+   ]
+  },
+  {
+   "before": "L'expression “séparation des pouvoirs” n'est pas employée ",
+   "answer": "une seule fois",
+   "after": " par Montesquieu.",
+   "author": "Léon Duguit, Traité de droit constitutionnel (1928)",
+   "distractors": [
+    "à bon escient",
+    "dans son sens moderne",
+    "avant le Livre XI"
+   ]
+  },
+  {
+   "before": "Loin d'affaiblir la puissance, toute la mécanique de la séparation cherche à insérer l'exercice concret du pouvoir politique dans un système de ",
+   "answer": "freins",
+   "after": " qui doit lui conférer une plus grande efficacité pour réaliser la liberté politique.",
+   "author": "Stéphane Mouton, La séparation des pouvoirs ? (2019)",
+   "distractors": [
+    "contraintes",
+    "garanties",
+    "règles"
+   ]
+  },
+  {
+   "before": "Les ministres sont politiquement et ",
+   "answer": "solidairement",
+   "after": " responsables de la politique du gouvernement devant les Chambres, qui les contrôlent et les interrogent au besoin.",
+   "author": "Adhémar Esmein, Éléments de droit constitutionnel (Doc. 4)",
+   "distractors": [
+    "individuellement",
+    "pénalement",
+    "collectivement"
+   ]
+  },
+  {
+   "before": "Toute société dans laquelle la garantie des droits n'est pas assurée, ni la ",
+   "answer": "séparation des pouvoirs",
+   "after": " déterminée, n'a point de Constitution.",
+   "author": "DDHC, art. 16 (26 août 1789)",
+   "distractors": [
+    "souveraineté nationale",
+    "volonté générale",
+    "égalité des citoyens"
+   ]
+  },
+  {
+   "before": "Tout serait ",
+   "answer": "perdu",
+   "after": " si le même homme, ou le même corps des principaux ou des nobles, ou du peuple, exerçaient ces trois pouvoirs.",
+   "author": "Montesquieu, De l'esprit des lois, XI, 6 (1748)",
+   "distractors": [
+    "permis",
+    "confondu",
+    "compromis"
+   ]
+  },
+  {
+   "before": "Si elle était jointe à la puissance exécutrice, le juge pourrait avoir la force d'un ",
+   "answer": "oppresseur",
+   "after": ".",
+   "author": "Montesquieu, De l'esprit des lois, XI, 6 (1748)",
+   "distractors": [
+    "tyran",
+    "despote",
+    "législateur"
+   ]
+  },
+  {
+   "before": "Le Cabinet est une ",
+   "answer": "commission",
+   "after": " du Corps législatif choisie pour être le corps exécutif.",
+   "author": "Bagehot, The English Constitution (1867), cité par Esmein",
+   "distractors": [
+    "émanation",
+    "délégation",
+    "fraction"
+   ]
+  },
+  {
+   "before": "Il estime qu'il doit exister une action continuelle des deux pouvoirs l'un sur l'autre, une véritable ",
+   "answer": "collaboration",
+   "after": ".",
+   "author": "Léon Duguit, Traité de droit constitutionnel (1928), à propos de Montesquieu",
+   "distractors": [
+    "séparation",
+    "opposition",
+    "subordination"
+   ]
+  },
+  {
+   "before": "Le roi règne mais ne ",
+   "answer": "gouverne",
+   "after": " pas.",
+   "author": "Thiers (cité par Türk, Doc. 5)",
+   "distractors": [
+    "décide",
+    "légifère",
+    "juge"
+   ]
+  },
+  {
+   "before": "Le trône n'est pas un ",
+   "answer": "fauteuil vide",
+   "after": ".",
+   "author": "Guizot (cité par Türk, Doc. 5)",
+   "distractors": [
+    "siège d'apparat",
+    "simple symbole",
+    "trône d'honneur"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "situation": "Un étudiant affirme en copie : « Montesquieu a théorisé une séparation stricte des pouvoirs, où chaque organe est totalement indépendant des autres. » Que lui répondez-vous ?",
+   "answer": "L'affirmation est contestable. Montesquieu n'emploie jamais l'expression « séparation des pouvoirs » (Duguit). Il décrit des puissances liées entre elles : le monarque participe à la législation par sa faculté d'empêcher, les deux chambres s'enchaînent mutuellement, et les puissances sont « forcées d'aller de concert ». Duguit et Mouton y voient une collaboration et un système de freins, non une séparation absolue ; la lecture rigide est celle des révolutionnaires de 1789-1791."
+  },
+  {
+   "situation": "Dans un État imaginaire, le Président élu ne peut pas être renversé par le Parlement, ne peut pas le dissoudre, mais dispose d'un veto sur les lois ; le Sénat ratifie les traités. Quel régime ?",
+   "answer": "Il s'agit d'un régime présidentiel, fondé sur une séparation rigide : indépendance organique, ni responsabilité politique devant le Parlement ni droit de dissolution. Les freins (veto, ratification des traités par le Sénat) relèvent des checks and balances du modèle américain de 1787. Ce n'est pas pour autant du présidentialisme, qui suppose une domination du Président."
+  },
+  {
+   "situation": "Dans un régime, le Gouvernement est issu de la majorité parlementaire et doit démissionner s'il perd la confiance de la Chambre ; le chef de l'État peut lui aussi révoquer le Premier ministre et intervient activement. Qualifiez ce régime.",
+   "answer": "C'est un régime parlementaire (séparation souple, responsabilité politique du Gouvernement) de type dualiste ou orléaniste : le Gouvernement dépend d'une double confiance, celle du Parlement et celle d'un chef de l'État actif (Türk, Doc. 5). Exemples : Monarchie de Juillet (1830-1848), Mac Mahon avant 1877, Ve République en période de concordance des majorités. Attention : dualiste ne signifie pas bicaméral."
+  },
+  {
+   "situation": "Un pays adopte un texte intitulé « Constitution » qui organise précisément le Parlement et le Gouvernement, mais ne garantit aucun droit fondamental. Au regard de l'art. 16 DDHC, ce pays a-t-il une Constitution ?",
+   "answer": "Au sens de l'art. 16 DDHC, non : « Toute société dans laquelle la garantie des droits n'est pas assurée, ni la séparation des pouvoirs déterminée, n'a point de Constitution. » Les deux conditions sont cumulatives. Le texte reste une constitution au sens matériel (organisation des pouvoirs publics), mais pas une Constitution au sens du constitutionnalisme libéral."
+  },
+  {
+   "situation": "Expliquez la différence entre faculté de statuer et faculté d'empêcher, et pourquoi Montesquieu ne réserve au monarque que la seconde.",
+   "answer": "La faculté de statuer est le droit d'ordonner soi-même ou de corriger ce qu'un autre a ordonné ; la faculté d'empêcher est le droit de rendre nulle une résolution prise par un autre (un veto, comme les tribuns de Rome). Le monarque doit participer à la législation pour se défendre et ne pas être dépouillé de ses prérogatives, mais s'il pouvait statuer, législatif et exécutif seraient réunis et « il n'y aurait plus de liberté »."
+  },
+  {
+   "situation": "Selon Mouton, la France « n'a jamais bien saisi » la séparation des pouvoirs. Développez cette idée en vous appuyant sur l'histoire constitutionnelle.",
+   "answer": "La culture française de l'unité et de l'indivisibilité de la souveraineté s'accommode mal d'une mécanique de freins et de collaboration. On est passé d'un excès à l'autre : le « tout pouvoir » des assemblées sous les IIIe et IVe Républiques, puis le « tout pouvoir » gouvernemental instauré en 1958. Pour Mouton, le juge constitutionnel pourrait jouer le rôle de véritable contre-pouvoir."
+  },
+  {
+   "situation": "« La séparation des pouvoirs suppose que chaque organe exerce seul une fonction, sans aucun moyen d'action sur les autres. » Discutez cette définition en distinguant les deux lectures du principe.",
+   "answer": "Cette définition correspond à la lecture rigide (révolutionnaires de 1789-1791, constituants américains de 1787) : spécialisation des fonctions et indépendance des organes. Mais la lecture souple (Duguit, Mouton) montre que Montesquieu décrit des puissances liées (faculté d'empêcher, bicamérisme, puissances « forcées d'aller de concert ») : collaboration et freins. Même le régime présidentiel, issu de la lecture rigide, connaît des checks and balances (veto, impeachment) ; le régime parlementaire repose sur des moyens d'action réciproques (responsabilité / dissolution)."
+  }
+ ]
 }
